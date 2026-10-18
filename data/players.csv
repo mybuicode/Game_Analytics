@@ -1,0 +1,3001 @@
+player_id,install_date,country,platform,experience_segment,skill_tier,acquisition_channel,age_band
+P00001,2026-05-03,Taiwan,Android,Veteran,Diamond,Organic,Under 18
+P00002,2026-05-24,Vietnam,Android,Regular,Silver,Organic,25-34
+P00003,2026-05-20,Vietnam,Android,Casual,Silver,Organic,35+
+P00004,2026-05-14,Vietnam,iOS,Regular,Gold,Influencer,18-24
+P00005,2026-05-13,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00006,2026-05-26,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00007,2026-05-03,Vietnam,Android,Regular,Platinum,Organic,35+
+P00008,2026-05-21,Vietnam,iOS,New,Silver,Referral,18-24
+P00009,2026-05-07,Vietnam,Android,New,Silver,Organic,Under 18
+P00010,2026-05-03,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P00011,2026-05-16,Vietnam,iOS,Casual,Gold,Organic,25-34
+P00012,2026-05-30,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P00013,2026-05-23,Taiwan,iOS,Regular,Silver,Influencer,18-24
+P00014,2026-05-23,Vietnam,Android,Regular,Platinum,Influencer,Under 18
+P00015,2026-05-22,Other,Android,Casual,Bronze,Organic,Under 18
+P00016,2026-05-24,Taiwan,Android,Regular,Silver,Referral,18-24
+P00017,2026-05-16,Vietnam,iOS,Veteran,Platinum,Organic,35+
+P00018,2026-05-04,Vietnam,iOS,New,Silver,Influencer,18-24
+P00019,2026-05-26,Vietnam,Android,Casual,Gold,Organic,25-34
+P00020,2026-05-14,Thailand,Android,Casual,Platinum,Organic,18-24
+P00021,2026-05-16,Vietnam,Android,Casual,Platinum,Influencer,35+
+P00022,2026-05-12,Other,Android,Regular,Diamond,Referral,25-34
+P00023,2026-05-06,Taiwan,Android,Casual,Bronze,Influencer,18-24
+P00024,2026-05-28,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P00025,2026-05-24,Vietnam,Android,Casual,Gold,Influencer,25-34
+P00026,2026-05-20,Vietnam,Android,New,Silver,Social Ads,35+
+P00027,2026-05-13,Vietnam,iOS,Casual,Bronze,Organic,18-24
+P00028,2026-05-25,Thailand,Android,Veteran,Gold,Organic,Under 18
+P00029,2026-05-17,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P00030,2026-05-14,Vietnam,Android,Casual,Bronze,Social Ads,25-34
+P00031,2026-05-14,Vietnam,Android,Regular,Gold,Referral,18-24
+P00032,2026-05-07,Indonesia,Android,New,Bronze,Organic,35+
+P00033,2026-05-03,Vietnam,iOS,Casual,Bronze,Organic,18-24
+P00034,2026-05-17,Taiwan,Android,Casual,Bronze,Organic,35+
+P00035,2026-05-27,Vietnam,Android,Veteran,Master,Influencer,18-24
+P00036,2026-05-02,Vietnam,iOS,Regular,Diamond,Organic,Under 18
+P00037,2026-05-26,Taiwan,Android,Regular,Diamond,Influencer,18-24
+P00038,2026-05-25,Vietnam,Android,New,Bronze,Organic,25-34
+P00039,2026-05-09,Vietnam,Android,Casual,Bronze,Organic,25-34
+P00040,2026-05-19,Vietnam,Android,Regular,Gold,Influencer,18-24
+P00041,2026-05-05,Vietnam,Android,Casual,Silver,Organic,Under 18
+P00042,2026-05-23,Vietnam,iOS,Veteran,Gold,Influencer,35+
+P00043,2026-05-22,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P00044,2026-05-11,Vietnam,Android,Casual,Platinum,Social Ads,18-24
+P00045,2026-05-03,Vietnam,Android,Regular,Platinum,Social Ads,35+
+P00046,2026-05-30,Vietnam,Android,Veteran,Platinum,Referral,Under 18
+P00047,2026-05-14,Vietnam,Android,Casual,Silver,Organic,Under 18
+P00048,2026-05-27,Vietnam,Android,Regular,Silver,Organic,18-24
+P00049,2026-05-21,Other,Android,Veteran,Platinum,Social Ads,25-34
+P00050,2026-05-24,Vietnam,Android,Casual,Silver,Referral,18-24
+P00051,2026-05-23,Vietnam,Android,Veteran,Diamond,Influencer,35+
+P00052,2026-05-06,Vietnam,Android,New,Bronze,Influencer,18-24
+P00053,2026-05-11,Indonesia,Android,Regular,Diamond,Social Ads,35+
+P00054,2026-05-15,Thailand,Android,Regular,Gold,Social Ads,Under 18
+P00055,2026-05-15,Thailand,iOS,Regular,Silver,Influencer,Under 18
+P00056,2026-05-02,Indonesia,Android,Casual,Bronze,Influencer,18-24
+P00057,2026-05-17,Vietnam,Android,Regular,Gold,Influencer,Under 18
+P00058,2026-05-05,Other,iOS,New,Bronze,Influencer,18-24
+P00059,2026-05-23,Vietnam,Android,Casual,Gold,Influencer,25-34
+P00060,2026-05-21,Thailand,Android,Casual,Gold,Organic,25-34
+P00061,2026-05-28,Taiwan,Android,Regular,Platinum,Organic,25-34
+P00062,2026-05-23,Indonesia,Android,Casual,Silver,Referral,Under 18
+P00063,2026-05-11,Vietnam,Android,Casual,Bronze,Social Ads,25-34
+P00064,2026-05-30,Thailand,iOS,Veteran,Diamond,Organic,18-24
+P00065,2026-05-13,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P00066,2026-05-10,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P00067,2026-05-28,Vietnam,Android,Casual,Silver,Influencer,Under 18
+P00068,2026-05-12,Vietnam,iOS,Casual,Bronze,Influencer,18-24
+P00069,2026-05-03,Vietnam,Android,Regular,Gold,Organic,35+
+P00070,2026-05-15,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00071,2026-05-24,Vietnam,Android,New,Silver,Organic,25-34
+P00072,2026-05-06,Vietnam,Android,Veteran,Gold,Referral,35+
+P00073,2026-05-14,Vietnam,Android,Regular,Silver,Organic,18-24
+P00074,2026-05-04,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00075,2026-05-21,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00076,2026-05-15,Vietnam,iOS,Veteran,Diamond,Social Ads,25-34
+P00077,2026-05-10,Thailand,Android,Casual,Silver,Social Ads,18-24
+P00078,2026-05-07,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P00079,2026-05-17,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P00080,2026-05-21,Vietnam,Android,Casual,Gold,Organic,35+
+P00081,2026-05-29,Vietnam,iOS,Casual,Bronze,Organic,35+
+P00082,2026-05-14,Vietnam,iOS,New,Bronze,Social Ads,25-34
+P00083,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,35+
+P00084,2026-05-25,Vietnam,Android,Regular,Silver,Influencer,25-34
+P00085,2026-05-19,Vietnam,iOS,Regular,Silver,Organic,35+
+P00086,2026-05-22,Vietnam,Android,Casual,Gold,Influencer,Under 18
+P00087,2026-05-03,Vietnam,Android,Casual,Silver,Organic,18-24
+P00088,2026-05-10,Thailand,Android,Casual,Bronze,Influencer,35+
+P00089,2026-05-24,Vietnam,Android,Regular,Gold,Organic,18-24
+P00090,2026-05-25,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00091,2026-05-14,Vietnam,Android,Veteran,Gold,Organic,25-34
+P00092,2026-05-25,Vietnam,Android,Veteran,Gold,Social Ads,25-34
+P00093,2026-05-26,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00094,2026-05-12,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P00095,2026-05-27,Vietnam,Android,Casual,Platinum,Social Ads,18-24
+P00096,2026-05-09,Vietnam,Android,New,Bronze,Referral,Under 18
+P00097,2026-05-08,Vietnam,Android,New,Bronze,Social Ads,18-24
+P00098,2026-05-21,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00099,2026-05-20,Vietnam,iOS,Casual,Silver,Influencer,25-34
+P00100,2026-05-05,Other,Android,New,Bronze,Organic,18-24
+P00101,2026-05-25,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00102,2026-05-06,Vietnam,Android,Casual,Bronze,Organic,25-34
+P00103,2026-05-25,Vietnam,Android,Veteran,Master,Influencer,Under 18
+P00104,2026-05-01,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00105,2026-05-24,Vietnam,Android,Regular,Gold,Organic,18-24
+P00106,2026-05-24,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P00107,2026-05-24,Vietnam,Android,Casual,Platinum,Organic,Under 18
+P00108,2026-05-20,Vietnam,Android,Regular,Gold,Organic,18-24
+P00109,2026-05-15,Thailand,Android,Casual,Silver,Organic,18-24
+P00110,2026-05-22,Vietnam,Android,Veteran,Diamond,Influencer,25-34
+P00111,2026-05-09,Other,Android,Casual,Bronze,Organic,25-34
+P00112,2026-05-24,Vietnam,Android,Casual,Silver,Organic,35+
+P00113,2026-05-17,Vietnam,Android,Regular,Gold,Referral,25-34
+P00114,2026-05-14,Vietnam,Android,Regular,Diamond,Referral,18-24
+P00115,2026-05-16,Vietnam,Android,Casual,Silver,Organic,18-24
+P00116,2026-05-18,Taiwan,Android,Regular,Platinum,Social Ads,Under 18
+P00117,2026-05-02,Vietnam,Android,New,Bronze,Organic,18-24
+P00118,2026-05-05,Vietnam,Android,Regular,Gold,Referral,Under 18
+P00119,2026-05-08,Vietnam,Android,Casual,Gold,Organic,18-24
+P00120,2026-05-04,Taiwan,Android,Casual,Bronze,Organic,25-34
+P00121,2026-05-14,Vietnam,Android,New,Bronze,Organic,25-34
+P00122,2026-05-21,Other,Android,Casual,Silver,Social Ads,18-24
+P00123,2026-05-20,Taiwan,Android,Casual,Gold,Organic,18-24
+P00124,2026-05-15,Vietnam,iOS,Casual,Silver,Influencer,18-24
+P00125,2026-05-26,Taiwan,iOS,Casual,Bronze,Social Ads,18-24
+P00126,2026-05-17,Indonesia,iOS,Casual,Silver,Social Ads,18-24
+P00127,2026-05-03,Vietnam,Android,Regular,Gold,Influencer,18-24
+P00128,2026-05-23,Vietnam,Android,New,Bronze,Organic,18-24
+P00129,2026-05-18,Vietnam,Android,Regular,Platinum,Organic,35+
+P00130,2026-05-20,Vietnam,iOS,Veteran,Gold,Organic,18-24
+P00131,2026-05-17,Vietnam,Android,Casual,Silver,Influencer,18-24
+P00132,2026-05-17,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P00133,2026-05-03,Vietnam,Android,New,Silver,Influencer,18-24
+P00134,2026-05-17,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P00135,2026-05-24,Vietnam,iOS,Regular,Gold,Social Ads,35+
+P00136,2026-05-10,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P00137,2026-05-19,Vietnam,Android,Veteran,Master,Organic,18-24
+P00138,2026-05-01,Vietnam,Android,New,Bronze,Organic,35+
+P00139,2026-05-11,Vietnam,iOS,Regular,Gold,Influencer,18-24
+P00140,2026-05-14,Vietnam,Android,Casual,Silver,Organic,18-24
+P00141,2026-05-30,Vietnam,Android,Casual,Bronze,Social Ads,25-34
+P00142,2026-05-07,Indonesia,Android,New,Bronze,Referral,18-24
+P00143,2026-05-09,Vietnam,iOS,Veteran,Gold,Organic,35+
+P00144,2026-05-13,Vietnam,Android,New,Bronze,Organic,Under 18
+P00145,2026-05-30,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P00146,2026-05-26,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00147,2026-05-02,Vietnam,Android,Regular,Platinum,Referral,25-34
+P00148,2026-05-08,Vietnam,iOS,Regular,Gold,Referral,25-34
+P00149,2026-05-25,Vietnam,Android,Veteran,Master,Organic,25-34
+P00150,2026-05-02,Vietnam,Android,Casual,Gold,Referral,25-34
+P00151,2026-05-26,Vietnam,Android,New,Silver,Organic,25-34
+P00152,2026-05-09,Vietnam,iOS,Regular,Platinum,Referral,Under 18
+P00153,2026-05-28,Vietnam,iOS,Casual,Silver,Influencer,Under 18
+P00154,2026-05-09,Other,Android,New,Bronze,Organic,18-24
+P00155,2026-05-14,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00156,2026-05-20,Indonesia,Android,Casual,Bronze,Influencer,18-24
+P00157,2026-05-04,Vietnam,iOS,New,Bronze,Organic,25-34
+P00158,2026-05-17,Vietnam,Android,New,Bronze,Organic,25-34
+P00159,2026-05-16,Vietnam,Android,Veteran,Gold,Social Ads,35+
+P00160,2026-05-24,Vietnam,iOS,Casual,Platinum,Organic,18-24
+P00161,2026-05-30,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P00162,2026-05-20,Taiwan,Android,Veteran,Diamond,Organic,25-34
+P00163,2026-05-13,Vietnam,Android,New,Bronze,Influencer,35+
+P00164,2026-05-13,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00165,2026-05-13,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P00166,2026-05-25,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P00167,2026-05-10,Vietnam,Android,New,Bronze,Organic,35+
+P00168,2026-05-06,Vietnam,iOS,Casual,Silver,Social Ads,25-34
+P00169,2026-05-11,Vietnam,Android,New,Bronze,Organic,25-34
+P00170,2026-05-01,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P00171,2026-05-04,Vietnam,Android,Veteran,Master,Organic,25-34
+P00172,2026-05-03,Vietnam,iOS,Regular,Gold,Social Ads,25-34
+P00173,2026-05-24,Vietnam,Android,Regular,Gold,Organic,35+
+P00174,2026-05-22,Vietnam,Android,Veteran,Diamond,Influencer,35+
+P00175,2026-05-21,Taiwan,iOS,Regular,Gold,Organic,18-24
+P00176,2026-05-14,Other,Android,New,Gold,Referral,Under 18
+P00177,2026-05-22,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P00178,2026-05-05,Vietnam,iOS,Casual,Silver,Organic,18-24
+P00179,2026-05-28,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00180,2026-05-16,Vietnam,Android,Regular,Gold,Organic,25-34
+P00181,2026-05-29,Vietnam,Android,Veteran,Gold,Organic,18-24
+P00182,2026-05-05,Vietnam,iOS,Casual,Silver,Influencer,18-24
+P00183,2026-05-15,Vietnam,iOS,Casual,Gold,Influencer,18-24
+P00184,2026-05-21,Other,Android,New,Silver,Social Ads,25-34
+P00185,2026-05-15,Vietnam,Android,New,Bronze,Referral,25-34
+P00186,2026-05-14,Other,Android,New,Silver,Organic,Under 18
+P00187,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00188,2026-05-12,Vietnam,Android,Veteran,Platinum,Influencer,18-24
+P00189,2026-05-08,Vietnam,Android,New,Bronze,Organic,18-24
+P00190,2026-05-10,Vietnam,Android,Casual,Silver,Organic,25-34
+P00191,2026-05-21,Vietnam,Android,Casual,Gold,Organic,35+
+P00192,2026-05-19,Vietnam,Android,New,Bronze,Organic,Under 18
+P00193,2026-05-19,Vietnam,Android,Regular,Gold,Organic,18-24
+P00194,2026-05-11,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00195,2026-05-29,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P00196,2026-05-03,Vietnam,Android,Casual,Silver,Influencer,18-24
+P00197,2026-05-11,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P00198,2026-05-04,Vietnam,Android,New,Bronze,Organic,Under 18
+P00199,2026-05-11,Vietnam,Android,New,Bronze,Organic,25-34
+P00200,2026-05-29,Vietnam,Android,Veteran,Master,Social Ads,Under 18
+P00201,2026-05-11,Vietnam,iOS,Regular,Platinum,Organic,25-34
+P00202,2026-05-28,Other,Android,Veteran,Diamond,Organic,18-24
+P00203,2026-05-15,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00204,2026-05-21,Vietnam,iOS,Regular,Gold,Influencer,Under 18
+P00205,2026-05-14,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P00206,2026-05-08,Taiwan,Android,Casual,Gold,Social Ads,18-24
+P00207,2026-05-23,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00208,2026-05-30,Vietnam,Android,New,Bronze,Influencer,35+
+P00209,2026-05-08,Vietnam,Android,New,Bronze,Organic,Under 18
+P00210,2026-05-24,Vietnam,Android,New,Silver,Influencer,Under 18
+P00211,2026-05-08,Indonesia,iOS,Casual,Bronze,Influencer,Under 18
+P00212,2026-05-22,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00213,2026-05-24,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00214,2026-05-14,Vietnam,iOS,Regular,Platinum,Social Ads,18-24
+P00215,2026-05-23,Vietnam,Android,New,Bronze,Organic,35+
+P00216,2026-05-09,Vietnam,Android,Regular,Gold,Organic,25-34
+P00217,2026-05-03,Other,Android,Casual,Silver,Organic,25-34
+P00218,2026-05-03,Other,Android,New,Silver,Influencer,Under 18
+P00219,2026-05-14,Thailand,iOS,Casual,Bronze,Organic,18-24
+P00220,2026-05-28,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00221,2026-05-04,Other,Android,Casual,Silver,Organic,25-34
+P00222,2026-05-14,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P00223,2026-05-22,Vietnam,Android,Regular,Platinum,Social Ads,Under 18
+P00224,2026-05-07,Vietnam,Android,Regular,Gold,Social Ads,35+
+P00225,2026-05-22,Vietnam,Android,New,Bronze,Social Ads,18-24
+P00226,2026-05-10,Thailand,Android,Regular,Silver,Organic,25-34
+P00227,2026-05-25,Other,Android,Regular,Platinum,Organic,Under 18
+P00228,2026-05-18,Vietnam,Android,Casual,Silver,Influencer,18-24
+P00229,2026-05-17,Thailand,iOS,Regular,Platinum,Organic,Under 18
+P00230,2026-05-06,Vietnam,Android,Casual,Silver,Influencer,25-34
+P00231,2026-05-14,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P00232,2026-05-26,Thailand,iOS,New,Bronze,Referral,18-24
+P00233,2026-05-01,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00234,2026-05-23,Taiwan,Android,New,Bronze,Social Ads,25-34
+P00235,2026-05-15,Vietnam,iOS,New,Bronze,Organic,25-34
+P00236,2026-05-22,Vietnam,iOS,New,Bronze,Referral,25-34
+P00237,2026-05-20,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P00238,2026-05-13,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P00239,2026-05-10,Thailand,iOS,Casual,Gold,Influencer,18-24
+P00240,2026-05-19,Other,Android,Casual,Silver,Organic,Under 18
+P00241,2026-05-05,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00242,2026-05-18,Vietnam,Android,Regular,Gold,Influencer,Under 18
+P00243,2026-05-03,Vietnam,Android,Veteran,Gold,Organic,18-24
+P00244,2026-05-20,Vietnam,iOS,Casual,Gold,Referral,18-24
+P00245,2026-05-19,Vietnam,iOS,New,Bronze,Referral,Under 18
+P00246,2026-05-03,Vietnam,Android,Regular,Silver,Referral,25-34
+P00247,2026-05-23,Vietnam,Android,Casual,Platinum,Influencer,25-34
+P00248,2026-05-13,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00249,2026-05-24,Vietnam,Android,Veteran,Diamond,Social Ads,35+
+P00250,2026-05-02,Thailand,Android,Casual,Silver,Organic,18-24
+P00251,2026-05-06,Vietnam,Android,Veteran,Master,Influencer,18-24
+P00252,2026-05-15,Vietnam,Android,Regular,Gold,Organic,18-24
+P00253,2026-05-06,Vietnam,Android,Casual,Silver,Influencer,18-24
+P00254,2026-05-10,Vietnam,Android,Casual,Silver,Organic,18-24
+P00255,2026-05-20,Thailand,Android,New,Silver,Organic,25-34
+P00256,2026-05-05,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P00257,2026-05-21,Vietnam,Android,New,Silver,Social Ads,18-24
+P00258,2026-05-04,Taiwan,Android,Casual,Bronze,Organic,18-24
+P00259,2026-05-06,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00260,2026-05-18,Vietnam,Android,New,Bronze,Organic,25-34
+P00261,2026-05-24,Other,Android,New,Silver,Organic,25-34
+P00262,2026-05-06,Vietnam,Android,Regular,Gold,Referral,25-34
+P00263,2026-05-09,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00264,2026-05-28,Taiwan,Android,Casual,Gold,Organic,18-24
+P00265,2026-05-30,Vietnam,Android,Casual,Silver,Organic,18-24
+P00266,2026-05-18,Vietnam,Android,Casual,Gold,Organic,25-34
+P00267,2026-05-14,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00268,2026-05-11,Taiwan,Android,Regular,Platinum,Organic,18-24
+P00269,2026-05-19,Taiwan,Android,Veteran,Gold,Organic,Under 18
+P00270,2026-05-18,Taiwan,Android,New,Bronze,Organic,25-34
+P00271,2026-05-09,Vietnam,iOS,Veteran,Diamond,Organic,Under 18
+P00272,2026-05-01,Vietnam,Android,Regular,Gold,Influencer,35+
+P00273,2026-05-05,Indonesia,Android,Regular,Platinum,Organic,Under 18
+P00274,2026-05-29,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P00275,2026-05-13,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P00276,2026-05-15,Vietnam,Android,Regular,Platinum,Referral,18-24
+P00277,2026-05-15,Taiwan,iOS,Casual,Bronze,Organic,18-24
+P00278,2026-05-24,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P00279,2026-05-02,Vietnam,Android,Casual,Gold,Influencer,Under 18
+P00280,2026-05-03,Indonesia,Android,New,Bronze,Referral,18-24
+P00281,2026-05-09,Indonesia,Android,Regular,Platinum,Influencer,Under 18
+P00282,2026-05-15,Other,iOS,New,Bronze,Organic,18-24
+P00283,2026-05-21,Vietnam,iOS,Casual,Silver,Referral,35+
+P00284,2026-05-15,Vietnam,Android,New,Bronze,Influencer,18-24
+P00285,2026-05-14,Vietnam,Android,Casual,Gold,Organic,25-34
+P00286,2026-05-29,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00287,2026-05-05,Taiwan,Android,Regular,Platinum,Referral,18-24
+P00288,2026-05-18,Vietnam,iOS,Casual,Platinum,Organic,25-34
+P00289,2026-05-17,Vietnam,iOS,New,Bronze,Influencer,Under 18
+P00290,2026-05-15,Vietnam,Android,Casual,Gold,Organic,25-34
+P00291,2026-05-25,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P00292,2026-05-09,Taiwan,Android,Regular,Diamond,Organic,18-24
+P00293,2026-05-29,Vietnam,Android,Regular,Diamond,Social Ads,35+
+P00294,2026-05-10,Vietnam,Android,Casual,Platinum,Social Ads,18-24
+P00295,2026-05-17,Vietnam,Android,Casual,Bronze,Referral,35+
+P00296,2026-05-16,Vietnam,Android,Veteran,Diamond,Organic,35+
+P00297,2026-05-26,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P00298,2026-05-14,Indonesia,Android,Casual,Silver,Organic,18-24
+P00299,2026-05-09,Vietnam,Android,Casual,Silver,Organic,25-34
+P00300,2026-05-01,Vietnam,Android,New,Gold,Referral,18-24
+P00301,2026-05-11,Thailand,Android,Veteran,Platinum,Organic,25-34
+P00302,2026-05-25,Vietnam,Android,Casual,Silver,Organic,Under 18
+P00303,2026-05-01,Vietnam,iOS,Casual,Silver,Influencer,18-24
+P00304,2026-05-27,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P00305,2026-05-17,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00306,2026-05-05,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00307,2026-05-10,Taiwan,Android,New,Silver,Organic,25-34
+P00308,2026-05-17,Indonesia,iOS,New,Silver,Influencer,18-24
+P00309,2026-05-10,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00310,2026-05-04,Vietnam,Android,New,Silver,Organic,18-24
+P00311,2026-05-20,Vietnam,iOS,Veteran,Platinum,Social Ads,18-24
+P00312,2026-05-21,Vietnam,Android,Veteran,Master,Influencer,18-24
+P00313,2026-05-04,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00314,2026-05-09,Vietnam,Android,Regular,Gold,Influencer,18-24
+P00315,2026-05-08,Vietnam,Android,Casual,Gold,Organic,Under 18
+P00316,2026-05-20,Indonesia,Android,New,Bronze,Social Ads,25-34
+P00317,2026-05-22,Taiwan,iOS,Regular,Platinum,Influencer,Under 18
+P00318,2026-05-22,Vietnam,Android,New,Silver,Organic,35+
+P00319,2026-05-29,Vietnam,Android,New,Bronze,Organic,18-24
+P00320,2026-05-24,Vietnam,iOS,Casual,Silver,Organic,Under 18
+P00321,2026-05-10,Vietnam,Android,New,Bronze,Social Ads,35+
+P00322,2026-05-04,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00323,2026-05-19,Vietnam,Android,Regular,Diamond,Organic,25-34
+P00324,2026-05-28,Vietnam,Android,Regular,Silver,Organic,18-24
+P00325,2026-05-30,Vietnam,Android,Regular,Platinum,Referral,18-24
+P00326,2026-05-07,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P00327,2026-05-08,Vietnam,Android,Casual,Gold,Organic,18-24
+P00328,2026-05-02,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00329,2026-05-05,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00330,2026-05-17,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00331,2026-05-17,Vietnam,Android,Veteran,Diamond,Influencer,Under 18
+P00332,2026-05-12,Vietnam,Android,Casual,Platinum,Social Ads,25-34
+P00333,2026-05-10,Vietnam,Android,New,Bronze,Organic,18-24
+P00334,2026-05-25,Vietnam,Android,Casual,Silver,Social Ads,35+
+P00335,2026-05-14,Vietnam,Android,Casual,Gold,Organic,18-24
+P00336,2026-05-25,Thailand,Android,Casual,Silver,Organic,18-24
+P00337,2026-05-29,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00338,2026-05-10,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P00339,2026-05-07,Vietnam,Android,Casual,Bronze,Referral,25-34
+P00340,2026-05-29,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00341,2026-05-20,Vietnam,Android,Casual,Gold,Organic,18-24
+P00342,2026-05-09,Vietnam,iOS,Veteran,Master,Referral,25-34
+P00343,2026-05-19,Thailand,Android,New,Silver,Social Ads,18-24
+P00344,2026-05-16,Vietnam,iOS,New,Bronze,Organic,18-24
+P00345,2026-05-28,Vietnam,iOS,Regular,Gold,Social Ads,25-34
+P00346,2026-05-08,Vietnam,Android,Regular,Platinum,Referral,18-24
+P00347,2026-05-30,Vietnam,Android,Regular,Diamond,Organic,25-34
+P00348,2026-05-29,Thailand,Android,Regular,Platinum,Organic,25-34
+P00349,2026-05-06,Vietnam,iOS,Regular,Platinum,Organic,Under 18
+P00350,2026-05-05,Vietnam,Android,Casual,Gold,Organic,18-24
+P00351,2026-05-16,Vietnam,iOS,New,Silver,Organic,18-24
+P00352,2026-05-02,Vietnam,Android,New,Silver,Social Ads,25-34
+P00353,2026-05-09,Vietnam,Android,New,Silver,Referral,18-24
+P00354,2026-05-14,Vietnam,Android,Casual,Silver,Influencer,18-24
+P00355,2026-05-30,Vietnam,Android,Casual,Silver,Organic,18-24
+P00356,2026-05-30,Vietnam,Android,Casual,Silver,Organic,Under 18
+P00357,2026-05-05,Other,iOS,Regular,Gold,Organic,Under 18
+P00358,2026-05-27,Vietnam,Android,Casual,Platinum,Organic,18-24
+P00359,2026-05-03,Vietnam,iOS,Regular,Platinum,Social Ads,Under 18
+P00360,2026-05-23,Vietnam,iOS,Regular,Platinum,Organic,Under 18
+P00361,2026-05-26,Vietnam,Android,Casual,Silver,Influencer,25-34
+P00362,2026-05-27,Vietnam,Android,Casual,Silver,Organic,25-34
+P00363,2026-05-07,Vietnam,Android,Regular,Platinum,Social Ads,Under 18
+P00364,2026-05-27,Vietnam,Android,Regular,Gold,Referral,18-24
+P00365,2026-05-04,Vietnam,iOS,Casual,Gold,Social Ads,Under 18
+P00366,2026-05-16,Vietnam,iOS,Casual,Silver,Referral,18-24
+P00367,2026-05-15,Vietnam,iOS,Regular,Gold,Influencer,35+
+P00368,2026-05-10,Thailand,Android,Regular,Gold,Social Ads,18-24
+P00369,2026-05-01,Vietnam,Android,New,Bronze,Organic,Under 18
+P00370,2026-05-24,Vietnam,Android,Casual,Gold,Organic,18-24
+P00371,2026-05-11,Taiwan,iOS,Veteran,Master,Influencer,25-34
+P00372,2026-05-20,Vietnam,Android,New,Bronze,Organic,18-24
+P00373,2026-05-13,Vietnam,Android,Veteran,Master,Referral,35+
+P00374,2026-05-12,Other,Android,New,Silver,Organic,18-24
+P00375,2026-05-27,Vietnam,Android,Regular,Gold,Influencer,Under 18
+P00376,2026-05-03,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00377,2026-05-23,Other,Android,New,Bronze,Referral,25-34
+P00378,2026-05-23,Vietnam,iOS,Veteran,Master,Organic,18-24
+P00379,2026-05-12,Vietnam,iOS,Casual,Silver,Organic,35+
+P00380,2026-05-08,Vietnam,Android,Veteran,Diamond,Influencer,35+
+P00381,2026-05-01,Vietnam,iOS,Casual,Gold,Organic,Under 18
+P00382,2026-05-29,Vietnam,Android,Veteran,Master,Organic,Under 18
+P00383,2026-05-29,Vietnam,iOS,Veteran,Diamond,Referral,18-24
+P00384,2026-05-08,Indonesia,Android,Regular,Platinum,Influencer,25-34
+P00385,2026-05-01,Vietnam,Android,Casual,Bronze,Organic,25-34
+P00386,2026-05-04,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P00387,2026-05-03,Taiwan,Android,Regular,Gold,Organic,35+
+P00388,2026-05-25,Thailand,Android,Veteran,Platinum,Organic,18-24
+P00389,2026-05-27,Vietnam,Android,Casual,Platinum,Social Ads,25-34
+P00390,2026-05-05,Vietnam,Android,Casual,Bronze,Organic,25-34
+P00391,2026-05-23,Vietnam,Android,New,Bronze,Organic,Under 18
+P00392,2026-05-06,Taiwan,Android,Regular,Platinum,Organic,18-24
+P00393,2026-05-12,Vietnam,Android,Veteran,Platinum,Influencer,18-24
+P00394,2026-05-18,Vietnam,Android,New,Bronze,Social Ads,35+
+P00395,2026-05-22,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00396,2026-05-27,Vietnam,Android,Veteran,Diamond,Referral,25-34
+P00397,2026-05-02,Vietnam,Android,New,Silver,Influencer,18-24
+P00398,2026-05-06,Taiwan,Android,New,Bronze,Organic,18-24
+P00399,2026-05-09,Thailand,Android,Regular,Platinum,Referral,35+
+P00400,2026-05-10,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00401,2026-05-30,Vietnam,Android,New,Bronze,Organic,25-34
+P00402,2026-05-24,Vietnam,iOS,Veteran,Platinum,Organic,18-24
+P00403,2026-05-10,Vietnam,Android,Regular,Silver,Organic,Under 18
+P00404,2026-05-30,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P00405,2026-05-15,Vietnam,iOS,Veteran,Platinum,Social Ads,18-24
+P00406,2026-05-16,Vietnam,Android,Regular,Platinum,Referral,25-34
+P00407,2026-05-14,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00408,2026-05-05,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00409,2026-05-29,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P00410,2026-05-01,Vietnam,Android,New,Bronze,Organic,25-34
+P00411,2026-05-06,Vietnam,Android,Regular,Silver,Referral,25-34
+P00412,2026-05-07,Vietnam,iOS,New,Silver,Social Ads,25-34
+P00413,2026-05-09,Vietnam,iOS,Regular,Gold,Influencer,35+
+P00414,2026-05-04,Other,iOS,New,Silver,Influencer,Under 18
+P00415,2026-05-01,Taiwan,Android,Casual,Silver,Organic,Under 18
+P00416,2026-05-21,Vietnam,iOS,Casual,Bronze,Organic,18-24
+P00417,2026-05-30,Vietnam,iOS,Regular,Gold,Organic,18-24
+P00418,2026-05-04,Vietnam,Android,Regular,Gold,Influencer,25-34
+P00419,2026-05-09,Vietnam,Android,New,Silver,Organic,25-34
+P00420,2026-05-16,Other,Android,Veteran,Diamond,Organic,Under 18
+P00421,2026-05-28,Vietnam,Android,Veteran,Platinum,Social Ads,35+
+P00422,2026-05-21,Vietnam,Android,Casual,Silver,Organic,Under 18
+P00423,2026-05-23,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P00424,2026-05-18,Vietnam,Android,Casual,Gold,Organic,18-24
+P00425,2026-05-13,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00426,2026-05-06,Thailand,Android,Regular,Silver,Organic,Under 18
+P00427,2026-05-26,Vietnam,Android,New,Bronze,Referral,35+
+P00428,2026-05-25,Vietnam,iOS,Veteran,Platinum,Social Ads,35+
+P00429,2026-05-01,Vietnam,iOS,Veteran,Diamond,Organic,18-24
+P00430,2026-05-22,Thailand,Android,Veteran,Platinum,Influencer,18-24
+P00431,2026-05-03,Vietnam,Android,Regular,Gold,Influencer,25-34
+P00432,2026-05-23,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P00433,2026-05-25,Vietnam,Android,Veteran,Gold,Referral,18-24
+P00434,2026-05-04,Vietnam,iOS,Casual,Gold,Influencer,18-24
+P00435,2026-05-14,Vietnam,Android,New,Bronze,Organic,25-34
+P00436,2026-05-04,Vietnam,Android,Regular,Gold,Organic,25-34
+P00437,2026-05-18,Vietnam,Android,Casual,Silver,Organic,18-24
+P00438,2026-05-28,Vietnam,Android,Casual,Silver,Social Ads,35+
+P00439,2026-05-03,Vietnam,Android,New,Silver,Referral,18-24
+P00440,2026-05-12,Vietnam,Android,Regular,Platinum,Social Ads,Under 18
+P00441,2026-05-30,Vietnam,iOS,Casual,Silver,Organic,35+
+P00442,2026-05-10,Indonesia,Android,Casual,Gold,Referral,18-24
+P00443,2026-05-04,Vietnam,Android,New,Silver,Social Ads,Under 18
+P00444,2026-05-15,Vietnam,Android,Casual,Gold,Organic,18-24
+P00445,2026-05-16,Vietnam,Android,Veteran,Platinum,Referral,25-34
+P00446,2026-05-20,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P00447,2026-05-10,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00448,2026-05-29,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P00449,2026-05-16,Vietnam,iOS,Casual,Gold,Referral,18-24
+P00450,2026-05-09,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00451,2026-05-29,Indonesia,Android,Regular,Gold,Organic,Under 18
+P00452,2026-05-28,Vietnam,iOS,Regular,Gold,Social Ads,35+
+P00453,2026-05-15,Thailand,Android,New,Bronze,Referral,25-34
+P00454,2026-05-01,Vietnam,Android,New,Bronze,Organic,25-34
+P00455,2026-05-18,Vietnam,Android,Veteran,Diamond,Organic,35+
+P00456,2026-05-17,Vietnam,iOS,Regular,Platinum,Referral,35+
+P00457,2026-05-05,Vietnam,Android,Veteran,Diamond,Influencer,25-34
+P00458,2026-05-20,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00459,2026-05-26,Vietnam,iOS,New,Bronze,Organic,25-34
+P00460,2026-05-04,Other,Android,Regular,Platinum,Organic,18-24
+P00461,2026-05-22,Taiwan,iOS,Casual,Bronze,Social Ads,18-24
+P00462,2026-05-05,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00463,2026-05-23,Vietnam,Android,New,Silver,Influencer,18-24
+P00464,2026-05-13,Vietnam,Android,Casual,Silver,Organic,18-24
+P00465,2026-05-01,Other,iOS,Regular,Platinum,Influencer,25-34
+P00466,2026-05-29,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P00467,2026-05-05,Vietnam,Android,Regular,Gold,Referral,18-24
+P00468,2026-05-18,Vietnam,Android,Casual,Gold,Organic,Under 18
+P00469,2026-05-06,Vietnam,Android,Casual,Platinum,Organic,25-34
+P00470,2026-05-28,Vietnam,Android,Veteran,Master,Organic,18-24
+P00471,2026-05-23,Vietnam,Android,Casual,Silver,Organic,18-24
+P00472,2026-05-25,Vietnam,Android,Casual,Silver,Organic,25-34
+P00473,2026-05-13,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P00474,2026-05-15,Vietnam,Android,Casual,Silver,Referral,18-24
+P00475,2026-05-20,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P00476,2026-05-24,Other,Android,Casual,Bronze,Social Ads,18-24
+P00477,2026-05-26,Vietnam,Android,Veteran,Diamond,Organic,35+
+P00478,2026-05-01,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P00479,2026-05-20,Vietnam,iOS,Veteran,Platinum,Organic,25-34
+P00480,2026-05-04,Vietnam,Android,Regular,Gold,Organic,Under 18
+P00481,2026-05-09,Other,iOS,Casual,Gold,Organic,25-34
+P00482,2026-05-25,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00483,2026-05-08,Other,Android,Veteran,Master,Social Ads,18-24
+P00484,2026-05-24,Vietnam,iOS,Regular,Platinum,Organic,25-34
+P00485,2026-05-14,Vietnam,Android,Regular,Diamond,Organic,25-34
+P00486,2026-05-07,Vietnam,Android,Regular,Diamond,Influencer,18-24
+P00487,2026-05-11,Vietnam,Android,Regular,Gold,Organic,25-34
+P00488,2026-05-16,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00489,2026-05-23,Indonesia,iOS,Casual,Bronze,Organic,18-24
+P00490,2026-05-19,Taiwan,Android,Casual,Platinum,Referral,Under 18
+P00491,2026-05-28,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00492,2026-05-27,Indonesia,Android,New,Silver,Organic,35+
+P00493,2026-05-23,Taiwan,Android,Veteran,Master,Referral,Under 18
+P00494,2026-05-19,Vietnam,iOS,Regular,Gold,Organic,35+
+P00495,2026-05-09,Vietnam,Android,New,Silver,Organic,18-24
+P00496,2026-05-13,Vietnam,iOS,Regular,Silver,Social Ads,25-34
+P00497,2026-05-04,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P00498,2026-05-12,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00499,2026-05-28,Other,Android,Casual,Silver,Organic,35+
+P00500,2026-05-13,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00501,2026-05-04,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P00502,2026-05-20,Vietnam,Android,Regular,Gold,Referral,25-34
+P00503,2026-05-29,Vietnam,Android,New,Bronze,Organic,25-34
+P00504,2026-05-27,Vietnam,iOS,Regular,Diamond,Referral,Under 18
+P00505,2026-05-09,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00506,2026-05-14,Vietnam,Android,Regular,Silver,Influencer,25-34
+P00507,2026-05-16,Vietnam,Android,Casual,Platinum,Referral,25-34
+P00508,2026-05-08,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P00509,2026-05-09,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P00510,2026-05-08,Vietnam,Android,Casual,Silver,Organic,35+
+P00511,2026-05-30,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00512,2026-05-23,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00513,2026-05-26,Vietnam,Android,Veteran,Platinum,Referral,35+
+P00514,2026-05-25,Thailand,Android,Veteran,Diamond,Organic,18-24
+P00515,2026-05-29,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P00516,2026-05-04,Indonesia,Android,Regular,Platinum,Organic,25-34
+P00517,2026-05-27,Taiwan,Android,Regular,Platinum,Social Ads,25-34
+P00518,2026-05-02,Vietnam,Android,New,Silver,Social Ads,35+
+P00519,2026-05-15,Vietnam,Android,Regular,Gold,Organic,25-34
+P00520,2026-05-18,Vietnam,Android,Regular,Gold,Influencer,18-24
+P00521,2026-05-11,Indonesia,Android,Regular,Diamond,Organic,18-24
+P00522,2026-05-05,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P00523,2026-05-06,Vietnam,iOS,New,Bronze,Organic,35+
+P00524,2026-05-25,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P00525,2026-05-10,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00526,2026-05-10,Vietnam,Android,Casual,Platinum,Social Ads,18-24
+P00527,2026-05-28,Vietnam,Android,New,Bronze,Organic,Under 18
+P00528,2026-05-05,Vietnam,Android,New,Bronze,Influencer,18-24
+P00529,2026-05-28,Thailand,Android,Veteran,Diamond,Social Ads,25-34
+P00530,2026-05-28,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P00531,2026-05-18,Vietnam,Android,New,Bronze,Referral,35+
+P00532,2026-05-05,Vietnam,Android,New,Gold,Referral,35+
+P00533,2026-05-05,Other,Android,Casual,Gold,Organic,Under 18
+P00534,2026-05-09,Vietnam,Android,New,Bronze,Referral,25-34
+P00535,2026-05-18,Indonesia,Android,Regular,Gold,Influencer,18-24
+P00536,2026-05-05,Vietnam,iOS,Regular,Gold,Organic,Under 18
+P00537,2026-05-14,Taiwan,Android,Casual,Bronze,Social Ads,18-24
+P00538,2026-05-04,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00539,2026-05-17,Vietnam,iOS,New,Bronze,Social Ads,25-34
+P00540,2026-05-01,Vietnam,Android,Casual,Gold,Referral,18-24
+P00541,2026-05-22,Other,Android,Veteran,Master,Organic,25-34
+P00542,2026-05-02,Indonesia,Android,Regular,Gold,Social Ads,25-34
+P00543,2026-05-06,Vietnam,Android,Veteran,Master,Organic,25-34
+P00544,2026-05-06,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00545,2026-05-25,Vietnam,Android,Casual,Silver,Influencer,25-34
+P00546,2026-05-02,Vietnam,Android,Casual,Gold,Organic,25-34
+P00547,2026-05-13,Vietnam,iOS,Casual,Bronze,Social Ads,Under 18
+P00548,2026-05-18,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P00549,2026-05-16,Vietnam,Android,New,Silver,Influencer,18-24
+P00550,2026-05-21,Vietnam,Android,Veteran,Platinum,Social Ads,25-34
+P00551,2026-05-25,Indonesia,Android,Veteran,Master,Social Ads,25-34
+P00552,2026-05-12,Vietnam,Android,Regular,Gold,Organic,18-24
+P00553,2026-05-25,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P00554,2026-05-10,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P00555,2026-05-30,Vietnam,iOS,Casual,Bronze,Social Ads,25-34
+P00556,2026-05-16,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P00557,2026-05-23,Vietnam,Android,Casual,Gold,Influencer,25-34
+P00558,2026-05-27,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P00559,2026-05-24,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00560,2026-05-26,Vietnam,Android,Regular,Gold,Referral,25-34
+P00561,2026-05-17,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00562,2026-05-02,Vietnam,Android,Regular,Gold,Referral,25-34
+P00563,2026-05-15,Vietnam,Android,Veteran,Gold,Social Ads,18-24
+P00564,2026-05-06,Vietnam,iOS,Casual,Platinum,Referral,Under 18
+P00565,2026-05-27,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P00566,2026-05-08,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P00567,2026-05-07,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P00568,2026-05-08,Thailand,Android,Casual,Silver,Social Ads,18-24
+P00569,2026-05-20,Vietnam,iOS,Veteran,Diamond,Organic,25-34
+P00570,2026-05-18,Vietnam,Android,Casual,Gold,Organic,18-24
+P00571,2026-05-29,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00572,2026-05-13,Vietnam,iOS,New,Bronze,Referral,25-34
+P00573,2026-05-09,Vietnam,Android,Casual,Silver,Organic,18-24
+P00574,2026-05-02,Vietnam,Android,Casual,Silver,Influencer,25-34
+P00575,2026-05-01,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00576,2026-05-12,Vietnam,Android,Casual,Silver,Organic,18-24
+P00577,2026-05-28,Vietnam,Android,Veteran,Diamond,Referral,25-34
+P00578,2026-05-16,Vietnam,iOS,Casual,Gold,Organic,Under 18
+P00579,2026-05-27,Vietnam,Android,Regular,Diamond,Social Ads,35+
+P00580,2026-05-04,Vietnam,Android,New,Gold,Organic,18-24
+P00581,2026-05-03,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00582,2026-05-26,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00583,2026-05-04,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P00584,2026-05-02,Thailand,Android,Regular,Gold,Organic,35+
+P00585,2026-05-13,Thailand,Android,Veteran,Diamond,Influencer,18-24
+P00586,2026-05-28,Taiwan,Android,Regular,Gold,Social Ads,18-24
+P00587,2026-05-21,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P00588,2026-05-03,Vietnam,Android,Casual,Platinum,Organic,Under 18
+P00589,2026-05-26,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P00590,2026-05-26,Vietnam,iOS,Casual,Silver,Influencer,Under 18
+P00591,2026-05-25,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00592,2026-05-28,Vietnam,iOS,Casual,Gold,Organic,18-24
+P00593,2026-05-08,Indonesia,iOS,Regular,Gold,Social Ads,18-24
+P00594,2026-05-30,Vietnam,Android,New,Silver,Social Ads,18-24
+P00595,2026-05-10,Vietnam,Android,New,Gold,Social Ads,Under 18
+P00596,2026-05-25,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P00597,2026-05-18,Vietnam,iOS,Veteran,Platinum,Organic,18-24
+P00598,2026-05-24,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P00599,2026-05-19,Vietnam,Android,Veteran,Gold,Social Ads,Under 18
+P00600,2026-05-20,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00601,2026-05-19,Vietnam,Android,Casual,Bronze,Organic,35+
+P00602,2026-05-24,Vietnam,iOS,New,Bronze,Organic,18-24
+P00603,2026-05-23,Vietnam,iOS,Regular,Gold,Social Ads,Under 18
+P00604,2026-05-05,Vietnam,Android,Casual,Bronze,Organic,25-34
+P00605,2026-05-25,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00606,2026-05-17,Indonesia,Android,New,Bronze,Organic,Under 18
+P00607,2026-05-10,Vietnam,Android,New,Silver,Organic,25-34
+P00608,2026-05-16,Vietnam,iOS,Casual,Bronze,Social Ads,25-34
+P00609,2026-05-30,Other,Android,Casual,Bronze,Organic,35+
+P00610,2026-05-26,Vietnam,iOS,Casual,Bronze,Social Ads,35+
+P00611,2026-05-26,Indonesia,Android,Regular,Platinum,Organic,18-24
+P00612,2026-05-14,Vietnam,Android,Casual,Silver,Organic,25-34
+P00613,2026-05-24,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00614,2026-05-12,Vietnam,Android,Veteran,Gold,Organic,35+
+P00615,2026-05-21,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P00616,2026-05-20,Vietnam,iOS,Regular,Gold,Influencer,18-24
+P00617,2026-05-08,Vietnam,Android,Casual,Silver,Referral,Under 18
+P00618,2026-05-08,Vietnam,Android,New,Silver,Organic,18-24
+P00619,2026-05-02,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00620,2026-05-05,Vietnam,iOS,Veteran,Platinum,Organic,25-34
+P00621,2026-05-14,Vietnam,Android,Regular,Platinum,Referral,18-24
+P00622,2026-05-15,Vietnam,iOS,Casual,Silver,Organic,25-34
+P00623,2026-05-05,Indonesia,Android,Casual,Bronze,Organic,Under 18
+P00624,2026-05-13,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P00625,2026-05-19,Thailand,iOS,Regular,Silver,Organic,18-24
+P00626,2026-05-07,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P00627,2026-05-11,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00628,2026-05-12,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00629,2026-05-16,Indonesia,Android,Regular,Gold,Influencer,18-24
+P00630,2026-05-11,Vietnam,Android,Casual,Gold,Organic,25-34
+P00631,2026-05-23,Thailand,Android,New,Silver,Social Ads,18-24
+P00632,2026-05-10,Other,Android,Veteran,Gold,Social Ads,25-34
+P00633,2026-05-14,Vietnam,iOS,Regular,Diamond,Organic,25-34
+P00634,2026-05-12,Vietnam,Android,Casual,Silver,Referral,Under 18
+P00635,2026-05-06,Vietnam,Android,Regular,Platinum,Influencer,35+
+P00636,2026-05-21,Vietnam,Android,New,Bronze,Referral,25-34
+P00637,2026-05-08,Vietnam,Android,Veteran,Platinum,Social Ads,25-34
+P00638,2026-05-09,Thailand,iOS,Casual,Gold,Organic,25-34
+P00639,2026-05-24,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00640,2026-05-29,Vietnam,Android,Regular,Gold,Organic,35+
+P00641,2026-05-21,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P00642,2026-05-28,Vietnam,Android,New,Silver,Organic,Under 18
+P00643,2026-05-26,Taiwan,Android,Regular,Gold,Organic,25-34
+P00644,2026-05-15,Vietnam,Android,New,Bronze,Organic,18-24
+P00645,2026-05-24,Taiwan,Android,New,Bronze,Influencer,25-34
+P00646,2026-05-10,Vietnam,iOS,Regular,Silver,Organic,18-24
+P00647,2026-05-14,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P00648,2026-05-17,Vietnam,Android,Casual,Bronze,Influencer,35+
+P00649,2026-05-29,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P00650,2026-05-26,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P00651,2026-05-15,Taiwan,Android,Casual,Gold,Social Ads,25-34
+P00652,2026-05-20,Thailand,Android,Casual,Platinum,Influencer,25-34
+P00653,2026-05-07,Vietnam,Android,Casual,Gold,Influencer,25-34
+P00654,2026-05-25,Vietnam,Android,Casual,Silver,Organic,18-24
+P00655,2026-05-17,Taiwan,Android,Casual,Silver,Organic,35+
+P00656,2026-05-16,Thailand,Android,New,Bronze,Social Ads,25-34
+P00657,2026-05-23,Vietnam,Android,New,Bronze,Organic,25-34
+P00658,2026-05-19,Vietnam,Android,Casual,Platinum,Influencer,Under 18
+P00659,2026-05-03,Indonesia,iOS,Veteran,Diamond,Social Ads,18-24
+P00660,2026-05-09,Vietnam,Android,New,Bronze,Influencer,18-24
+P00661,2026-05-06,Vietnam,iOS,Casual,Silver,Referral,18-24
+P00662,2026-05-23,Vietnam,Android,Veteran,Master,Social Ads,Under 18
+P00663,2026-05-02,Vietnam,Android,Veteran,Platinum,Referral,18-24
+P00664,2026-05-07,Thailand,Android,Regular,Diamond,Social Ads,25-34
+P00665,2026-05-18,Vietnam,Android,Casual,Silver,Organic,18-24
+P00666,2026-05-21,Vietnam,Android,Casual,Gold,Influencer,18-24
+P00667,2026-05-16,Other,Android,Casual,Gold,Social Ads,18-24
+P00668,2026-05-26,Other,Android,New,Bronze,Referral,25-34
+P00669,2026-05-28,Indonesia,Android,Casual,Bronze,Organic,18-24
+P00670,2026-05-04,Taiwan,iOS,Regular,Diamond,Organic,18-24
+P00671,2026-05-29,Vietnam,Android,Casual,Silver,Influencer,35+
+P00672,2026-05-19,Other,iOS,Regular,Gold,Organic,25-34
+P00673,2026-05-20,Indonesia,Android,Casual,Silver,Social Ads,18-24
+P00674,2026-05-03,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P00675,2026-05-19,Vietnam,Android,Regular,Platinum,Organic,35+
+P00676,2026-05-22,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P00677,2026-05-18,Vietnam,Android,Casual,Silver,Influencer,25-34
+P00678,2026-05-03,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P00679,2026-05-16,Vietnam,Android,Casual,Bronze,Influencer,25-34
+P00680,2026-05-29,Vietnam,Android,New,Bronze,Influencer,25-34
+P00681,2026-05-22,Vietnam,iOS,Regular,Platinum,Social Ads,35+
+P00682,2026-05-05,Vietnam,Android,New,Silver,Organic,25-34
+P00683,2026-05-29,Indonesia,Android,Casual,Silver,Organic,Under 18
+P00684,2026-05-29,Vietnam,Android,Casual,Gold,Influencer,18-24
+P00685,2026-05-06,Vietnam,Android,Casual,Bronze,Organic,35+
+P00686,2026-05-25,Vietnam,Android,New,Bronze,Organic,18-24
+P00687,2026-05-13,Taiwan,Android,Casual,Platinum,Referral,Under 18
+P00688,2026-05-18,Taiwan,Android,Veteran,Master,Organic,25-34
+P00689,2026-05-14,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00690,2026-05-24,Vietnam,Android,Casual,Silver,Referral,Under 18
+P00691,2026-05-30,Vietnam,Android,New,Bronze,Organic,18-24
+P00692,2026-05-24,Vietnam,Android,Regular,Silver,Organic,18-24
+P00693,2026-05-28,Vietnam,iOS,New,Silver,Organic,25-34
+P00694,2026-05-29,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P00695,2026-05-03,Vietnam,Android,Regular,Platinum,Referral,18-24
+P00696,2026-05-08,Vietnam,iOS,Casual,Silver,Influencer,25-34
+P00697,2026-05-22,Vietnam,Android,Casual,Silver,Referral,18-24
+P00698,2026-05-18,Vietnam,Android,New,Bronze,Organic,25-34
+P00699,2026-05-02,Vietnam,iOS,New,Silver,Social Ads,18-24
+P00700,2026-05-03,Vietnam,Android,Casual,Silver,Organic,18-24
+P00701,2026-05-16,Vietnam,Android,Veteran,Platinum,Referral,18-24
+P00702,2026-05-19,Vietnam,Android,Casual,Silver,Referral,25-34
+P00703,2026-05-06,Other,Android,Regular,Diamond,Organic,35+
+P00704,2026-05-06,Vietnam,Android,Regular,Gold,Influencer,18-24
+P00705,2026-05-04,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P00706,2026-05-17,Vietnam,iOS,New,Bronze,Organic,18-24
+P00707,2026-05-01,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P00708,2026-05-18,Indonesia,Android,Regular,Platinum,Referral,18-24
+P00709,2026-05-15,Thailand,Android,Casual,Silver,Organic,35+
+P00710,2026-05-14,Vietnam,Android,Regular,Gold,Organic,25-34
+P00711,2026-05-21,Thailand,Android,Veteran,Platinum,Referral,18-24
+P00712,2026-05-16,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00713,2026-05-22,Taiwan,Android,Veteran,Platinum,Organic,Under 18
+P00714,2026-05-23,Thailand,Android,Regular,Platinum,Social Ads,18-24
+P00715,2026-05-28,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00716,2026-05-24,Vietnam,Android,Veteran,Master,Organic,35+
+P00717,2026-05-16,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00718,2026-05-15,Vietnam,Android,Regular,Diamond,Influencer,Under 18
+P00719,2026-05-08,Taiwan,Android,Veteran,Diamond,Social Ads,18-24
+P00720,2026-05-18,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P00721,2026-05-05,Vietnam,Android,Regular,Gold,Influencer,35+
+P00722,2026-05-28,Other,Android,Regular,Gold,Organic,25-34
+P00723,2026-05-26,Vietnam,Android,Veteran,Diamond,Influencer,25-34
+P00724,2026-05-04,Vietnam,iOS,Casual,Bronze,Influencer,25-34
+P00725,2026-05-24,Vietnam,Android,Regular,Gold,Referral,Under 18
+P00726,2026-05-04,Thailand,Android,Regular,Gold,Organic,25-34
+P00727,2026-05-22,Vietnam,iOS,Veteran,Gold,Organic,25-34
+P00728,2026-05-03,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00729,2026-05-15,Vietnam,Android,Regular,Platinum,Referral,18-24
+P00730,2026-05-20,Indonesia,Android,Regular,Platinum,Referral,25-34
+P00731,2026-05-22,Vietnam,iOS,Veteran,Diamond,Organic,35+
+P00732,2026-05-13,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P00733,2026-05-28,Other,Android,Regular,Diamond,Organic,35+
+P00734,2026-05-24,Vietnam,iOS,Regular,Platinum,Social Ads,35+
+P00735,2026-05-07,Vietnam,iOS,New,Bronze,Influencer,35+
+P00736,2026-05-21,Vietnam,iOS,Veteran,Master,Influencer,Under 18
+P00737,2026-05-22,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00738,2026-05-11,Vietnam,iOS,Regular,Platinum,Referral,25-34
+P00739,2026-05-23,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00740,2026-05-27,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P00741,2026-05-25,Vietnam,iOS,Casual,Silver,Social Ads,25-34
+P00742,2026-05-23,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P00743,2026-05-20,Vietnam,Android,Veteran,Gold,Influencer,18-24
+P00744,2026-05-09,Vietnam,Android,Regular,Silver,Social Ads,35+
+P00745,2026-05-24,Thailand,iOS,New,Bronze,Organic,18-24
+P00746,2026-05-11,Thailand,Android,Regular,Silver,Organic,35+
+P00747,2026-05-16,Vietnam,iOS,Casual,Silver,Social Ads,18-24
+P00748,2026-05-10,Taiwan,Android,Veteran,Diamond,Social Ads,18-24
+P00749,2026-05-10,Thailand,Android,Casual,Silver,Social Ads,Under 18
+P00750,2026-05-05,Vietnam,Android,Casual,Gold,Organic,18-24
+P00751,2026-05-29,Indonesia,iOS,New,Bronze,Organic,18-24
+P00752,2026-05-05,Taiwan,Android,Regular,Gold,Influencer,25-34
+P00753,2026-05-03,Vietnam,Android,Casual,Gold,Social Ads,35+
+P00754,2026-05-29,Vietnam,Android,Regular,Diamond,Social Ads,Under 18
+P00755,2026-05-17,Vietnam,iOS,Casual,Silver,Organic,Under 18
+P00756,2026-05-14,Vietnam,iOS,Casual,Bronze,Organic,25-34
+P00757,2026-05-23,Vietnam,Android,Casual,Gold,Organic,18-24
+P00758,2026-05-12,Vietnam,Android,Casual,Gold,Organic,18-24
+P00759,2026-05-04,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00760,2026-05-22,Vietnam,Android,New,Bronze,Organic,18-24
+P00761,2026-05-06,Taiwan,iOS,Veteran,Gold,Organic,18-24
+P00762,2026-05-17,Vietnam,Android,Casual,Silver,Referral,Under 18
+P00763,2026-05-29,Vietnam,Android,New,Silver,Organic,25-34
+P00764,2026-05-29,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P00765,2026-05-11,Vietnam,Android,New,Bronze,Organic,18-24
+P00766,2026-05-24,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00767,2026-05-19,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00768,2026-05-15,Vietnam,Android,Casual,Silver,Influencer,35+
+P00769,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00770,2026-05-12,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P00771,2026-05-20,Vietnam,Android,Veteran,Platinum,Referral,18-24
+P00772,2026-05-30,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00773,2026-05-01,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00774,2026-05-22,Vietnam,Android,Regular,Diamond,Organic,18-24
+P00775,2026-05-26,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00776,2026-05-29,Vietnam,Android,Casual,Silver,Influencer,18-24
+P00777,2026-05-13,Vietnam,Android,Regular,Gold,Organic,Under 18
+P00778,2026-05-04,Vietnam,Android,New,Bronze,Referral,18-24
+P00779,2026-05-09,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P00780,2026-05-26,Thailand,Android,Veteran,Diamond,Organic,18-24
+P00781,2026-05-27,Vietnam,Android,New,Bronze,Organic,18-24
+P00782,2026-05-20,Vietnam,Android,Veteran,Platinum,Social Ads,35+
+P00783,2026-05-04,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P00784,2026-05-04,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P00785,2026-05-15,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00786,2026-05-18,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P00787,2026-05-01,Vietnam,Android,Veteran,Diamond,Referral,25-34
+P00788,2026-05-21,Vietnam,iOS,New,Silver,Organic,Under 18
+P00789,2026-05-17,Vietnam,iOS,Casual,Gold,Social Ads,35+
+P00790,2026-05-01,Taiwan,Android,Regular,Diamond,Influencer,25-34
+P00791,2026-05-03,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00792,2026-05-14,Vietnam,Android,Casual,Silver,Referral,35+
+P00793,2026-05-22,Vietnam,Android,New,Silver,Referral,25-34
+P00794,2026-05-25,Vietnam,Android,New,Bronze,Organic,35+
+P00795,2026-05-13,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00796,2026-05-09,Vietnam,Android,Regular,Platinum,Social Ads,35+
+P00797,2026-05-30,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P00798,2026-05-14,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P00799,2026-05-10,Vietnam,Android,Casual,Silver,Organic,35+
+P00800,2026-05-14,Vietnam,Android,Casual,Bronze,Referral,18-24
+P00801,2026-05-01,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P00802,2026-05-10,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P00803,2026-05-16,Vietnam,Android,Casual,Silver,Organic,Under 18
+P00804,2026-05-28,Vietnam,Android,New,Bronze,Referral,18-24
+P00805,2026-05-23,Vietnam,Android,New,Silver,Influencer,18-24
+P00806,2026-05-24,Taiwan,Android,New,Silver,Influencer,18-24
+P00807,2026-05-17,Vietnam,iOS,Regular,Platinum,Influencer,25-34
+P00808,2026-05-04,Vietnam,iOS,Regular,Diamond,Organic,Under 18
+P00809,2026-05-12,Vietnam,iOS,Veteran,Diamond,Organic,25-34
+P00810,2026-05-30,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00811,2026-05-02,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P00812,2026-05-27,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00813,2026-05-21,Vietnam,Android,Regular,Gold,Organic,35+
+P00814,2026-05-09,Vietnam,Android,New,Bronze,Referral,Under 18
+P00815,2026-05-24,Other,Android,Casual,Silver,Organic,18-24
+P00816,2026-05-26,Vietnam,Android,Casual,Bronze,Influencer,35+
+P00817,2026-05-02,Vietnam,iOS,Casual,Silver,Social Ads,25-34
+P00818,2026-05-04,Vietnam,iOS,Casual,Bronze,Organic,Under 18
+P00819,2026-05-20,Vietnam,Android,Regular,Gold,Organic,25-34
+P00820,2026-05-30,Taiwan,Android,Veteran,Master,Social Ads,25-34
+P00821,2026-05-01,Thailand,Android,Regular,Platinum,Influencer,18-24
+P00822,2026-05-20,Indonesia,Android,Regular,Diamond,Organic,25-34
+P00823,2026-05-05,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P00824,2026-05-20,Vietnam,Android,New,Bronze,Social Ads,18-24
+P00825,2026-05-19,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00826,2026-05-03,Vietnam,iOS,Regular,Platinum,Social Ads,18-24
+P00827,2026-05-21,Taiwan,iOS,Casual,Bronze,Organic,18-24
+P00828,2026-05-27,Vietnam,Android,Casual,Gold,Influencer,18-24
+P00829,2026-05-26,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P00830,2026-05-01,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00831,2026-05-08,Thailand,Android,Casual,Silver,Influencer,25-34
+P00832,2026-05-08,Vietnam,Android,Regular,Platinum,Organic,25-34
+P00833,2026-05-14,Vietnam,Android,Casual,Silver,Referral,25-34
+P00834,2026-05-05,Vietnam,Android,Casual,Platinum,Social Ads,18-24
+P00835,2026-05-26,Taiwan,Android,Casual,Silver,Organic,18-24
+P00836,2026-05-24,Vietnam,Android,Casual,Bronze,Influencer,25-34
+P00837,2026-05-25,Vietnam,iOS,Regular,Silver,Organic,Under 18
+P00838,2026-05-06,Vietnam,Android,New,Bronze,Influencer,18-24
+P00839,2026-05-01,Taiwan,Android,Regular,Diamond,Referral,Under 18
+P00840,2026-05-28,Other,iOS,Casual,Gold,Social Ads,18-24
+P00841,2026-05-09,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P00842,2026-05-20,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P00843,2026-05-28,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P00844,2026-05-02,Vietnam,Android,Regular,Gold,Organic,Under 18
+P00845,2026-05-01,Vietnam,Android,Veteran,Diamond,Referral,18-24
+P00846,2026-05-01,Vietnam,Android,Regular,Silver,Organic,18-24
+P00847,2026-05-05,Thailand,Android,Regular,Gold,Organic,25-34
+P00848,2026-05-02,Vietnam,iOS,Regular,Gold,Organic,35+
+P00849,2026-05-25,Vietnam,Android,Casual,Bronze,Referral,35+
+P00850,2026-05-19,Vietnam,Android,Casual,Platinum,Referral,Under 18
+P00851,2026-05-30,Vietnam,Android,Casual,Platinum,Organic,18-24
+P00852,2026-05-25,Vietnam,iOS,Casual,Silver,Organic,18-24
+P00853,2026-05-29,Vietnam,Android,Casual,Gold,Influencer,25-34
+P00854,2026-05-08,Vietnam,Android,Casual,Silver,Organic,25-34
+P00855,2026-05-09,Vietnam,iOS,Regular,Gold,Referral,25-34
+P00856,2026-05-26,Vietnam,Android,Casual,Silver,Referral,18-24
+P00857,2026-05-08,Vietnam,Android,Regular,Gold,Influencer,18-24
+P00858,2026-05-02,Vietnam,Android,Casual,Silver,Organic,35+
+P00859,2026-05-21,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P00860,2026-05-25,Vietnam,Android,New,Bronze,Referral,25-34
+P00861,2026-05-30,Vietnam,Android,Casual,Bronze,Organic,25-34
+P00862,2026-05-28,Vietnam,iOS,New,Silver,Referral,Under 18
+P00863,2026-05-04,Vietnam,Android,Regular,Silver,Organic,35+
+P00864,2026-05-24,Indonesia,Android,Casual,Silver,Referral,25-34
+P00865,2026-05-26,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P00866,2026-05-21,Vietnam,iOS,Casual,Silver,Organic,Under 18
+P00867,2026-05-25,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P00868,2026-05-26,Thailand,Android,Casual,Bronze,Organic,25-34
+P00869,2026-05-14,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P00870,2026-05-02,Indonesia,Android,Casual,Silver,Referral,Under 18
+P00871,2026-05-14,Vietnam,iOS,Casual,Gold,Organic,18-24
+P00872,2026-05-07,Thailand,Android,Casual,Silver,Referral,Under 18
+P00873,2026-05-04,Vietnam,Android,New,Bronze,Organic,25-34
+P00874,2026-05-04,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P00875,2026-05-21,Vietnam,Android,Veteran,Platinum,Referral,Under 18
+P00876,2026-05-16,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00877,2026-05-17,Thailand,iOS,New,Bronze,Referral,Under 18
+P00878,2026-05-23,Taiwan,Android,Veteran,Platinum,Referral,Under 18
+P00879,2026-05-17,Vietnam,Android,New,Silver,Social Ads,18-24
+P00880,2026-05-19,Vietnam,Android,Casual,Bronze,Influencer,18-24
+P00881,2026-05-03,Vietnam,Android,Regular,Silver,Organic,18-24
+P00882,2026-05-26,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P00883,2026-05-14,Vietnam,Android,Regular,Gold,Organic,18-24
+P00884,2026-05-05,Vietnam,iOS,Casual,Gold,Influencer,18-24
+P00885,2026-05-25,Vietnam,iOS,Veteran,Master,Social Ads,18-24
+P00886,2026-05-23,Taiwan,iOS,New,Gold,Social Ads,25-34
+P00887,2026-05-02,Vietnam,Android,Veteran,Diamond,Referral,18-24
+P00888,2026-05-06,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P00889,2026-05-01,Vietnam,iOS,Veteran,Diamond,Referral,25-34
+P00890,2026-05-09,Indonesia,Android,Casual,Silver,Organic,25-34
+P00891,2026-05-03,Vietnam,Android,New,Bronze,Organic,Under 18
+P00892,2026-05-22,Vietnam,iOS,Regular,Gold,Social Ads,25-34
+P00893,2026-05-16,Vietnam,Android,Regular,Silver,Organic,25-34
+P00894,2026-05-30,Taiwan,Android,Regular,Gold,Social Ads,Under 18
+P00895,2026-05-23,Vietnam,Android,Veteran,Platinum,Influencer,35+
+P00896,2026-05-19,Thailand,Android,Regular,Gold,Influencer,18-24
+P00897,2026-05-16,Vietnam,Android,Casual,Gold,Organic,25-34
+P00898,2026-05-02,Thailand,Android,Casual,Bronze,Organic,35+
+P00899,2026-05-03,Vietnam,iOS,New,Bronze,Organic,35+
+P00900,2026-05-19,Indonesia,Android,Casual,Platinum,Social Ads,18-24
+P00901,2026-05-01,Vietnam,Android,New,Bronze,Organic,25-34
+P00902,2026-05-02,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00903,2026-05-07,Vietnam,iOS,Regular,Platinum,Influencer,18-24
+P00904,2026-05-27,Vietnam,iOS,Regular,Gold,Referral,25-34
+P00905,2026-05-14,Vietnam,Android,Casual,Silver,Influencer,18-24
+P00906,2026-05-22,Vietnam,iOS,Regular,Platinum,Organic,25-34
+P00907,2026-05-13,Vietnam,Android,Regular,Platinum,Social Ads,Under 18
+P00908,2026-05-06,Thailand,Android,Veteran,Diamond,Organic,18-24
+P00909,2026-05-12,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P00910,2026-05-03,Taiwan,Android,Regular,Gold,Organic,18-24
+P00911,2026-05-24,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P00912,2026-05-06,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P00913,2026-05-12,Taiwan,Android,Veteran,Diamond,Organic,35+
+P00914,2026-05-30,Vietnam,iOS,Casual,Gold,Social Ads,25-34
+P00915,2026-05-18,Vietnam,Android,Casual,Gold,Referral,25-34
+P00916,2026-05-14,Vietnam,iOS,Casual,Gold,Organic,Under 18
+P00917,2026-05-17,Vietnam,Android,Regular,Gold,Influencer,18-24
+P00918,2026-05-24,Vietnam,iOS,Regular,Platinum,Organic,25-34
+P00919,2026-05-08,Vietnam,Android,Regular,Gold,Organic,Under 18
+P00920,2026-05-20,Taiwan,Android,Casual,Silver,Referral,18-24
+P00921,2026-05-27,Vietnam,Android,Casual,Gold,Organic,35+
+P00922,2026-05-18,Vietnam,iOS,Veteran,Diamond,Influencer,Under 18
+P00923,2026-05-14,Vietnam,Android,Casual,Silver,Organic,35+
+P00924,2026-05-05,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P00925,2026-05-08,Vietnam,iOS,Casual,Silver,Social Ads,18-24
+P00926,2026-05-29,Other,Android,Regular,Gold,Influencer,18-24
+P00927,2026-05-17,Vietnam,Android,Regular,Gold,Influencer,35+
+P00928,2026-05-10,Vietnam,Android,Veteran,Master,Social Ads,25-34
+P00929,2026-05-13,Thailand,Android,New,Bronze,Organic,25-34
+P00930,2026-05-18,Vietnam,Android,Veteran,Master,Organic,18-24
+P00931,2026-05-17,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P00932,2026-05-21,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P00933,2026-05-08,Vietnam,Android,Regular,Platinum,Organic,18-24
+P00934,2026-05-20,Vietnam,Android,New,Silver,Referral,25-34
+P00935,2026-05-14,Taiwan,iOS,Casual,Silver,Organic,25-34
+P00936,2026-05-29,Vietnam,Android,Casual,Gold,Organic,25-34
+P00937,2026-05-05,Vietnam,Android,Casual,Gold,Referral,Under 18
+P00938,2026-05-05,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P00939,2026-05-14,Vietnam,Android,Casual,Bronze,Influencer,18-24
+P00940,2026-05-16,Vietnam,Android,New,Bronze,Organic,35+
+P00941,2026-05-21,Taiwan,Android,New,Silver,Organic,18-24
+P00942,2026-05-13,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P00943,2026-05-28,Thailand,Android,Casual,Silver,Organic,18-24
+P00944,2026-05-15,Vietnam,iOS,Regular,Platinum,Social Ads,18-24
+P00945,2026-05-04,Vietnam,Android,New,Bronze,Organic,18-24
+P00946,2026-05-04,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P00947,2026-05-30,Thailand,Android,Casual,Gold,Organic,25-34
+P00948,2026-05-05,Vietnam,Android,New,Silver,Organic,18-24
+P00949,2026-05-29,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00950,2026-05-09,Vietnam,iOS,Casual,Gold,Influencer,25-34
+P00951,2026-05-03,Vietnam,Android,Casual,Silver,Social Ads,35+
+P00952,2026-05-10,Other,Android,Veteran,Master,Organic,18-24
+P00953,2026-05-19,Thailand,Android,Veteran,Gold,Social Ads,35+
+P00954,2026-05-13,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P00955,2026-05-24,Vietnam,iOS,New,Silver,Organic,25-34
+P00956,2026-05-19,Vietnam,Android,Regular,Platinum,Referral,25-34
+P00957,2026-05-13,Vietnam,Android,Veteran,Platinum,Social Ads,18-24
+P00958,2026-05-20,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P00959,2026-05-30,Vietnam,iOS,New,Bronze,Organic,25-34
+P00960,2026-05-13,Vietnam,iOS,Casual,Gold,Organic,18-24
+P00961,2026-05-05,Vietnam,Android,Casual,Silver,Influencer,Under 18
+P00962,2026-05-13,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P00963,2026-05-26,Vietnam,iOS,Regular,Platinum,Social Ads,25-34
+P00964,2026-05-07,Other,Android,Casual,Silver,Referral,18-24
+P00965,2026-05-29,Vietnam,Android,Casual,Bronze,Organic,18-24
+P00966,2026-05-18,Vietnam,Android,New,Bronze,Influencer,35+
+P00967,2026-05-19,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P00968,2026-05-10,Vietnam,Android,New,Bronze,Organic,18-24
+P00969,2026-05-28,Vietnam,Android,Casual,Silver,Organic,18-24
+P00970,2026-05-02,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P00971,2026-05-09,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P00972,2026-05-13,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P00973,2026-05-15,Other,iOS,Regular,Gold,Social Ads,Under 18
+P00974,2026-05-15,Vietnam,iOS,Casual,Platinum,Organic,Under 18
+P00975,2026-05-05,Vietnam,Android,New,Bronze,Social Ads,25-34
+P00976,2026-05-07,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P00977,2026-05-03,Vietnam,Android,New,Silver,Organic,Under 18
+P00978,2026-05-18,Taiwan,Android,New,Bronze,Influencer,25-34
+P00979,2026-05-11,Vietnam,Android,Casual,Gold,Organic,Under 18
+P00980,2026-05-17,Vietnam,iOS,Regular,Platinum,Referral,25-34
+P00981,2026-05-18,Vietnam,Android,New,Gold,Organic,18-24
+P00982,2026-05-22,Vietnam,Android,Casual,Platinum,Organic,18-24
+P00983,2026-05-17,Other,Android,Regular,Gold,Social Ads,Under 18
+P00984,2026-05-20,Vietnam,Android,Casual,Gold,Organic,Under 18
+P00985,2026-05-18,Vietnam,Android,Casual,Silver,Organic,25-34
+P00986,2026-05-20,Indonesia,Android,New,Bronze,Organic,18-24
+P00987,2026-05-19,Thailand,iOS,Casual,Silver,Social Ads,Under 18
+P00988,2026-05-10,Thailand,Android,Casual,Bronze,Social Ads,18-24
+P00989,2026-05-08,Vietnam,Android,Veteran,Gold,Organic,18-24
+P00990,2026-05-24,Vietnam,Android,Veteran,Gold,Organic,Under 18
+P00991,2026-05-11,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P00992,2026-05-17,Vietnam,Android,Casual,Silver,Referral,18-24
+P00993,2026-05-06,Vietnam,Android,New,Silver,Organic,25-34
+P00994,2026-05-13,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P00995,2026-05-16,Vietnam,iOS,Casual,Gold,Social Ads,18-24
+P00996,2026-05-19,Vietnam,Android,New,Silver,Social Ads,35+
+P00997,2026-05-16,Vietnam,iOS,New,Silver,Referral,18-24
+P00998,2026-05-11,Vietnam,Android,Casual,Silver,Organic,18-24
+P00999,2026-05-29,Vietnam,iOS,Casual,Gold,Influencer,25-34
+P01000,2026-05-16,Vietnam,Android,Casual,Gold,Organic,25-34
+P01001,2026-05-25,Vietnam,Android,Regular,Platinum,Social Ads,Under 18
+P01002,2026-05-23,Vietnam,Android,Casual,Gold,Organic,35+
+P01003,2026-05-17,Vietnam,iOS,Veteran,Diamond,Organic,35+
+P01004,2026-05-27,Vietnam,Android,Casual,Silver,Organic,18-24
+P01005,2026-05-04,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01006,2026-05-28,Vietnam,Android,Casual,Silver,Referral,25-34
+P01007,2026-05-26,Vietnam,Android,Casual,Gold,Influencer,35+
+P01008,2026-05-16,Other,Android,New,Bronze,Organic,18-24
+P01009,2026-05-23,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P01010,2026-05-16,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P01011,2026-05-09,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P01012,2026-05-24,Vietnam,Android,New,Gold,Organic,25-34
+P01013,2026-05-08,Vietnam,iOS,Veteran,Gold,Social Ads,18-24
+P01014,2026-05-10,Vietnam,Android,New,Silver,Organic,25-34
+P01015,2026-05-16,Indonesia,Android,Regular,Gold,Social Ads,18-24
+P01016,2026-05-26,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01017,2026-05-12,Vietnam,Android,Casual,Silver,Organic,25-34
+P01018,2026-05-15,Thailand,Android,Casual,Bronze,Social Ads,18-24
+P01019,2026-05-02,Vietnam,Android,New,Bronze,Social Ads,18-24
+P01020,2026-05-04,Vietnam,Android,Regular,Platinum,Referral,18-24
+P01021,2026-05-02,Vietnam,iOS,Casual,Platinum,Organic,25-34
+P01022,2026-05-03,Vietnam,Android,Casual,Platinum,Influencer,18-24
+P01023,2026-05-27,Vietnam,Android,Casual,Silver,Referral,25-34
+P01024,2026-05-26,Other,Android,Veteran,Diamond,Social Ads,18-24
+P01025,2026-05-25,Vietnam,Android,Regular,Silver,Referral,25-34
+P01026,2026-05-02,Vietnam,Android,Veteran,Diamond,Referral,18-24
+P01027,2026-05-03,Indonesia,Android,Regular,Platinum,Influencer,Under 18
+P01028,2026-05-09,Vietnam,Android,Regular,Gold,Referral,18-24
+P01029,2026-05-17,Taiwan,Android,Casual,Silver,Social Ads,Under 18
+P01030,2026-05-11,Vietnam,Android,Veteran,Master,Social Ads,25-34
+P01031,2026-05-15,Vietnam,Android,Regular,Silver,Referral,25-34
+P01032,2026-05-06,Vietnam,Android,Casual,Bronze,Influencer,25-34
+P01033,2026-05-22,Vietnam,Android,Regular,Gold,Organic,25-34
+P01034,2026-05-10,Vietnam,Android,Regular,Gold,Organic,25-34
+P01035,2026-05-02,Other,Android,New,Bronze,Organic,35+
+P01036,2026-05-23,Indonesia,Android,Casual,Silver,Influencer,25-34
+P01037,2026-05-28,Taiwan,iOS,Casual,Bronze,Organic,18-24
+P01038,2026-05-01,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P01039,2026-05-14,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P01040,2026-05-25,Vietnam,iOS,Veteran,Master,Organic,25-34
+P01041,2026-05-22,Vietnam,iOS,Casual,Gold,Referral,18-24
+P01042,2026-05-26,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P01043,2026-05-13,Vietnam,Android,New,Bronze,Organic,25-34
+P01044,2026-05-12,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01045,2026-05-22,Vietnam,iOS,Casual,Platinum,Influencer,18-24
+P01046,2026-05-05,Vietnam,iOS,Casual,Platinum,Social Ads,25-34
+P01047,2026-05-08,Vietnam,Android,Casual,Silver,Organic,18-24
+P01048,2026-05-19,Vietnam,Android,Casual,Silver,Organic,18-24
+P01049,2026-05-21,Other,iOS,Casual,Silver,Referral,18-24
+P01050,2026-05-04,Vietnam,Android,Regular,Gold,Influencer,18-24
+P01051,2026-05-16,Vietnam,Android,Veteran,Master,Social Ads,18-24
+P01052,2026-05-11,Vietnam,iOS,Regular,Gold,Organic,Under 18
+P01053,2026-05-16,Vietnam,Android,Regular,Gold,Referral,25-34
+P01054,2026-05-29,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01055,2026-05-03,Thailand,Android,Veteran,Platinum,Organic,Under 18
+P01056,2026-05-30,Vietnam,Android,Veteran,Platinum,Referral,18-24
+P01057,2026-05-14,Vietnam,Android,Casual,Gold,Referral,18-24
+P01058,2026-05-24,Vietnam,Android,Veteran,Platinum,Influencer,18-24
+P01059,2026-05-13,Vietnam,Android,Casual,Silver,Influencer,18-24
+P01060,2026-05-10,Other,Android,Regular,Gold,Organic,18-24
+P01061,2026-05-24,Taiwan,Android,Veteran,Platinum,Social Ads,18-24
+P01062,2026-05-21,Vietnam,iOS,Regular,Silver,Organic,25-34
+P01063,2026-05-05,Thailand,Android,New,Bronze,Social Ads,18-24
+P01064,2026-05-22,Vietnam,iOS,Regular,Silver,Organic,35+
+P01065,2026-05-23,Vietnam,Android,New,Bronze,Organic,18-24
+P01066,2026-05-12,Indonesia,Android,Regular,Platinum,Referral,25-34
+P01067,2026-05-28,Vietnam,iOS,Casual,Gold,Organic,18-24
+P01068,2026-05-20,Other,iOS,Regular,Diamond,Influencer,25-34
+P01069,2026-05-11,Vietnam,Android,Veteran,Diamond,Organic,35+
+P01070,2026-05-01,Vietnam,Android,Casual,Gold,Organic,18-24
+P01071,2026-05-21,Vietnam,Android,Casual,Gold,Organic,18-24
+P01072,2026-05-07,Taiwan,Android,Regular,Gold,Organic,35+
+P01073,2026-05-23,Vietnam,Android,Casual,Silver,Organic,35+
+P01074,2026-05-16,Thailand,Android,New,Bronze,Organic,35+
+P01075,2026-05-15,Vietnam,Android,New,Silver,Social Ads,Under 18
+P01076,2026-05-05,Vietnam,iOS,Casual,Silver,Social Ads,Under 18
+P01077,2026-05-22,Vietnam,Android,Regular,Gold,Organic,18-24
+P01078,2026-05-05,Vietnam,iOS,Regular,Diamond,Organic,25-34
+P01079,2026-05-13,Vietnam,Android,New,Bronze,Organic,Under 18
+P01080,2026-05-26,Vietnam,iOS,Casual,Platinum,Organic,18-24
+P01081,2026-05-28,Vietnam,Android,Casual,Gold,Organic,18-24
+P01082,2026-05-30,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P01083,2026-05-29,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P01084,2026-05-17,Indonesia,Android,Casual,Bronze,Influencer,18-24
+P01085,2026-05-07,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P01086,2026-05-26,Thailand,Android,Veteran,Diamond,Social Ads,18-24
+P01087,2026-05-25,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01088,2026-05-30,Thailand,Android,Regular,Gold,Organic,18-24
+P01089,2026-05-20,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P01090,2026-05-05,Vietnam,iOS,New,Bronze,Organic,18-24
+P01091,2026-05-16,Vietnam,Android,New,Bronze,Organic,25-34
+P01092,2026-05-14,Vietnam,Android,Regular,Platinum,Referral,18-24
+P01093,2026-05-26,Vietnam,Android,Veteran,Master,Organic,Under 18
+P01094,2026-05-12,Vietnam,Android,Casual,Gold,Organic,25-34
+P01095,2026-05-10,Taiwan,Android,Casual,Gold,Referral,18-24
+P01096,2026-05-03,Vietnam,Android,Casual,Silver,Organic,18-24
+P01097,2026-05-26,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01098,2026-05-23,Other,Android,Regular,Gold,Organic,18-24
+P01099,2026-05-02,Vietnam,iOS,Regular,Gold,Organic,Under 18
+P01100,2026-05-14,Vietnam,Android,Veteran,Gold,Referral,18-24
+P01101,2026-05-15,Other,Android,Casual,Silver,Social Ads,Under 18
+P01102,2026-05-15,Vietnam,Android,Regular,Gold,Organic,18-24
+P01103,2026-05-28,Indonesia,Android,Regular,Platinum,Organic,25-34
+P01104,2026-05-05,Thailand,Android,Casual,Bronze,Organic,25-34
+P01105,2026-05-10,Vietnam,Android,Veteran,Platinum,Social Ads,Under 18
+P01106,2026-05-06,Vietnam,Android,New,Bronze,Organic,Under 18
+P01107,2026-05-08,Vietnam,iOS,Regular,Platinum,Organic,25-34
+P01108,2026-05-28,Indonesia,Android,Regular,Platinum,Social Ads,18-24
+P01109,2026-05-29,Taiwan,iOS,Veteran,Platinum,Influencer,25-34
+P01110,2026-05-02,Vietnam,Android,Regular,Gold,Referral,18-24
+P01111,2026-05-19,Vietnam,Android,Casual,Platinum,Influencer,Under 18
+P01112,2026-05-07,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P01113,2026-05-06,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P01114,2026-05-09,Taiwan,Android,Regular,Platinum,Referral,18-24
+P01115,2026-05-06,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P01116,2026-05-15,Vietnam,iOS,Casual,Gold,Organic,Under 18
+P01117,2026-05-30,Indonesia,Android,Regular,Gold,Organic,25-34
+P01118,2026-05-18,Vietnam,iOS,Veteran,Diamond,Referral,18-24
+P01119,2026-05-22,Vietnam,Android,Casual,Bronze,Referral,25-34
+P01120,2026-05-15,Vietnam,Android,Casual,Gold,Influencer,18-24
+P01121,2026-05-01,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01122,2026-05-03,Vietnam,Android,Regular,Silver,Referral,18-24
+P01123,2026-05-09,Vietnam,Android,Veteran,Master,Organic,35+
+P01124,2026-05-08,Vietnam,iOS,Casual,Gold,Organic,Under 18
+P01125,2026-05-26,Vietnam,iOS,Veteran,Platinum,Social Ads,Under 18
+P01126,2026-05-26,Vietnam,Android,New,Gold,Influencer,25-34
+P01127,2026-05-26,Vietnam,Android,Regular,Gold,Referral,Under 18
+P01128,2026-05-20,Indonesia,Android,Casual,Silver,Organic,18-24
+P01129,2026-05-17,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01130,2026-05-20,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P01131,2026-05-13,Taiwan,Android,Regular,Platinum,Organic,18-24
+P01132,2026-05-21,Vietnam,iOS,Regular,Platinum,Influencer,25-34
+P01133,2026-05-24,Vietnam,Android,Casual,Bronze,Organic,25-34
+P01134,2026-05-23,Taiwan,Android,Regular,Gold,Organic,18-24
+P01135,2026-05-19,Vietnam,Android,Regular,Gold,Organic,18-24
+P01136,2026-05-02,Vietnam,iOS,New,Silver,Social Ads,25-34
+P01137,2026-05-22,Vietnam,Android,Regular,Gold,Influencer,25-34
+P01138,2026-05-11,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P01139,2026-05-23,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P01140,2026-05-17,Vietnam,iOS,Regular,Gold,Referral,25-34
+P01141,2026-05-27,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01142,2026-05-11,Thailand,Android,Regular,Platinum,Organic,35+
+P01143,2026-05-28,Vietnam,Android,New,Silver,Organic,18-24
+P01144,2026-05-26,Vietnam,Android,Casual,Bronze,Referral,25-34
+P01145,2026-05-10,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P01146,2026-05-15,Indonesia,Android,Casual,Gold,Organic,25-34
+P01147,2026-05-16,Vietnam,iOS,New,Bronze,Organic,25-34
+P01148,2026-05-24,Vietnam,Android,Regular,Platinum,Organic,25-34
+P01149,2026-05-21,Vietnam,Android,Casual,Gold,Organic,18-24
+P01150,2026-05-26,Vietnam,Android,Casual,Silver,Organic,Under 18
+P01151,2026-05-12,Vietnam,Android,Casual,Silver,Organic,18-24
+P01152,2026-05-16,Taiwan,iOS,Regular,Platinum,Organic,25-34
+P01153,2026-05-13,Vietnam,Android,Casual,Platinum,Organic,Under 18
+P01154,2026-05-28,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01155,2026-05-10,Vietnam,iOS,Regular,Platinum,Organic,35+
+P01156,2026-05-18,Vietnam,iOS,New,Silver,Influencer,35+
+P01157,2026-05-04,Vietnam,Android,Veteran,Master,Organic,25-34
+P01158,2026-05-26,Thailand,Android,New,Gold,Referral,25-34
+P01159,2026-05-12,Vietnam,iOS,Casual,Bronze,Referral,Under 18
+P01160,2026-05-11,Vietnam,Android,Casual,Bronze,Referral,18-24
+P01161,2026-05-18,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01162,2026-05-15,Vietnam,Android,Casual,Silver,Organic,25-34
+P01163,2026-05-26,Vietnam,iOS,Veteran,Diamond,Social Ads,18-24
+P01164,2026-05-16,Vietnam,Android,Casual,Gold,Organic,Under 18
+P01165,2026-05-16,Vietnam,Android,Regular,Diamond,Organic,25-34
+P01166,2026-05-04,Indonesia,Android,Casual,Silver,Organic,18-24
+P01167,2026-05-01,Taiwan,Android,New,Silver,Social Ads,25-34
+P01168,2026-05-12,Thailand,Android,Casual,Bronze,Influencer,18-24
+P01169,2026-05-30,Taiwan,Android,Regular,Platinum,Organic,25-34
+P01170,2026-05-28,Vietnam,Android,Casual,Bronze,Referral,18-24
+P01171,2026-05-19,Vietnam,iOS,Veteran,Diamond,Influencer,25-34
+P01172,2026-05-19,Vietnam,Android,Regular,Platinum,Organic,25-34
+P01173,2026-05-12,Taiwan,iOS,Veteran,Diamond,Organic,18-24
+P01174,2026-05-06,Vietnam,Android,Casual,Silver,Organic,18-24
+P01175,2026-05-01,Vietnam,Android,Regular,Gold,Referral,35+
+P01176,2026-05-11,Vietnam,Android,Regular,Silver,Influencer,18-24
+P01177,2026-05-10,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P01178,2026-05-06,Vietnam,Android,Veteran,Master,Social Ads,Under 18
+P01179,2026-05-08,Vietnam,Android,Regular,Diamond,Organic,25-34
+P01180,2026-05-01,Vietnam,iOS,Veteran,Platinum,Referral,18-24
+P01181,2026-05-19,Taiwan,Android,Regular,Gold,Referral,18-24
+P01182,2026-05-28,Vietnam,iOS,New,Bronze,Influencer,18-24
+P01183,2026-05-21,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01184,2026-05-14,Vietnam,Android,Casual,Silver,Organic,18-24
+P01185,2026-05-13,Vietnam,Android,Veteran,Gold,Organic,25-34
+P01186,2026-05-10,Vietnam,Android,Regular,Gold,Organic,25-34
+P01187,2026-05-05,Vietnam,Android,New,Bronze,Social Ads,35+
+P01188,2026-05-18,Vietnam,Android,New,Bronze,Influencer,25-34
+P01189,2026-05-17,Vietnam,Android,New,Bronze,Referral,25-34
+P01190,2026-05-01,Vietnam,Android,Casual,Gold,Organic,18-24
+P01191,2026-05-13,Indonesia,Android,New,Bronze,Organic,35+
+P01192,2026-05-09,Vietnam,iOS,Regular,Gold,Organic,18-24
+P01193,2026-05-06,Vietnam,Android,Regular,Platinum,Referral,18-24
+P01194,2026-05-22,Vietnam,Android,Veteran,Diamond,Influencer,25-34
+P01195,2026-05-16,Vietnam,Android,Casual,Gold,Social Ads,35+
+P01196,2026-05-20,Indonesia,Android,Regular,Diamond,Social Ads,18-24
+P01197,2026-05-22,Vietnam,iOS,New,Bronze,Social Ads,Under 18
+P01198,2026-05-30,Vietnam,iOS,Veteran,Master,Organic,25-34
+P01199,2026-05-25,Vietnam,Android,New,Silver,Organic,25-34
+P01200,2026-05-19,Thailand,Android,New,Silver,Organic,18-24
+P01201,2026-05-27,Vietnam,iOS,Casual,Silver,Organic,25-34
+P01202,2026-05-15,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P01203,2026-05-30,Vietnam,Android,New,Bronze,Organic,18-24
+P01204,2026-05-23,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P01205,2026-05-20,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P01206,2026-05-28,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P01207,2026-05-16,Vietnam,Android,Casual,Silver,Referral,Under 18
+P01208,2026-05-22,Vietnam,iOS,New,Bronze,Organic,25-34
+P01209,2026-05-09,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P01210,2026-05-29,Vietnam,iOS,Casual,Silver,Organic,35+
+P01211,2026-05-19,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P01212,2026-05-24,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P01213,2026-05-14,Vietnam,Android,Casual,Gold,Organic,35+
+P01214,2026-05-27,Vietnam,Android,New,Bronze,Organic,18-24
+P01215,2026-05-03,Vietnam,iOS,Regular,Platinum,Social Ads,18-24
+P01216,2026-05-04,Vietnam,Android,Casual,Bronze,Social Ads,35+
+P01217,2026-05-16,Vietnam,iOS,Regular,Platinum,Social Ads,35+
+P01218,2026-05-22,Vietnam,Android,New,Silver,Organic,25-34
+P01219,2026-05-25,Vietnam,Android,Veteran,Platinum,Social Ads,35+
+P01220,2026-05-14,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P01221,2026-05-20,Thailand,Android,Casual,Bronze,Organic,18-24
+P01222,2026-05-17,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P01223,2026-05-29,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P01224,2026-05-20,Vietnam,Android,New,Bronze,Influencer,25-34
+P01225,2026-05-13,Vietnam,Android,Casual,Gold,Organic,18-24
+P01226,2026-05-30,Vietnam,Android,Veteran,Gold,Organic,18-24
+P01227,2026-05-04,Vietnam,Android,Regular,Silver,Referral,Under 18
+P01228,2026-05-30,Vietnam,Android,New,Bronze,Referral,18-24
+P01229,2026-05-05,Vietnam,Android,Regular,Gold,Organic,25-34
+P01230,2026-05-09,Vietnam,Android,Casual,Platinum,Referral,Under 18
+P01231,2026-05-25,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P01232,2026-05-23,Vietnam,Android,New,Bronze,Influencer,25-34
+P01233,2026-05-30,Vietnam,Android,Regular,Gold,Organic,18-24
+P01234,2026-05-23,Vietnam,Android,Regular,Gold,Organic,35+
+P01235,2026-05-20,Thailand,Android,New,Bronze,Referral,35+
+P01236,2026-05-11,Vietnam,Android,New,Silver,Organic,Under 18
+P01237,2026-05-01,Thailand,Android,Casual,Silver,Influencer,25-34
+P01238,2026-05-04,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P01239,2026-05-09,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01240,2026-05-02,Vietnam,Android,Regular,Diamond,Referral,25-34
+P01241,2026-05-16,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P01242,2026-05-24,Vietnam,Android,Veteran,Platinum,Referral,25-34
+P01243,2026-05-29,Vietnam,iOS,Casual,Gold,Influencer,25-34
+P01244,2026-05-15,Vietnam,Android,Regular,Platinum,Organic,25-34
+P01245,2026-05-27,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01246,2026-05-30,Thailand,iOS,Casual,Platinum,Organic,Under 18
+P01247,2026-05-26,Vietnam,iOS,Veteran,Master,Social Ads,Under 18
+P01248,2026-05-14,Vietnam,Android,New,Bronze,Organic,18-24
+P01249,2026-05-10,Vietnam,iOS,Casual,Gold,Organic,25-34
+P01250,2026-05-30,Indonesia,Android,Regular,Platinum,Influencer,Under 18
+P01251,2026-05-08,Thailand,Android,Casual,Silver,Organic,18-24
+P01252,2026-05-13,Other,Android,New,Bronze,Social Ads,18-24
+P01253,2026-05-03,Indonesia,Android,Casual,Gold,Organic,18-24
+P01254,2026-05-24,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01255,2026-05-20,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P01256,2026-05-03,Vietnam,Android,New,Bronze,Organic,Under 18
+P01257,2026-05-07,Taiwan,Android,New,Bronze,Social Ads,18-24
+P01258,2026-05-17,Vietnam,Android,Casual,Gold,Organic,18-24
+P01259,2026-05-17,Vietnam,Android,Veteran,Diamond,Influencer,35+
+P01260,2026-05-25,Indonesia,iOS,Casual,Bronze,Influencer,18-24
+P01261,2026-05-08,Thailand,Android,Veteran,Master,Organic,18-24
+P01262,2026-05-28,Other,Android,Veteran,Master,Referral,18-24
+P01263,2026-05-14,Vietnam,Android,Casual,Silver,Referral,25-34
+P01264,2026-05-25,Vietnam,Android,Regular,Silver,Organic,18-24
+P01265,2026-05-08,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P01266,2026-05-02,Vietnam,Android,Regular,Silver,Organic,35+
+P01267,2026-05-02,Vietnam,Android,Casual,Silver,Social Ads,35+
+P01268,2026-05-12,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01269,2026-05-29,Thailand,Android,Regular,Diamond,Influencer,18-24
+P01270,2026-05-02,Vietnam,iOS,Regular,Gold,Influencer,Under 18
+P01271,2026-05-12,Vietnam,Android,Veteran,Master,Referral,Under 18
+P01272,2026-05-04,Taiwan,Android,Casual,Gold,Referral,Under 18
+P01273,2026-05-28,Vietnam,iOS,Regular,Silver,Organic,25-34
+P01274,2026-05-21,Vietnam,Android,Veteran,Platinum,Social Ads,18-24
+P01275,2026-05-23,Vietnam,Android,Casual,Gold,Organic,18-24
+P01276,2026-05-22,Vietnam,iOS,New,Silver,Organic,Under 18
+P01277,2026-05-20,Vietnam,Android,Casual,Silver,Organic,Under 18
+P01278,2026-05-24,Vietnam,iOS,Veteran,Diamond,Referral,18-24
+P01279,2026-05-01,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P01280,2026-05-26,Other,Android,Regular,Platinum,Organic,18-24
+P01281,2026-05-23,Vietnam,Android,New,Silver,Referral,18-24
+P01282,2026-05-23,Taiwan,Android,Casual,Bronze,Influencer,18-24
+P01283,2026-05-12,Vietnam,iOS,Regular,Gold,Organic,25-34
+P01284,2026-05-25,Indonesia,Android,New,Bronze,Organic,18-24
+P01285,2026-05-12,Vietnam,iOS,Veteran,Master,Social Ads,18-24
+P01286,2026-05-02,Vietnam,Android,New,Silver,Social Ads,25-34
+P01287,2026-05-28,Taiwan,iOS,Veteran,Diamond,Organic,25-34
+P01288,2026-05-08,Taiwan,iOS,Casual,Bronze,Social Ads,18-24
+P01289,2026-05-04,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P01290,2026-05-19,Vietnam,iOS,Regular,Gold,Social Ads,Under 18
+P01291,2026-05-08,Vietnam,Android,New,Bronze,Organic,Under 18
+P01292,2026-05-26,Vietnam,Android,New,Bronze,Organic,25-34
+P01293,2026-05-14,Taiwan,Android,New,Silver,Organic,18-24
+P01294,2026-05-01,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01295,2026-05-29,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P01296,2026-05-16,Vietnam,Android,Casual,Platinum,Organic,18-24
+P01297,2026-05-08,Vietnam,Android,Casual,Gold,Organic,18-24
+P01298,2026-05-21,Vietnam,Android,Regular,Silver,Referral,18-24
+P01299,2026-05-16,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01300,2026-05-01,Other,Android,Regular,Platinum,Organic,35+
+P01301,2026-05-23,Vietnam,Android,Casual,Silver,Organic,25-34
+P01302,2026-05-13,Vietnam,iOS,Regular,Platinum,Social Ads,35+
+P01303,2026-05-21,Vietnam,iOS,Veteran,Master,Organic,25-34
+P01304,2026-05-27,Vietnam,iOS,Casual,Silver,Organic,35+
+P01305,2026-05-19,Taiwan,Android,New,Bronze,Influencer,35+
+P01306,2026-05-21,Vietnam,Android,New,Bronze,Influencer,18-24
+P01307,2026-05-08,Vietnam,iOS,Regular,Silver,Social Ads,18-24
+P01308,2026-05-08,Vietnam,Android,Casual,Gold,Organic,Under 18
+P01309,2026-05-13,Vietnam,Android,Veteran,Platinum,Referral,25-34
+P01310,2026-05-26,Vietnam,Android,Regular,Gold,Referral,25-34
+P01311,2026-05-16,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01312,2026-05-11,Vietnam,Android,Regular,Gold,Influencer,25-34
+P01313,2026-05-24,Vietnam,Android,Casual,Silver,Referral,25-34
+P01314,2026-05-26,Other,iOS,Regular,Platinum,Referral,25-34
+P01315,2026-05-28,Vietnam,Android,New,Bronze,Organic,18-24
+P01316,2026-05-09,Taiwan,Android,Regular,Gold,Referral,Under 18
+P01317,2026-05-22,Vietnam,Android,Veteran,Master,Social Ads,18-24
+P01318,2026-05-18,Vietnam,Android,Regular,Diamond,Social Ads,Under 18
+P01319,2026-05-14,Other,Android,Veteran,Diamond,Organic,25-34
+P01320,2026-05-12,Vietnam,Android,Casual,Silver,Organic,18-24
+P01321,2026-05-04,Thailand,Android,Veteran,Gold,Influencer,18-24
+P01322,2026-05-09,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P01323,2026-05-17,Vietnam,iOS,Regular,Gold,Organic,18-24
+P01324,2026-05-27,Vietnam,iOS,New,Silver,Social Ads,18-24
+P01325,2026-05-26,Vietnam,Android,Casual,Gold,Organic,35+
+P01326,2026-05-06,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01327,2026-05-21,Vietnam,iOS,New,Gold,Social Ads,35+
+P01328,2026-05-03,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01329,2026-05-21,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01330,2026-05-11,Taiwan,Android,Veteran,Diamond,Organic,35+
+P01331,2026-05-14,Vietnam,Android,New,Bronze,Organic,25-34
+P01332,2026-05-22,Taiwan,Android,Veteran,Master,Social Ads,25-34
+P01333,2026-05-13,Vietnam,Android,New,Bronze,Referral,25-34
+P01334,2026-05-25,Vietnam,Android,Casual,Gold,Influencer,18-24
+P01335,2026-05-17,Vietnam,Android,Veteran,Platinum,Influencer,25-34
+P01336,2026-05-30,Indonesia,Android,New,Silver,Organic,Under 18
+P01337,2026-05-20,Vietnam,Android,New,Bronze,Organic,25-34
+P01338,2026-05-09,Indonesia,iOS,New,Bronze,Referral,35+
+P01339,2026-05-24,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P01340,2026-05-13,Vietnam,Android,Regular,Diamond,Organic,25-34
+P01341,2026-05-17,Vietnam,Android,New,Bronze,Social Ads,25-34
+P01342,2026-05-05,Other,Android,New,Bronze,Social Ads,18-24
+P01343,2026-05-04,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01344,2026-05-18,Indonesia,Android,Casual,Bronze,Organic,25-34
+P01345,2026-05-06,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P01346,2026-05-30,Thailand,iOS,Veteran,Diamond,Organic,18-24
+P01347,2026-05-26,Vietnam,iOS,Regular,Gold,Organic,25-34
+P01348,2026-05-22,Vietnam,iOS,Veteran,Diamond,Influencer,Under 18
+P01349,2026-05-23,Vietnam,Android,Regular,Gold,Referral,25-34
+P01350,2026-05-18,Thailand,Android,Veteran,Platinum,Organic,25-34
+P01351,2026-05-02,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01352,2026-05-12,Vietnam,iOS,New,Bronze,Social Ads,Under 18
+P01353,2026-05-15,Vietnam,Android,Regular,Diamond,Organic,25-34
+P01354,2026-05-28,Vietnam,Android,New,Bronze,Referral,18-24
+P01355,2026-05-07,Vietnam,iOS,Veteran,Diamond,Social Ads,35+
+P01356,2026-05-15,Vietnam,Android,Regular,Gold,Organic,Under 18
+P01357,2026-05-11,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P01358,2026-05-05,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P01359,2026-05-04,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01360,2026-05-11,Vietnam,Android,Regular,Platinum,Referral,18-24
+P01361,2026-05-03,Thailand,Android,Casual,Silver,Organic,25-34
+P01362,2026-05-03,Vietnam,Android,Regular,Platinum,Organic,35+
+P01363,2026-05-11,Vietnam,Android,Regular,Diamond,Referral,25-34
+P01364,2026-05-07,Vietnam,iOS,Veteran,Master,Organic,18-24
+P01365,2026-05-17,Vietnam,Android,Regular,Gold,Organic,Under 18
+P01366,2026-05-01,Vietnam,Android,New,Bronze,Organic,25-34
+P01367,2026-05-10,Thailand,Android,Casual,Bronze,Organic,18-24
+P01368,2026-05-14,Vietnam,Android,Regular,Platinum,Social Ads,35+
+P01369,2026-05-29,Vietnam,Android,New,Silver,Organic,25-34
+P01370,2026-05-20,Other,Android,Casual,Gold,Organic,25-34
+P01371,2026-05-27,Vietnam,Android,Casual,Silver,Organic,25-34
+P01372,2026-05-11,Vietnam,Android,New,Silver,Social Ads,35+
+P01373,2026-05-14,Vietnam,Android,Regular,Platinum,Referral,25-34
+P01374,2026-05-13,Vietnam,Android,New,Silver,Social Ads,25-34
+P01375,2026-05-27,Vietnam,iOS,Regular,Platinum,Social Ads,18-24
+P01376,2026-05-29,Vietnam,iOS,New,Bronze,Influencer,18-24
+P01377,2026-05-29,Vietnam,Android,Regular,Silver,Organic,18-24
+P01378,2026-05-23,Vietnam,Android,Casual,Platinum,Organic,35+
+P01379,2026-05-16,Vietnam,iOS,Veteran,Diamond,Organic,25-34
+P01380,2026-05-17,Vietnam,iOS,New,Bronze,Organic,25-34
+P01381,2026-05-30,Vietnam,Android,Regular,Gold,Referral,Under 18
+P01382,2026-05-09,Vietnam,Android,Casual,Silver,Organic,25-34
+P01383,2026-05-11,Vietnam,Android,Casual,Platinum,Influencer,18-24
+P01384,2026-05-27,Thailand,Android,Casual,Bronze,Organic,25-34
+P01385,2026-05-12,Vietnam,Android,Veteran,Gold,Organic,Under 18
+P01386,2026-05-08,Vietnam,Android,Veteran,Diamond,Organic,35+
+P01387,2026-05-17,Vietnam,Android,Casual,Silver,Organic,25-34
+P01388,2026-05-10,Vietnam,iOS,New,Bronze,Organic,18-24
+P01389,2026-05-27,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P01390,2026-05-28,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P01391,2026-05-10,Vietnam,iOS,Casual,Silver,Influencer,18-24
+P01392,2026-05-16,Indonesia,iOS,Regular,Silver,Referral,Under 18
+P01393,2026-05-30,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P01394,2026-05-23,Vietnam,Android,Regular,Platinum,Referral,18-24
+P01395,2026-05-07,Vietnam,Android,Casual,Gold,Organic,18-24
+P01396,2026-05-18,Vietnam,iOS,Casual,Gold,Organic,25-34
+P01397,2026-05-19,Vietnam,Android,Casual,Silver,Organic,18-24
+P01398,2026-05-20,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01399,2026-05-01,Taiwan,Android,New,Gold,Social Ads,25-34
+P01400,2026-05-09,Thailand,Android,Regular,Platinum,Social Ads,18-24
+P01401,2026-05-26,Indonesia,Android,Regular,Platinum,Referral,25-34
+P01402,2026-05-08,Vietnam,Android,Regular,Gold,Organic,35+
+P01403,2026-05-09,Vietnam,Android,New,Bronze,Influencer,25-34
+P01404,2026-05-10,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P01405,2026-05-06,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P01406,2026-05-05,Vietnam,Android,Regular,Silver,Organic,25-34
+P01407,2026-05-11,Thailand,Android,Veteran,Master,Organic,25-34
+P01408,2026-05-27,Vietnam,Android,Casual,Silver,Organic,Under 18
+P01409,2026-05-01,Vietnam,Android,Veteran,Diamond,Influencer,25-34
+P01410,2026-05-09,Vietnam,Android,New,Bronze,Organic,25-34
+P01411,2026-05-02,Vietnam,iOS,Casual,Gold,Organic,25-34
+P01412,2026-05-17,Vietnam,Android,New,Silver,Influencer,Under 18
+P01413,2026-05-08,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P01414,2026-05-24,Vietnam,Android,New,Bronze,Referral,18-24
+P01415,2026-05-18,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P01416,2026-05-24,Other,Android,Regular,Diamond,Social Ads,25-34
+P01417,2026-05-20,Vietnam,iOS,Regular,Gold,Organic,18-24
+P01418,2026-05-14,Vietnam,Android,New,Silver,Social Ads,18-24
+P01419,2026-05-26,Vietnam,Android,New,Bronze,Organic,18-24
+P01420,2026-05-15,Vietnam,Android,Regular,Silver,Organic,25-34
+P01421,2026-05-29,Vietnam,Android,Casual,Bronze,Referral,25-34
+P01422,2026-05-30,Vietnam,iOS,Casual,Bronze,Social Ads,25-34
+P01423,2026-05-18,Vietnam,iOS,Regular,Gold,Social Ads,35+
+P01424,2026-05-21,Vietnam,Android,Casual,Silver,Social Ads,35+
+P01425,2026-05-08,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P01426,2026-05-25,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P01427,2026-05-21,Vietnam,iOS,Casual,Platinum,Organic,25-34
+P01428,2026-05-28,Thailand,Android,New,Bronze,Organic,25-34
+P01429,2026-05-09,Vietnam,Android,Casual,Silver,Organic,18-24
+P01430,2026-05-24,Vietnam,iOS,New,Silver,Organic,35+
+P01431,2026-05-15,Vietnam,iOS,Casual,Gold,Influencer,18-24
+P01432,2026-05-06,Vietnam,Android,Veteran,Diamond,Organic,35+
+P01433,2026-05-06,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P01434,2026-05-17,Vietnam,Android,Casual,Bronze,Referral,Under 18
+P01435,2026-05-10,Vietnam,iOS,Regular,Silver,Organic,25-34
+P01436,2026-05-04,Other,Android,Regular,Gold,Social Ads,25-34
+P01437,2026-05-13,Vietnam,Android,Veteran,Gold,Organic,25-34
+P01438,2026-05-20,Indonesia,Android,Casual,Silver,Referral,25-34
+P01439,2026-05-10,Indonesia,Android,Casual,Bronze,Social Ads,18-24
+P01440,2026-05-29,Vietnam,Android,Casual,Gold,Organic,18-24
+P01441,2026-05-24,Vietnam,iOS,New,Silver,Organic,Under 18
+P01442,2026-05-16,Vietnam,Android,Casual,Gold,Referral,Under 18
+P01443,2026-05-29,Other,Android,Veteran,Diamond,Organic,18-24
+P01444,2026-05-13,Vietnam,iOS,Veteran,Platinum,Influencer,18-24
+P01445,2026-05-05,Vietnam,Android,New,Bronze,Organic,Under 18
+P01446,2026-05-02,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P01447,2026-05-29,Taiwan,iOS,Casual,Silver,Organic,18-24
+P01448,2026-05-29,Vietnam,Android,Casual,Silver,Organic,18-24
+P01449,2026-05-23,Vietnam,iOS,Regular,Platinum,Organic,35+
+P01450,2026-05-04,Vietnam,Android,New,Bronze,Organic,35+
+P01451,2026-05-09,Vietnam,Android,Veteran,Platinum,Influencer,25-34
+P01452,2026-05-02,Taiwan,Android,Veteran,Platinum,Social Ads,Under 18
+P01453,2026-05-02,Thailand,Android,Regular,Gold,Organic,25-34
+P01454,2026-05-08,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P01455,2026-05-18,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01456,2026-05-02,Thailand,Android,Casual,Silver,Social Ads,35+
+P01457,2026-05-30,Vietnam,Android,New,Silver,Influencer,18-24
+P01458,2026-05-14,Vietnam,iOS,Regular,Platinum,Referral,35+
+P01459,2026-05-08,Vietnam,Android,New,Bronze,Referral,25-34
+P01460,2026-05-16,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P01461,2026-05-24,Other,Android,Casual,Silver,Organic,Under 18
+P01462,2026-05-10,Vietnam,Android,Casual,Silver,Referral,25-34
+P01463,2026-05-02,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01464,2026-05-02,Vietnam,Android,Veteran,Master,Organic,Under 18
+P01465,2026-05-26,Vietnam,Android,New,Gold,Organic,Under 18
+P01466,2026-05-04,Taiwan,Android,New,Bronze,Influencer,35+
+P01467,2026-05-20,Vietnam,Android,New,Bronze,Social Ads,18-24
+P01468,2026-05-12,Vietnam,Android,Regular,Gold,Referral,35+
+P01469,2026-05-24,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P01470,2026-05-02,Vietnam,Android,Casual,Silver,Organic,18-24
+P01471,2026-05-27,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01472,2026-05-21,Vietnam,Android,Casual,Gold,Influencer,25-34
+P01473,2026-05-14,Vietnam,Android,Regular,Gold,Organic,18-24
+P01474,2026-05-07,Thailand,Android,New,Bronze,Referral,Under 18
+P01475,2026-05-30,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P01476,2026-05-10,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P01477,2026-05-15,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P01478,2026-05-12,Vietnam,Android,Casual,Silver,Organic,18-24
+P01479,2026-05-07,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P01480,2026-05-13,Taiwan,iOS,Veteran,Master,Organic,18-24
+P01481,2026-05-05,Other,Android,Casual,Silver,Influencer,25-34
+P01482,2026-05-01,Vietnam,Android,Regular,Diamond,Influencer,Under 18
+P01483,2026-05-09,Thailand,Android,Regular,Platinum,Social Ads,35+
+P01484,2026-05-04,Vietnam,Android,Casual,Gold,Organic,25-34
+P01485,2026-05-13,Vietnam,Android,Veteran,Platinum,Referral,18-24
+P01486,2026-05-26,Vietnam,iOS,Casual,Gold,Referral,25-34
+P01487,2026-05-05,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P01488,2026-05-01,Vietnam,Android,New,Bronze,Referral,25-34
+P01489,2026-05-04,Other,Android,Casual,Bronze,Social Ads,Under 18
+P01490,2026-05-16,Vietnam,iOS,Regular,Silver,Organic,35+
+P01491,2026-05-09,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01492,2026-05-15,Vietnam,iOS,Veteran,Master,Organic,25-34
+P01493,2026-05-01,Indonesia,iOS,Veteran,Diamond,Social Ads,18-24
+P01494,2026-05-10,Vietnam,Android,New,Bronze,Social Ads,18-24
+P01495,2026-05-13,Taiwan,Android,Casual,Gold,Organic,35+
+P01496,2026-05-13,Taiwan,Android,Casual,Gold,Organic,18-24
+P01497,2026-05-17,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P01498,2026-05-24,Vietnam,Android,Casual,Silver,Influencer,25-34
+P01499,2026-05-15,Vietnam,Android,Veteran,Diamond,Referral,18-24
+P01500,2026-05-26,Vietnam,Android,Regular,Silver,Organic,25-34
+P01501,2026-05-16,Vietnam,iOS,New,Bronze,Influencer,35+
+P01502,2026-05-08,Vietnam,Android,Casual,Gold,Organic,Under 18
+P01503,2026-05-07,Vietnam,Android,Regular,Gold,Organic,18-24
+P01504,2026-05-10,Vietnam,Android,Casual,Silver,Social Ads,35+
+P01505,2026-05-18,Vietnam,Android,New,Bronze,Organic,35+
+P01506,2026-05-08,Vietnam,Android,Casual,Gold,Influencer,18-24
+P01507,2026-05-28,Vietnam,Android,Casual,Platinum,Organic,25-34
+P01508,2026-05-15,Vietnam,iOS,Casual,Gold,Organic,25-34
+P01509,2026-05-26,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P01510,2026-05-21,Thailand,iOS,Casual,Silver,Organic,25-34
+P01511,2026-05-11,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01512,2026-05-07,Thailand,Android,Regular,Platinum,Organic,18-24
+P01513,2026-05-23,Vietnam,Android,Veteran,Gold,Organic,18-24
+P01514,2026-05-10,Vietnam,Android,New,Silver,Influencer,25-34
+P01515,2026-05-08,Indonesia,Android,New,Silver,Organic,18-24
+P01516,2026-05-28,Vietnam,iOS,Casual,Silver,Social Ads,18-24
+P01517,2026-05-15,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P01518,2026-05-02,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P01519,2026-05-15,Vietnam,Android,Regular,Gold,Social Ads,35+
+P01520,2026-05-14,Indonesia,Android,Casual,Bronze,Social Ads,18-24
+P01521,2026-05-26,Taiwan,Android,New,Bronze,Influencer,18-24
+P01522,2026-05-22,Vietnam,iOS,Casual,Silver,Organic,35+
+P01523,2026-05-06,Vietnam,Android,Regular,Platinum,Influencer,Under 18
+P01524,2026-05-05,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01525,2026-05-19,Taiwan,Android,Regular,Gold,Social Ads,25-34
+P01526,2026-05-02,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P01527,2026-05-10,Other,Android,Regular,Platinum,Organic,18-24
+P01528,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,25-34
+P01529,2026-05-01,Vietnam,Android,Casual,Silver,Organic,25-34
+P01530,2026-05-28,Vietnam,Android,Regular,Gold,Organic,25-34
+P01531,2026-05-03,Vietnam,iOS,Regular,Silver,Social Ads,18-24
+P01532,2026-05-01,Vietnam,Android,Casual,Bronze,Organic,25-34
+P01533,2026-05-28,Vietnam,Android,Regular,Gold,Influencer,18-24
+P01534,2026-05-06,Vietnam,iOS,Casual,Bronze,Referral,25-34
+P01535,2026-05-25,Vietnam,Android,Regular,Gold,Organic,35+
+P01536,2026-05-01,Vietnam,Android,New,Gold,Organic,25-34
+P01537,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,25-34
+P01538,2026-05-04,Vietnam,iOS,Veteran,Master,Referral,18-24
+P01539,2026-05-22,Vietnam,Android,New,Bronze,Organic,Under 18
+P01540,2026-05-19,Indonesia,iOS,Casual,Silver,Organic,18-24
+P01541,2026-05-15,Indonesia,Android,New,Silver,Referral,Under 18
+P01542,2026-05-08,Vietnam,iOS,New,Bronze,Social Ads,25-34
+P01543,2026-05-03,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P01544,2026-05-18,Vietnam,Android,Casual,Platinum,Referral,18-24
+P01545,2026-05-07,Vietnam,Android,Casual,Silver,Referral,Under 18
+P01546,2026-05-18,Taiwan,iOS,Casual,Silver,Social Ads,25-34
+P01547,2026-05-21,Vietnam,iOS,Veteran,Diamond,Organic,18-24
+P01548,2026-05-26,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P01549,2026-05-15,Vietnam,Android,Regular,Silver,Organic,18-24
+P01550,2026-05-01,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P01551,2026-05-09,Indonesia,Android,New,Silver,Organic,25-34
+P01552,2026-05-26,Vietnam,iOS,Regular,Platinum,Social Ads,Under 18
+P01553,2026-05-16,Indonesia,Android,New,Bronze,Influencer,18-24
+P01554,2026-05-19,Vietnam,iOS,Regular,Gold,Referral,Under 18
+P01555,2026-05-14,Vietnam,iOS,Casual,Gold,Influencer,18-24
+P01556,2026-05-05,Indonesia,Android,Regular,Diamond,Organic,18-24
+P01557,2026-05-27,Vietnam,Android,Regular,Gold,Organic,Under 18
+P01558,2026-05-24,Vietnam,iOS,Regular,Gold,Social Ads,35+
+P01559,2026-05-30,Thailand,iOS,New,Silver,Organic,25-34
+P01560,2026-05-26,Taiwan,Android,Regular,Diamond,Organic,Under 18
+P01561,2026-05-09,Vietnam,Android,Veteran,Master,Influencer,Under 18
+P01562,2026-05-08,Vietnam,Android,Casual,Silver,Organic,25-34
+P01563,2026-05-08,Thailand,iOS,Casual,Bronze,Organic,Under 18
+P01564,2026-05-28,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P01565,2026-05-17,Vietnam,Android,New,Bronze,Referral,Under 18
+P01566,2026-05-14,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P01567,2026-05-30,Vietnam,Android,Regular,Silver,Organic,35+
+P01568,2026-05-19,Thailand,Android,New,Bronze,Social Ads,Under 18
+P01569,2026-05-28,Vietnam,Android,Regular,Diamond,Referral,35+
+P01570,2026-05-30,Indonesia,iOS,Regular,Diamond,Organic,25-34
+P01571,2026-05-03,Vietnam,Android,Casual,Gold,Social Ads,35+
+P01572,2026-05-11,Vietnam,Android,Veteran,Master,Social Ads,25-34
+P01573,2026-05-23,Vietnam,iOS,New,Bronze,Social Ads,25-34
+P01574,2026-05-25,Vietnam,Android,Casual,Silver,Organic,18-24
+P01575,2026-05-05,Thailand,Android,Veteran,Gold,Referral,25-34
+P01576,2026-05-10,Vietnam,iOS,Casual,Platinum,Organic,Under 18
+P01577,2026-05-17,Vietnam,Android,Veteran,Master,Organic,25-34
+P01578,2026-05-24,Vietnam,iOS,New,Bronze,Organic,25-34
+P01579,2026-05-04,Vietnam,iOS,Casual,Bronze,Organic,Under 18
+P01580,2026-05-19,Vietnam,Android,New,Bronze,Organic,18-24
+P01581,2026-05-09,Vietnam,Android,Regular,Gold,Influencer,18-24
+P01582,2026-05-07,Vietnam,Android,Regular,Diamond,Influencer,18-24
+P01583,2026-05-16,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01584,2026-05-13,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P01585,2026-05-20,Vietnam,Android,Regular,Platinum,Referral,18-24
+P01586,2026-05-10,Vietnam,iOS,Regular,Gold,Organic,18-24
+P01587,2026-05-25,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01588,2026-05-03,Other,iOS,Veteran,Master,Referral,18-24
+P01589,2026-05-26,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P01590,2026-05-01,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P01591,2026-05-23,Vietnam,Android,Casual,Silver,Referral,Under 18
+P01592,2026-05-11,Thailand,Android,Casual,Gold,Social Ads,35+
+P01593,2026-05-12,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01594,2026-05-01,Vietnam,Android,Casual,Gold,Organic,18-24
+P01595,2026-05-22,Thailand,iOS,Casual,Silver,Social Ads,18-24
+P01596,2026-05-05,Vietnam,Android,Veteran,Master,Organic,25-34
+P01597,2026-05-20,Vietnam,Android,Casual,Silver,Organic,18-24
+P01598,2026-05-22,Vietnam,iOS,Casual,Gold,Organic,18-24
+P01599,2026-05-26,Vietnam,Android,Casual,Silver,Influencer,18-24
+P01600,2026-05-22,Taiwan,Android,Casual,Silver,Social Ads,18-24
+P01601,2026-05-10,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01602,2026-05-23,Vietnam,Android,Veteran,Master,Organic,35+
+P01603,2026-05-25,Taiwan,Android,Veteran,Diamond,Organic,35+
+P01604,2026-05-10,Thailand,Android,Regular,Platinum,Organic,18-24
+P01605,2026-05-04,Vietnam,Android,Regular,Diamond,Social Ads,Under 18
+P01606,2026-05-27,Vietnam,Android,Casual,Platinum,Organic,18-24
+P01607,2026-05-05,Vietnam,Android,Veteran,Diamond,Referral,35+
+P01608,2026-05-18,Indonesia,iOS,Casual,Bronze,Organic,35+
+P01609,2026-05-08,Indonesia,Android,New,Bronze,Organic,18-24
+P01610,2026-05-04,Vietnam,Android,Veteran,Master,Influencer,18-24
+P01611,2026-05-24,Vietnam,iOS,Veteran,Diamond,Organic,Under 18
+P01612,2026-05-05,Vietnam,Android,Casual,Gold,Organic,25-34
+P01613,2026-05-21,Taiwan,Android,Regular,Platinum,Organic,18-24
+P01614,2026-05-21,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P01615,2026-05-02,Vietnam,iOS,Casual,Silver,Organic,18-24
+P01616,2026-05-06,Vietnam,Android,Casual,Gold,Influencer,18-24
+P01617,2026-05-24,Vietnam,Android,New,Bronze,Social Ads,35+
+P01618,2026-05-16,Vietnam,iOS,Regular,Platinum,Influencer,18-24
+P01619,2026-05-04,Indonesia,Android,Casual,Gold,Social Ads,18-24
+P01620,2026-05-30,Vietnam,Android,Regular,Diamond,Influencer,25-34
+P01621,2026-05-08,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01622,2026-05-01,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P01623,2026-05-28,Taiwan,iOS,Regular,Silver,Social Ads,25-34
+P01624,2026-05-01,Vietnam,iOS,Veteran,Platinum,Social Ads,Under 18
+P01625,2026-05-17,Vietnam,Android,New,Bronze,Organic,Under 18
+P01626,2026-05-30,Vietnam,Android,Regular,Silver,Social Ads,Under 18
+P01627,2026-05-18,Vietnam,Android,Veteran,Master,Organic,25-34
+P01628,2026-05-18,Vietnam,Android,Casual,Gold,Social Ads,35+
+P01629,2026-05-12,Taiwan,iOS,Casual,Bronze,Organic,18-24
+P01630,2026-05-04,Vietnam,Android,Casual,Gold,Organic,25-34
+P01631,2026-05-18,Vietnam,Android,Casual,Silver,Organic,25-34
+P01632,2026-05-27,Vietnam,iOS,Casual,Gold,Organic,35+
+P01633,2026-05-03,Other,iOS,Casual,Gold,Organic,18-24
+P01634,2026-05-27,Vietnam,Android,Casual,Silver,Organic,Under 18
+P01635,2026-05-13,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P01636,2026-05-17,Vietnam,Android,New,Bronze,Organic,25-34
+P01637,2026-05-05,Other,Android,Casual,Silver,Referral,25-34
+P01638,2026-05-19,Taiwan,Android,Regular,Diamond,Influencer,25-34
+P01639,2026-05-06,Vietnam,iOS,New,Bronze,Organic,18-24
+P01640,2026-05-09,Vietnam,Android,Casual,Silver,Organic,25-34
+P01641,2026-05-22,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01642,2026-05-02,Thailand,Android,New,Silver,Organic,18-24
+P01643,2026-05-14,Thailand,Android,Casual,Silver,Social Ads,18-24
+P01644,2026-05-18,Other,Android,New,Silver,Social Ads,Under 18
+P01645,2026-05-04,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P01646,2026-05-09,Vietnam,iOS,Veteran,Platinum,Organic,25-34
+P01647,2026-05-11,Vietnam,Android,Veteran,Gold,Social Ads,25-34
+P01648,2026-05-20,Thailand,Android,Casual,Silver,Organic,18-24
+P01649,2026-05-30,Vietnam,Android,Casual,Silver,Influencer,18-24
+P01650,2026-05-26,Vietnam,Android,Casual,Gold,Referral,Under 18
+P01651,2026-05-06,Vietnam,iOS,Veteran,Diamond,Organic,18-24
+P01652,2026-05-01,Vietnam,Android,Regular,Gold,Influencer,18-24
+P01653,2026-05-02,Thailand,Android,New,Bronze,Influencer,18-24
+P01654,2026-05-18,Vietnam,Android,New,Bronze,Social Ads,35+
+P01655,2026-05-05,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01656,2026-05-07,Vietnam,Android,Veteran,Diamond,Influencer,25-34
+P01657,2026-05-26,Vietnam,iOS,Veteran,Diamond,Organic,25-34
+P01658,2026-05-27,Vietnam,Android,New,Silver,Organic,Under 18
+P01659,2026-05-26,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P01660,2026-05-08,Vietnam,Android,New,Bronze,Organic,Under 18
+P01661,2026-05-19,Vietnam,Android,Regular,Gold,Organic,18-24
+P01662,2026-05-19,Vietnam,Android,Veteran,Master,Referral,35+
+P01663,2026-05-06,Other,iOS,Casual,Gold,Organic,18-24
+P01664,2026-05-17,Vietnam,Android,New,Silver,Social Ads,18-24
+P01665,2026-05-16,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P01666,2026-05-12,Vietnam,Android,Casual,Silver,Organic,18-24
+P01667,2026-05-23,Vietnam,Android,Regular,Platinum,Influencer,35+
+P01668,2026-05-21,Vietnam,iOS,Casual,Silver,Social Ads,18-24
+P01669,2026-05-16,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P01670,2026-05-22,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P01671,2026-05-23,Vietnam,iOS,New,Gold,Referral,Under 18
+P01672,2026-05-18,Thailand,iOS,Casual,Bronze,Referral,18-24
+P01673,2026-05-09,Vietnam,Android,New,Silver,Organic,35+
+P01674,2026-05-23,Vietnam,Android,Casual,Silver,Organic,18-24
+P01675,2026-05-22,Indonesia,Android,Regular,Platinum,Social Ads,25-34
+P01676,2026-05-30,Vietnam,iOS,New,Bronze,Referral,Under 18
+P01677,2026-05-05,Vietnam,Android,New,Bronze,Influencer,25-34
+P01678,2026-05-13,Vietnam,Android,New,Gold,Organic,18-24
+P01679,2026-05-28,Vietnam,Android,New,Silver,Referral,25-34
+P01680,2026-05-16,Vietnam,Android,Veteran,Master,Organic,18-24
+P01681,2026-05-29,Vietnam,Android,Veteran,Master,Organic,Under 18
+P01682,2026-05-01,Thailand,Android,New,Silver,Social Ads,35+
+P01683,2026-05-02,Thailand,Android,Regular,Platinum,Organic,18-24
+P01684,2026-05-24,Taiwan,Android,Regular,Diamond,Social Ads,18-24
+P01685,2026-05-11,Vietnam,Android,Veteran,Gold,Organic,18-24
+P01686,2026-05-16,Vietnam,Android,Casual,Gold,Influencer,Under 18
+P01687,2026-05-13,Thailand,Android,Casual,Silver,Referral,18-24
+P01688,2026-05-13,Taiwan,Android,Casual,Gold,Organic,18-24
+P01689,2026-05-29,Vietnam,Android,Veteran,Platinum,Social Ads,Under 18
+P01690,2026-05-03,Other,Android,Regular,Gold,Social Ads,18-24
+P01691,2026-05-24,Taiwan,Android,Casual,Bronze,Organic,25-34
+P01692,2026-05-27,Vietnam,Android,Casual,Silver,Influencer,35+
+P01693,2026-05-20,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P01694,2026-05-12,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01695,2026-05-05,Vietnam,Android,Casual,Bronze,Influencer,25-34
+P01696,2026-05-21,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01697,2026-05-15,Vietnam,Android,Casual,Silver,Organic,25-34
+P01698,2026-05-05,Vietnam,Android,Casual,Gold,Organic,Under 18
+P01699,2026-05-11,Taiwan,Android,Regular,Silver,Influencer,Under 18
+P01700,2026-05-29,Taiwan,Android,Regular,Platinum,Referral,25-34
+P01701,2026-05-08,Vietnam,iOS,Veteran,Platinum,Organic,18-24
+P01702,2026-05-06,Vietnam,Android,Casual,Silver,Organic,25-34
+P01703,2026-05-21,Vietnam,Android,Casual,Silver,Organic,25-34
+P01704,2026-05-06,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P01705,2026-05-28,Vietnam,Android,New,Bronze,Organic,18-24
+P01706,2026-05-26,Vietnam,iOS,Casual,Silver,Organic,25-34
+P01707,2026-05-30,Other,Android,New,Bronze,Organic,25-34
+P01708,2026-05-28,Vietnam,Android,Casual,Silver,Organic,25-34
+P01709,2026-05-08,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P01710,2026-05-07,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P01711,2026-05-11,Thailand,Android,Regular,Gold,Organic,18-24
+P01712,2026-05-15,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P01713,2026-05-27,Vietnam,iOS,Regular,Gold,Organic,25-34
+P01714,2026-05-23,Vietnam,Android,Veteran,Platinum,Social Ads,18-24
+P01715,2026-05-20,Vietnam,Android,Regular,Gold,Organic,Under 18
+P01716,2026-05-27,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01717,2026-05-20,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01718,2026-05-12,Vietnam,Android,Regular,Diamond,Organic,35+
+P01719,2026-05-13,Vietnam,Android,Regular,Platinum,Social Ads,35+
+P01720,2026-05-16,Vietnam,Android,New,Bronze,Organic,18-24
+P01721,2026-05-03,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01722,2026-05-23,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P01723,2026-05-20,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01724,2026-05-22,Vietnam,Android,Regular,Gold,Organic,18-24
+P01725,2026-05-17,Other,iOS,New,Silver,Influencer,18-24
+P01726,2026-05-24,Other,iOS,Casual,Silver,Organic,18-24
+P01727,2026-05-29,Vietnam,Android,Regular,Silver,Referral,25-34
+P01728,2026-05-18,Vietnam,Android,Casual,Silver,Organic,18-24
+P01729,2026-05-14,Vietnam,Android,Regular,Platinum,Influencer,Under 18
+P01730,2026-05-04,Taiwan,iOS,Casual,Bronze,Influencer,25-34
+P01731,2026-05-24,Vietnam,Android,Casual,Gold,Organic,25-34
+P01732,2026-05-28,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P01733,2026-05-21,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P01734,2026-05-26,Other,Android,Casual,Bronze,Social Ads,35+
+P01735,2026-05-26,Vietnam,iOS,Veteran,Master,Organic,25-34
+P01736,2026-05-24,Vietnam,iOS,Regular,Gold,Referral,18-24
+P01737,2026-05-16,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P01738,2026-05-03,Vietnam,Android,New,Bronze,Referral,35+
+P01739,2026-05-01,Vietnam,iOS,New,Bronze,Influencer,18-24
+P01740,2026-05-07,Vietnam,Android,Regular,Gold,Influencer,18-24
+P01741,2026-05-13,Indonesia,Android,Casual,Silver,Social Ads,18-24
+P01742,2026-05-23,Thailand,Android,Casual,Silver,Social Ads,25-34
+P01743,2026-05-14,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P01744,2026-05-01,Thailand,Android,Casual,Gold,Social Ads,18-24
+P01745,2026-05-07,Vietnam,Android,New,Silver,Organic,18-24
+P01746,2026-05-30,Vietnam,iOS,New,Bronze,Social Ads,25-34
+P01747,2026-05-30,Vietnam,iOS,Casual,Silver,Organic,25-34
+P01748,2026-05-12,Thailand,Android,Regular,Platinum,Referral,18-24
+P01749,2026-05-25,Vietnam,Android,Veteran,Platinum,Social Ads,18-24
+P01750,2026-05-22,Vietnam,Android,New,Silver,Social Ads,25-34
+P01751,2026-05-28,Vietnam,Android,Casual,Gold,Organic,Under 18
+P01752,2026-05-27,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P01753,2026-05-19,Vietnam,iOS,Casual,Gold,Organic,18-24
+P01754,2026-05-12,Vietnam,Android,Casual,Gold,Social Ads,35+
+P01755,2026-05-19,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P01756,2026-05-10,Vietnam,iOS,Regular,Diamond,Social Ads,25-34
+P01757,2026-05-11,Thailand,iOS,Casual,Bronze,Organic,Under 18
+P01758,2026-05-19,Vietnam,Android,Veteran,Gold,Social Ads,18-24
+P01759,2026-05-18,Indonesia,Android,New,Bronze,Organic,25-34
+P01760,2026-05-18,Taiwan,Android,Veteran,Diamond,Influencer,18-24
+P01761,2026-05-12,Vietnam,Android,Regular,Gold,Referral,25-34
+P01762,2026-05-13,Vietnam,Android,Regular,Diamond,Influencer,18-24
+P01763,2026-05-01,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P01764,2026-05-19,Thailand,Android,Regular,Gold,Organic,25-34
+P01765,2026-05-18,Vietnam,Android,Casual,Silver,Referral,18-24
+P01766,2026-05-29,Vietnam,Android,Casual,Bronze,Referral,35+
+P01767,2026-05-16,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01768,2026-05-15,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P01769,2026-05-03,Thailand,Android,Casual,Platinum,Organic,25-34
+P01770,2026-05-06,Thailand,Android,Regular,Platinum,Organic,Under 18
+P01771,2026-05-11,Vietnam,iOS,Regular,Silver,Referral,Under 18
+P01772,2026-05-12,Vietnam,Android,Casual,Bronze,Referral,Under 18
+P01773,2026-05-11,Vietnam,Android,New,Bronze,Referral,18-24
+P01774,2026-05-12,Vietnam,Android,Casual,Platinum,Organic,25-34
+P01775,2026-05-24,Vietnam,iOS,New,Silver,Social Ads,Under 18
+P01776,2026-05-04,Vietnam,Android,New,Bronze,Referral,Under 18
+P01777,2026-05-10,Taiwan,Android,Casual,Bronze,Social Ads,18-24
+P01778,2026-05-05,Vietnam,iOS,New,Silver,Organic,18-24
+P01779,2026-05-10,Vietnam,Android,Casual,Bronze,Social Ads,Under 18
+P01780,2026-05-21,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P01781,2026-05-02,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P01782,2026-05-11,Vietnam,iOS,Veteran,Platinum,Influencer,25-34
+P01783,2026-05-01,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P01784,2026-05-29,Vietnam,Android,Regular,Gold,Organic,18-24
+P01785,2026-05-22,Other,iOS,Veteran,Platinum,Social Ads,Under 18
+P01786,2026-05-08,Taiwan,Android,Veteran,Master,Social Ads,18-24
+P01787,2026-05-06,Vietnam,Android,Casual,Gold,Organic,18-24
+P01788,2026-05-03,Vietnam,Android,Regular,Diamond,Organic,35+
+P01789,2026-05-15,Vietnam,Android,New,Bronze,Influencer,25-34
+P01790,2026-05-23,Vietnam,Android,Regular,Gold,Organic,18-24
+P01791,2026-05-18,Indonesia,Android,Casual,Gold,Social Ads,Under 18
+P01792,2026-05-27,Thailand,iOS,New,Bronze,Social Ads,25-34
+P01793,2026-05-11,Vietnam,Android,Casual,Bronze,Organic,35+
+P01794,2026-05-09,Other,Android,Veteran,Diamond,Social Ads,Under 18
+P01795,2026-05-15,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01796,2026-05-07,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P01797,2026-05-30,Vietnam,Android,Casual,Bronze,Social Ads,25-34
+P01798,2026-05-06,Vietnam,Android,Casual,Gold,Organic,18-24
+P01799,2026-05-15,Indonesia,Android,Veteran,Platinum,Organic,25-34
+P01800,2026-05-16,Taiwan,Android,Regular,Gold,Social Ads,18-24
+P01801,2026-05-02,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01802,2026-05-15,Vietnam,iOS,Casual,Gold,Organic,25-34
+P01803,2026-05-14,Vietnam,Android,New,Bronze,Organic,25-34
+P01804,2026-05-08,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P01805,2026-05-04,Vietnam,Android,Regular,Gold,Organic,Under 18
+P01806,2026-05-02,Vietnam,Android,Regular,Platinum,Referral,25-34
+P01807,2026-05-01,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P01808,2026-05-15,Vietnam,Android,Regular,Gold,Organic,25-34
+P01809,2026-05-03,Vietnam,Android,Casual,Platinum,Social Ads,Under 18
+P01810,2026-05-29,Indonesia,iOS,Regular,Silver,Organic,18-24
+P01811,2026-05-08,Vietnam,Android,Regular,Gold,Referral,18-24
+P01812,2026-05-20,Vietnam,Android,Regular,Platinum,Referral,35+
+P01813,2026-05-21,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P01814,2026-05-15,Vietnam,Android,Veteran,Platinum,Social Ads,Under 18
+P01815,2026-05-27,Vietnam,Android,Casual,Silver,Referral,25-34
+P01816,2026-05-04,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P01817,2026-05-08,Vietnam,Android,Casual,Silver,Influencer,18-24
+P01818,2026-05-08,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P01819,2026-05-05,Vietnam,Android,Regular,Diamond,Referral,25-34
+P01820,2026-05-09,Vietnam,iOS,Regular,Platinum,Social Ads,35+
+P01821,2026-05-10,Indonesia,iOS,Regular,Platinum,Organic,35+
+P01822,2026-05-23,Vietnam,iOS,Casual,Silver,Referral,Under 18
+P01823,2026-05-10,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01824,2026-05-27,Vietnam,iOS,Regular,Gold,Referral,25-34
+P01825,2026-05-24,Vietnam,Android,Casual,Platinum,Organic,18-24
+P01826,2026-05-28,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P01827,2026-05-04,Vietnam,Android,New,Silver,Social Ads,35+
+P01828,2026-05-30,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01829,2026-05-19,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P01830,2026-05-30,Vietnam,Android,Veteran,Platinum,Social Ads,25-34
+P01831,2026-05-11,Vietnam,Android,Regular,Diamond,Organic,25-34
+P01832,2026-05-29,Vietnam,Android,Casual,Gold,Social Ads,35+
+P01833,2026-05-18,Vietnam,Android,Regular,Silver,Organic,25-34
+P01834,2026-05-03,Vietnam,iOS,Regular,Platinum,Influencer,18-24
+P01835,2026-05-13,Vietnam,Android,Casual,Silver,Influencer,25-34
+P01836,2026-05-05,Vietnam,iOS,Veteran,Platinum,Social Ads,25-34
+P01837,2026-05-29,Vietnam,iOS,New,Bronze,Social Ads,35+
+P01838,2026-05-10,Vietnam,Android,New,Silver,Organic,18-24
+P01839,2026-05-07,Vietnam,Android,New,Silver,Organic,18-24
+P01840,2026-05-17,Vietnam,Android,New,Bronze,Influencer,18-24
+P01841,2026-05-13,Vietnam,Android,Veteran,Master,Organic,18-24
+P01842,2026-05-03,Vietnam,Android,Casual,Silver,Organic,35+
+P01843,2026-05-25,Vietnam,Android,Casual,Bronze,Organic,35+
+P01844,2026-05-26,Thailand,Android,Casual,Silver,Social Ads,18-24
+P01845,2026-05-23,Vietnam,Android,Casual,Bronze,Influencer,35+
+P01846,2026-05-19,Taiwan,Android,Casual,Silver,Organic,18-24
+P01847,2026-05-13,Vietnam,Android,New,Bronze,Organic,25-34
+P01848,2026-05-17,Vietnam,Android,Regular,Gold,Organic,25-34
+P01849,2026-05-16,Thailand,iOS,New,Bronze,Organic,25-34
+P01850,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,25-34
+P01851,2026-05-03,Vietnam,Android,Casual,Silver,Influencer,25-34
+P01852,2026-05-08,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P01853,2026-05-14,Vietnam,Android,Regular,Platinum,Organic,18-24
+P01854,2026-05-05,Vietnam,Android,New,Bronze,Social Ads,25-34
+P01855,2026-05-04,Taiwan,Android,New,Bronze,Influencer,18-24
+P01856,2026-05-26,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P01857,2026-05-12,Vietnam,iOS,Casual,Bronze,Organic,25-34
+P01858,2026-05-18,Vietnam,Android,Regular,Gold,Influencer,25-34
+P01859,2026-05-16,Vietnam,Android,New,Silver,Organic,35+
+P01860,2026-05-23,Vietnam,iOS,Casual,Gold,Influencer,18-24
+P01861,2026-05-23,Vietnam,Android,Regular,Platinum,Influencer,Under 18
+P01862,2026-05-09,Vietnam,iOS,Veteran,Gold,Referral,18-24
+P01863,2026-05-26,Vietnam,Android,Casual,Bronze,Organic,25-34
+P01864,2026-05-12,Vietnam,Android,Regular,Platinum,Organic,35+
+P01865,2026-05-26,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P01866,2026-05-13,Vietnam,Android,New,Bronze,Organic,18-24
+P01867,2026-05-04,Vietnam,Android,Casual,Bronze,Organic,25-34
+P01868,2026-05-23,Vietnam,iOS,Casual,Bronze,Social Ads,18-24
+P01869,2026-05-01,Vietnam,Android,Casual,Silver,Organic,35+
+P01870,2026-05-24,Other,iOS,Regular,Platinum,Social Ads,18-24
+P01871,2026-05-02,Vietnam,Android,Casual,Bronze,Referral,18-24
+P01872,2026-05-07,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P01873,2026-05-19,Thailand,iOS,Regular,Gold,Organic,25-34
+P01874,2026-05-29,Vietnam,iOS,Regular,Silver,Referral,18-24
+P01875,2026-05-13,Other,Android,Regular,Platinum,Social Ads,Under 18
+P01876,2026-05-04,Vietnam,Android,Regular,Gold,Organic,25-34
+P01877,2026-05-07,Vietnam,Android,Casual,Silver,Social Ads,35+
+P01878,2026-05-27,Vietnam,Android,Regular,Platinum,Organic,25-34
+P01879,2026-05-22,Vietnam,iOS,Casual,Platinum,Organic,Under 18
+P01880,2026-05-04,Vietnam,Android,Casual,Platinum,Social Ads,25-34
+P01881,2026-05-12,Vietnam,Android,New,Bronze,Organic,Under 18
+P01882,2026-05-08,Taiwan,Android,Regular,Silver,Organic,18-24
+P01883,2026-05-06,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01884,2026-05-26,Taiwan,Android,Casual,Gold,Organic,18-24
+P01885,2026-05-19,Taiwan,Android,Veteran,Gold,Social Ads,18-24
+P01886,2026-05-06,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P01887,2026-05-20,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P01888,2026-05-13,Taiwan,iOS,Regular,Gold,Referral,25-34
+P01889,2026-05-02,Vietnam,Android,Casual,Gold,Organic,18-24
+P01890,2026-05-14,Vietnam,Android,Veteran,Diamond,Influencer,Under 18
+P01891,2026-05-06,Vietnam,iOS,Casual,Silver,Organic,18-24
+P01892,2026-05-08,Vietnam,iOS,Casual,Gold,Organic,25-34
+P01893,2026-05-27,Taiwan,iOS,Casual,Bronze,Organic,25-34
+P01894,2026-05-22,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01895,2026-05-05,Vietnam,Android,Regular,Gold,Organic,25-34
+P01896,2026-05-26,Other,Android,Casual,Gold,Influencer,25-34
+P01897,2026-05-18,Vietnam,Android,Casual,Silver,Influencer,25-34
+P01898,2026-05-27,Vietnam,Android,Regular,Silver,Referral,18-24
+P01899,2026-05-23,Vietnam,Android,Veteran,Master,Referral,Under 18
+P01900,2026-05-11,Vietnam,Android,Regular,Gold,Organic,18-24
+P01901,2026-05-17,Vietnam,Android,Casual,Silver,Organic,18-24
+P01902,2026-05-16,Vietnam,Android,Casual,Silver,Organic,18-24
+P01903,2026-05-22,Vietnam,Android,New,Silver,Social Ads,35+
+P01904,2026-05-08,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P01905,2026-05-10,Vietnam,Android,Regular,Diamond,Organic,18-24
+P01906,2026-05-08,Vietnam,iOS,Regular,Gold,Organic,35+
+P01907,2026-05-09,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P01908,2026-05-05,Vietnam,Android,New,Silver,Referral,18-24
+P01909,2026-05-02,Thailand,Android,Regular,Platinum,Organic,35+
+P01910,2026-05-29,Indonesia,Android,Casual,Silver,Social Ads,18-24
+P01911,2026-05-03,Vietnam,Android,New,Gold,Organic,Under 18
+P01912,2026-05-27,Vietnam,Android,Casual,Bronze,Organic,18-24
+P01913,2026-05-01,Vietnam,iOS,Casual,Silver,Organic,18-24
+P01914,2026-05-24,Vietnam,Android,Veteran,Master,Influencer,25-34
+P01915,2026-05-10,Indonesia,iOS,Casual,Gold,Influencer,18-24
+P01916,2026-05-16,Other,Android,Regular,Diamond,Organic,25-34
+P01917,2026-05-09,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P01918,2026-05-15,Vietnam,Android,Regular,Silver,Organic,35+
+P01919,2026-05-14,Thailand,Android,Veteran,Master,Organic,Under 18
+P01920,2026-05-16,Vietnam,iOS,Casual,Silver,Organic,35+
+P01921,2026-05-12,Vietnam,Android,Casual,Gold,Organic,Under 18
+P01922,2026-05-17,Vietnam,Android,New,Bronze,Social Ads,25-34
+P01923,2026-05-25,Vietnam,Android,Casual,Gold,Influencer,25-34
+P01924,2026-05-14,Vietnam,iOS,Veteran,Diamond,Influencer,18-24
+P01925,2026-05-11,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P01926,2026-05-04,Vietnam,Android,Casual,Bronze,Referral,25-34
+P01927,2026-05-11,Vietnam,Android,Casual,Bronze,Referral,25-34
+P01928,2026-05-04,Indonesia,Android,Casual,Silver,Organic,18-24
+P01929,2026-05-06,Taiwan,Android,Regular,Silver,Organic,25-34
+P01930,2026-05-29,Vietnam,Android,Casual,Gold,Organic,35+
+P01931,2026-05-03,Vietnam,iOS,Regular,Gold,Referral,35+
+P01932,2026-05-15,Thailand,Android,Regular,Platinum,Organic,18-24
+P01933,2026-05-26,Vietnam,Android,Regular,Silver,Organic,Under 18
+P01934,2026-05-29,Vietnam,Android,Casual,Bronze,Social Ads,Under 18
+P01935,2026-05-05,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P01936,2026-05-05,Vietnam,Android,New,Bronze,Social Ads,35+
+P01937,2026-05-12,Thailand,iOS,Casual,Bronze,Influencer,18-24
+P01938,2026-05-17,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P01939,2026-05-29,Vietnam,Android,Regular,Gold,Influencer,18-24
+P01940,2026-05-07,Indonesia,iOS,Casual,Silver,Organic,18-24
+P01941,2026-05-05,Vietnam,Android,Veteran,Platinum,Influencer,35+
+P01942,2026-05-08,Indonesia,Android,New,Bronze,Social Ads,25-34
+P01943,2026-05-27,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P01944,2026-05-01,Vietnam,Android,Veteran,Diamond,Referral,18-24
+P01945,2026-05-12,Indonesia,Android,Regular,Platinum,Referral,Under 18
+P01946,2026-05-04,Indonesia,iOS,Regular,Gold,Influencer,25-34
+P01947,2026-05-05,Other,iOS,Regular,Diamond,Referral,25-34
+P01948,2026-05-28,Thailand,Android,Regular,Gold,Organic,Under 18
+P01949,2026-05-01,Vietnam,iOS,Regular,Gold,Organic,18-24
+P01950,2026-05-10,Vietnam,Android,Regular,Diamond,Organic,35+
+P01951,2026-05-28,Vietnam,iOS,Casual,Gold,Influencer,25-34
+P01952,2026-05-19,Indonesia,iOS,Regular,Platinum,Influencer,18-24
+P01953,2026-05-03,Vietnam,iOS,Casual,Gold,Referral,18-24
+P01954,2026-05-14,Vietnam,iOS,Veteran,Gold,Influencer,35+
+P01955,2026-05-30,Indonesia,iOS,Casual,Gold,Social Ads,25-34
+P01956,2026-05-13,Other,Android,Casual,Gold,Organic,35+
+P01957,2026-05-16,Indonesia,Android,Veteran,Platinum,Organic,Under 18
+P01958,2026-05-16,Vietnam,Android,Casual,Silver,Organic,18-24
+P01959,2026-05-20,Vietnam,Android,Casual,Bronze,Influencer,Under 18
+P01960,2026-05-06,Other,Android,Regular,Diamond,Organic,25-34
+P01961,2026-05-26,Vietnam,iOS,New,Bronze,Referral,25-34
+P01962,2026-05-30,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P01963,2026-05-05,Other,iOS,Casual,Gold,Organic,35+
+P01964,2026-05-25,Vietnam,Android,Casual,Gold,Referral,35+
+P01965,2026-05-25,Vietnam,iOS,Casual,Bronze,Social Ads,18-24
+P01966,2026-05-23,Vietnam,iOS,New,Silver,Influencer,25-34
+P01967,2026-05-12,Vietnam,Android,Casual,Silver,Organic,25-34
+P01968,2026-05-15,Indonesia,Android,Casual,Gold,Organic,Under 18
+P01969,2026-05-26,Vietnam,Android,New,Bronze,Organic,25-34
+P01970,2026-05-05,Vietnam,iOS,Regular,Silver,Social Ads,18-24
+P01971,2026-05-25,Vietnam,iOS,Regular,Platinum,Influencer,35+
+P01972,2026-05-28,Taiwan,Android,New,Bronze,Referral,25-34
+P01973,2026-05-21,Indonesia,Android,Casual,Silver,Referral,35+
+P01974,2026-05-11,Vietnam,Android,Veteran,Gold,Organic,25-34
+P01975,2026-05-17,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P01976,2026-05-02,Vietnam,iOS,Casual,Gold,Organic,18-24
+P01977,2026-05-28,Vietnam,Android,Casual,Gold,Organic,25-34
+P01978,2026-05-11,Vietnam,iOS,Casual,Platinum,Influencer,18-24
+P01979,2026-05-02,Vietnam,iOS,Regular,Diamond,Referral,25-34
+P01980,2026-05-24,Vietnam,iOS,Veteran,Diamond,Referral,18-24
+P01981,2026-05-20,Vietnam,Android,Veteran,Platinum,Influencer,Under 18
+P01982,2026-05-19,Vietnam,Android,Casual,Gold,Organic,18-24
+P01983,2026-05-02,Vietnam,iOS,Casual,Gold,Organic,25-34
+P01984,2026-05-23,Vietnam,Android,New,Gold,Organic,18-24
+P01985,2026-05-20,Vietnam,iOS,Casual,Gold,Social Ads,25-34
+P01986,2026-05-24,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P01987,2026-05-25,Vietnam,Android,Regular,Diamond,Organic,25-34
+P01988,2026-05-07,Other,iOS,Casual,Platinum,Organic,25-34
+P01989,2026-05-07,Vietnam,iOS,Veteran,Diamond,Social Ads,18-24
+P01990,2026-05-28,Taiwan,Android,New,Silver,Social Ads,18-24
+P01991,2026-05-16,Vietnam,Android,New,Bronze,Organic,18-24
+P01992,2026-05-14,Vietnam,Android,Veteran,Master,Organic,Under 18
+P01993,2026-05-09,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P01994,2026-05-20,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P01995,2026-05-23,Taiwan,Android,Regular,Silver,Organic,25-34
+P01996,2026-05-01,Thailand,Android,Casual,Silver,Organic,25-34
+P01997,2026-05-17,Vietnam,Android,New,Bronze,Referral,18-24
+P01998,2026-05-30,Vietnam,Android,Casual,Silver,Influencer,25-34
+P01999,2026-05-09,Vietnam,Android,Casual,Bronze,Organic,25-34
+P02000,2026-05-09,Taiwan,Android,Regular,Diamond,Social Ads,Under 18
+P02001,2026-05-27,Thailand,Android,Casual,Silver,Social Ads,25-34
+P02002,2026-05-02,Vietnam,Android,Regular,Diamond,Organic,35+
+P02003,2026-05-12,Taiwan,Android,Regular,Gold,Organic,Under 18
+P02004,2026-05-14,Other,Android,New,Bronze,Referral,18-24
+P02005,2026-05-24,Vietnam,Android,New,Silver,Social Ads,18-24
+P02006,2026-05-04,Vietnam,iOS,Casual,Gold,Organic,18-24
+P02007,2026-05-14,Thailand,iOS,Regular,Platinum,Influencer,25-34
+P02008,2026-05-05,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P02009,2026-05-24,Vietnam,iOS,Regular,Diamond,Social Ads,25-34
+P02010,2026-05-19,Taiwan,Android,Casual,Silver,Organic,Under 18
+P02011,2026-05-15,Vietnam,iOS,Casual,Platinum,Organic,18-24
+P02012,2026-05-12,Taiwan,Android,Regular,Platinum,Organic,25-34
+P02013,2026-05-05,Vietnam,iOS,Casual,Gold,Referral,18-24
+P02014,2026-05-28,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P02015,2026-05-20,Other,iOS,Casual,Bronze,Influencer,Under 18
+P02016,2026-05-10,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02017,2026-05-13,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P02018,2026-05-22,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02019,2026-05-22,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P02020,2026-05-14,Vietnam,iOS,Casual,Silver,Organic,25-34
+P02021,2026-05-10,Vietnam,Android,Veteran,Platinum,Social Ads,35+
+P02022,2026-05-20,Indonesia,Android,Veteran,Platinum,Organic,25-34
+P02023,2026-05-20,Other,Android,Veteran,Master,Organic,18-24
+P02024,2026-05-18,Vietnam,Android,Regular,Gold,Influencer,Under 18
+P02025,2026-05-03,Vietnam,Android,Regular,Gold,Organic,25-34
+P02026,2026-05-15,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02027,2026-05-19,Vietnam,Android,Casual,Silver,Referral,18-24
+P02028,2026-05-29,Thailand,Android,Casual,Gold,Organic,Under 18
+P02029,2026-05-16,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P02030,2026-05-11,Indonesia,Android,New,Bronze,Influencer,18-24
+P02031,2026-05-17,Vietnam,Android,New,Bronze,Influencer,Under 18
+P02032,2026-05-06,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P02033,2026-05-03,Other,Android,New,Bronze,Social Ads,25-34
+P02034,2026-05-21,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P02035,2026-05-30,Taiwan,Android,Regular,Silver,Organic,25-34
+P02036,2026-05-26,Indonesia,Android,Casual,Gold,Influencer,18-24
+P02037,2026-05-18,Vietnam,iOS,Veteran,Diamond,Referral,18-24
+P02038,2026-05-02,Vietnam,Android,Casual,Silver,Organic,18-24
+P02039,2026-05-30,Vietnam,iOS,Veteran,Gold,Organic,Under 18
+P02040,2026-05-14,Taiwan,Android,Regular,Diamond,Influencer,18-24
+P02041,2026-05-09,Other,Android,Casual,Bronze,Organic,25-34
+P02042,2026-05-27,Vietnam,iOS,New,Bronze,Influencer,Under 18
+P02043,2026-05-23,Vietnam,Android,Casual,Gold,Organic,35+
+P02044,2026-05-23,Vietnam,iOS,Casual,Silver,Organic,Under 18
+P02045,2026-05-09,Vietnam,iOS,Casual,Platinum,Social Ads,18-24
+P02046,2026-05-30,Thailand,Android,Veteran,Platinum,Referral,25-34
+P02047,2026-05-14,Taiwan,iOS,Casual,Gold,Organic,25-34
+P02048,2026-05-16,Vietnam,iOS,Veteran,Master,Influencer,Under 18
+P02049,2026-05-23,Vietnam,Android,New,Bronze,Organic,Under 18
+P02050,2026-05-20,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02051,2026-05-06,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02052,2026-05-10,Vietnam,iOS,Casual,Gold,Organic,25-34
+P02053,2026-05-11,Taiwan,iOS,Regular,Diamond,Social Ads,25-34
+P02054,2026-05-29,Vietnam,iOS,New,Silver,Organic,Under 18
+P02055,2026-05-22,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P02056,2026-05-11,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02057,2026-05-23,Vietnam,Android,Regular,Platinum,Influencer,35+
+P02058,2026-05-23,Vietnam,Android,Regular,Gold,Referral,35+
+P02059,2026-05-12,Indonesia,Android,Regular,Platinum,Organic,25-34
+P02060,2026-05-13,Vietnam,Android,New,Silver,Organic,35+
+P02061,2026-05-27,Vietnam,Android,New,Bronze,Referral,25-34
+P02062,2026-05-17,Vietnam,Android,New,Bronze,Organic,Under 18
+P02063,2026-05-05,Vietnam,Android,Casual,Silver,Influencer,Under 18
+P02064,2026-05-22,Vietnam,Android,New,Silver,Social Ads,Under 18
+P02065,2026-05-18,Vietnam,Android,Veteran,Master,Referral,18-24
+P02066,2026-05-16,Vietnam,Android,Regular,Gold,Organic,25-34
+P02067,2026-05-22,Taiwan,iOS,Regular,Gold,Organic,18-24
+P02068,2026-05-28,Vietnam,Android,Casual,Silver,Organic,25-34
+P02069,2026-05-10,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02070,2026-05-13,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P02071,2026-05-06,Other,Android,Casual,Silver,Referral,18-24
+P02072,2026-05-20,Vietnam,Android,Casual,Silver,Organic,35+
+P02073,2026-05-13,Taiwan,Android,Casual,Bronze,Organic,18-24
+P02074,2026-05-11,Vietnam,Android,Regular,Gold,Organic,18-24
+P02075,2026-05-21,Indonesia,Android,Veteran,Master,Organic,Under 18
+P02076,2026-05-13,Vietnam,Android,Casual,Silver,Social Ads,35+
+P02077,2026-05-14,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02078,2026-05-14,Vietnam,Android,New,Bronze,Influencer,25-34
+P02079,2026-05-08,Vietnam,Android,Casual,Platinum,Influencer,Under 18
+P02080,2026-05-04,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P02081,2026-05-25,Vietnam,Android,New,Bronze,Influencer,25-34
+P02082,2026-05-03,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02083,2026-05-10,Vietnam,Android,Casual,Bronze,Organic,25-34
+P02084,2026-05-21,Vietnam,Android,New,Bronze,Referral,18-24
+P02085,2026-05-04,Vietnam,Android,Veteran,Platinum,Referral,35+
+P02086,2026-05-20,Other,Android,Casual,Gold,Organic,18-24
+P02087,2026-05-22,Vietnam,Android,Regular,Diamond,Social Ads,35+
+P02088,2026-05-20,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P02089,2026-05-10,Taiwan,Android,Veteran,Diamond,Social Ads,18-24
+P02090,2026-05-01,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P02091,2026-05-27,Vietnam,Android,Casual,Silver,Organic,25-34
+P02092,2026-05-10,Vietnam,Android,Regular,Silver,Referral,25-34
+P02093,2026-05-25,Vietnam,iOS,Casual,Silver,Social Ads,18-24
+P02094,2026-05-06,Vietnam,Android,Casual,Platinum,Organic,Under 18
+P02095,2026-05-05,Vietnam,Android,Veteran,Gold,Influencer,Under 18
+P02096,2026-05-24,Thailand,Android,Regular,Diamond,Influencer,Under 18
+P02097,2026-05-29,Vietnam,iOS,Regular,Silver,Organic,25-34
+P02098,2026-05-26,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02099,2026-05-23,Vietnam,iOS,Veteran,Diamond,Influencer,Under 18
+P02100,2026-05-08,Vietnam,Android,Veteran,Master,Referral,18-24
+P02101,2026-05-28,Taiwan,Android,Regular,Gold,Organic,Under 18
+P02102,2026-05-21,Vietnam,Android,Casual,Bronze,Social Ads,35+
+P02103,2026-05-06,Vietnam,iOS,New,Silver,Influencer,18-24
+P02104,2026-05-04,Vietnam,iOS,Regular,Platinum,Referral,35+
+P02105,2026-05-27,Taiwan,iOS,Veteran,Diamond,Organic,25-34
+P02106,2026-05-09,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P02107,2026-05-23,Thailand,Android,New,Bronze,Influencer,18-24
+P02108,2026-05-05,Vietnam,Android,Casual,Gold,Organic,25-34
+P02109,2026-05-09,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02110,2026-05-09,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P02111,2026-05-09,Vietnam,iOS,New,Bronze,Social Ads,35+
+P02112,2026-05-21,Vietnam,Android,Regular,Gold,Influencer,18-24
+P02113,2026-05-28,Vietnam,Android,Regular,Diamond,Organic,18-24
+P02114,2026-05-28,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P02115,2026-05-23,Vietnam,Android,New,Bronze,Organic,25-34
+P02116,2026-05-07,Vietnam,Android,Veteran,Master,Influencer,18-24
+P02117,2026-05-29,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P02118,2026-05-17,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02119,2026-05-17,Vietnam,Android,New,Bronze,Referral,18-24
+P02120,2026-05-22,Vietnam,Android,Regular,Platinum,Influencer,Under 18
+P02121,2026-05-24,Taiwan,Android,Regular,Gold,Organic,25-34
+P02122,2026-05-29,Vietnam,Android,Casual,Silver,Organic,18-24
+P02123,2026-05-18,Vietnam,Android,Casual,Gold,Social Ads,35+
+P02124,2026-05-19,Vietnam,Android,Regular,Gold,Referral,25-34
+P02125,2026-05-23,Indonesia,Android,Regular,Diamond,Organic,25-34
+P02126,2026-05-08,Vietnam,iOS,New,Bronze,Referral,35+
+P02127,2026-05-10,Vietnam,Android,Casual,Silver,Organic,18-24
+P02128,2026-05-19,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02129,2026-05-02,Vietnam,iOS,Veteran,Diamond,Organic,Under 18
+P02130,2026-05-10,Thailand,Android,Veteran,Diamond,Organic,Under 18
+P02131,2026-05-22,Vietnam,iOS,Casual,Silver,Referral,18-24
+P02132,2026-05-30,Vietnam,iOS,New,Silver,Organic,25-34
+P02133,2026-05-16,Vietnam,iOS,Casual,Gold,Referral,25-34
+P02134,2026-05-12,Other,Android,Casual,Gold,Organic,18-24
+P02135,2026-05-14,Thailand,Android,Veteran,Platinum,Organic,25-34
+P02136,2026-05-21,Indonesia,Android,Regular,Gold,Referral,18-24
+P02137,2026-05-17,Taiwan,Android,New,Bronze,Social Ads,Under 18
+P02138,2026-05-01,Taiwan,iOS,New,Bronze,Organic,Under 18
+P02139,2026-05-17,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02140,2026-05-13,Vietnam,iOS,Veteran,Platinum,Organic,18-24
+P02141,2026-05-22,Vietnam,Android,Regular,Gold,Influencer,18-24
+P02142,2026-05-27,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02143,2026-05-29,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02144,2026-05-19,Vietnam,iOS,Veteran,Platinum,Organic,25-34
+P02145,2026-05-11,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P02146,2026-05-14,Vietnam,iOS,Veteran,Diamond,Referral,25-34
+P02147,2026-05-06,Vietnam,Android,Veteran,Platinum,Influencer,25-34
+P02148,2026-05-29,Vietnam,iOS,Casual,Bronze,Organic,18-24
+P02149,2026-05-26,Vietnam,Android,Veteran,Master,Organic,Under 18
+P02150,2026-05-26,Vietnam,iOS,Casual,Bronze,Organic,35+
+P02151,2026-05-10,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P02152,2026-05-10,Vietnam,Android,New,Bronze,Organic,18-24
+P02153,2026-05-26,Vietnam,iOS,Casual,Silver,Social Ads,25-34
+P02154,2026-05-17,Vietnam,Android,Casual,Gold,Organic,25-34
+P02155,2026-05-22,Vietnam,Android,New,Bronze,Referral,25-34
+P02156,2026-05-15,Vietnam,iOS,New,Gold,Social Ads,25-34
+P02157,2026-05-14,Taiwan,Android,Casual,Gold,Social Ads,Under 18
+P02158,2026-05-19,Taiwan,iOS,Regular,Gold,Referral,25-34
+P02159,2026-05-25,Vietnam,Android,Casual,Bronze,Referral,18-24
+P02160,2026-05-11,Vietnam,iOS,Casual,Silver,Social Ads,25-34
+P02161,2026-05-25,Vietnam,Android,Veteran,Platinum,Influencer,18-24
+P02162,2026-05-08,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P02163,2026-05-13,Vietnam,iOS,New,Bronze,Organic,18-24
+P02164,2026-05-28,Indonesia,Android,Casual,Bronze,Organic,25-34
+P02165,2026-05-29,Thailand,Android,Regular,Gold,Social Ads,18-24
+P02166,2026-05-28,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02167,2026-05-10,Vietnam,Android,Casual,Gold,Organic,Under 18
+P02168,2026-05-26,Taiwan,Android,Regular,Diamond,Organic,Under 18
+P02169,2026-05-29,Vietnam,Android,New,Bronze,Influencer,18-24
+P02170,2026-05-30,Thailand,iOS,Casual,Silver,Organic,18-24
+P02171,2026-05-01,Vietnam,iOS,Regular,Diamond,Social Ads,25-34
+P02172,2026-05-23,Vietnam,Android,Regular,Platinum,Social Ads,35+
+P02173,2026-05-30,Thailand,Android,Veteran,Diamond,Organic,25-34
+P02174,2026-05-23,Indonesia,Android,New,Bronze,Organic,18-24
+P02175,2026-05-07,Vietnam,Android,New,Bronze,Organic,18-24
+P02176,2026-05-23,Vietnam,Android,New,Silver,Organic,35+
+P02177,2026-05-04,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P02178,2026-05-15,Vietnam,iOS,New,Bronze,Influencer,25-34
+P02179,2026-05-19,Indonesia,Android,Regular,Platinum,Influencer,18-24
+P02180,2026-05-14,Vietnam,Android,Regular,Gold,Organic,25-34
+P02181,2026-05-21,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P02182,2026-05-08,Vietnam,iOS,Casual,Gold,Organic,25-34
+P02183,2026-05-19,Vietnam,Android,New,Bronze,Influencer,35+
+P02184,2026-05-20,Taiwan,Android,Regular,Silver,Organic,35+
+P02185,2026-05-20,Vietnam,iOS,New,Bronze,Social Ads,Under 18
+P02186,2026-05-09,Vietnam,Android,Veteran,Master,Social Ads,25-34
+P02187,2026-05-10,Indonesia,Android,New,Bronze,Organic,Under 18
+P02188,2026-05-08,Vietnam,Android,Regular,Gold,Referral,18-24
+P02189,2026-05-14,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02190,2026-05-18,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P02191,2026-05-11,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02192,2026-05-13,Vietnam,iOS,Regular,Diamond,Social Ads,25-34
+P02193,2026-05-09,Vietnam,Android,New,Bronze,Organic,25-34
+P02194,2026-05-07,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02195,2026-05-20,Vietnam,iOS,Veteran,Master,Organic,18-24
+P02196,2026-05-25,Vietnam,iOS,Veteran,Diamond,Influencer,25-34
+P02197,2026-05-09,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02198,2026-05-26,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P02199,2026-05-18,Vietnam,iOS,Regular,Gold,Organic,18-24
+P02200,2026-05-06,Vietnam,Android,Regular,Gold,Referral,25-34
+P02201,2026-05-11,Vietnam,Android,Casual,Bronze,Referral,18-24
+P02202,2026-05-01,Vietnam,iOS,New,Gold,Organic,Under 18
+P02203,2026-05-02,Vietnam,iOS,New,Bronze,Social Ads,35+
+P02204,2026-05-11,Vietnam,Android,Casual,Silver,Organic,25-34
+P02205,2026-05-14,Vietnam,iOS,New,Bronze,Organic,25-34
+P02206,2026-05-24,Vietnam,Android,New,Bronze,Influencer,25-34
+P02207,2026-05-05,Vietnam,Android,New,Bronze,Referral,35+
+P02208,2026-05-26,Vietnam,iOS,Veteran,Platinum,Organic,18-24
+P02209,2026-05-08,Thailand,Android,New,Bronze,Influencer,18-24
+P02210,2026-05-05,Vietnam,Android,New,Gold,Social Ads,25-34
+P02211,2026-05-21,Vietnam,iOS,Casual,Silver,Influencer,35+
+P02212,2026-05-24,Vietnam,Android,Casual,Platinum,Influencer,25-34
+P02213,2026-05-19,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P02214,2026-05-04,Vietnam,Android,Veteran,Diamond,Referral,35+
+P02215,2026-05-04,Vietnam,Android,Casual,Bronze,Organic,25-34
+P02216,2026-05-12,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P02217,2026-05-14,Taiwan,iOS,Casual,Gold,Organic,35+
+P02218,2026-05-30,Vietnam,Android,New,Bronze,Influencer,25-34
+P02219,2026-05-09,Vietnam,Android,Casual,Silver,Organic,25-34
+P02220,2026-05-06,Vietnam,Android,New,Silver,Organic,35+
+P02221,2026-05-29,Vietnam,Android,New,Bronze,Influencer,Under 18
+P02222,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02223,2026-05-01,Vietnam,iOS,New,Bronze,Organic,18-24
+P02224,2026-05-13,Vietnam,iOS,New,Silver,Organic,25-34
+P02225,2026-05-13,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P02226,2026-05-19,Vietnam,iOS,Casual,Bronze,Organic,25-34
+P02227,2026-05-27,Vietnam,Android,New,Silver,Organic,25-34
+P02228,2026-05-28,Vietnam,Android,New,Bronze,Social Ads,25-34
+P02229,2026-05-09,Vietnam,iOS,Casual,Platinum,Referral,18-24
+P02230,2026-05-30,Vietnam,Android,Casual,Gold,Influencer,18-24
+P02231,2026-05-19,Vietnam,iOS,Regular,Gold,Organic,Under 18
+P02232,2026-05-03,Other,Android,Veteran,Platinum,Referral,25-34
+P02233,2026-05-29,Vietnam,iOS,Casual,Gold,Influencer,25-34
+P02234,2026-05-05,Thailand,Android,Casual,Silver,Influencer,25-34
+P02235,2026-05-18,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P02236,2026-05-24,Vietnam,Android,Regular,Silver,Organic,25-34
+P02237,2026-05-08,Vietnam,iOS,Casual,Gold,Social Ads,18-24
+P02238,2026-05-09,Vietnam,Android,New,Bronze,Social Ads,35+
+P02239,2026-05-15,Vietnam,Android,Casual,Gold,Organic,25-34
+P02240,2026-05-27,Vietnam,Android,Regular,Gold,Organic,18-24
+P02241,2026-05-07,Thailand,Android,New,Bronze,Organic,25-34
+P02242,2026-05-20,Vietnam,Android,Casual,Platinum,Social Ads,Under 18
+P02243,2026-05-14,Vietnam,iOS,Casual,Platinum,Organic,Under 18
+P02244,2026-05-04,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P02245,2026-05-22,Thailand,Android,Casual,Platinum,Influencer,25-34
+P02246,2026-05-25,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02247,2026-05-18,Vietnam,Android,Regular,Gold,Organic,18-24
+P02248,2026-05-06,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02249,2026-05-05,Vietnam,Android,New,Bronze,Organic,Under 18
+P02250,2026-05-13,Vietnam,Android,Veteran,Gold,Influencer,18-24
+P02251,2026-05-16,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02252,2026-05-17,Thailand,Android,New,Bronze,Influencer,35+
+P02253,2026-05-08,Vietnam,Android,Casual,Gold,Referral,18-24
+P02254,2026-05-16,Vietnam,Android,Regular,Diamond,Organic,Under 18
+P02255,2026-05-09,Vietnam,iOS,Regular,Platinum,Social Ads,Under 18
+P02256,2026-05-21,Vietnam,iOS,Veteran,Platinum,Organic,Under 18
+P02257,2026-05-24,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02258,2026-05-20,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02259,2026-05-01,Vietnam,Android,Casual,Gold,Organic,18-24
+P02260,2026-05-30,Vietnam,iOS,Casual,Silver,Social Ads,35+
+P02261,2026-05-01,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P02262,2026-05-30,Taiwan,Android,Regular,Silver,Organic,Under 18
+P02263,2026-05-01,Vietnam,Android,New,Silver,Organic,18-24
+P02264,2026-05-16,Vietnam,Android,Veteran,Master,Social Ads,25-34
+P02265,2026-05-04,Vietnam,Android,Casual,Gold,Influencer,25-34
+P02266,2026-05-03,Vietnam,Android,New,Gold,Social Ads,35+
+P02267,2026-05-21,Vietnam,iOS,Casual,Platinum,Organic,Under 18
+P02268,2026-05-22,Vietnam,iOS,Veteran,Platinum,Organic,25-34
+P02269,2026-05-04,Vietnam,Android,Veteran,Diamond,Influencer,Under 18
+P02270,2026-05-30,Vietnam,Android,Casual,Silver,Influencer,18-24
+P02271,2026-05-10,Vietnam,iOS,Veteran,Diamond,Organic,25-34
+P02272,2026-05-10,Vietnam,iOS,Veteran,Platinum,Organic,25-34
+P02273,2026-05-09,Indonesia,iOS,Veteran,Master,Organic,Under 18
+P02274,2026-05-14,Vietnam,iOS,Veteran,Diamond,Social Ads,18-24
+P02275,2026-05-06,Vietnam,Android,Casual,Silver,Organic,25-34
+P02276,2026-05-13,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P02277,2026-05-07,Vietnam,Android,Regular,Gold,Referral,18-24
+P02278,2026-05-02,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02279,2026-05-12,Vietnam,Android,New,Silver,Organic,Under 18
+P02280,2026-05-21,Vietnam,Android,Regular,Gold,Organic,25-34
+P02281,2026-05-23,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P02282,2026-05-11,Vietnam,Android,Casual,Silver,Referral,18-24
+P02283,2026-05-10,Vietnam,Android,Veteran,Platinum,Referral,25-34
+P02284,2026-05-24,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02285,2026-05-21,Taiwan,Android,Casual,Bronze,Referral,25-34
+P02286,2026-05-25,Vietnam,Android,New,Bronze,Organic,18-24
+P02287,2026-05-28,Other,Android,Regular,Gold,Social Ads,25-34
+P02288,2026-05-25,Indonesia,Android,Regular,Diamond,Social Ads,25-34
+P02289,2026-05-29,Vietnam,Android,Casual,Silver,Organic,25-34
+P02290,2026-05-13,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P02291,2026-05-12,Thailand,iOS,Casual,Gold,Social Ads,25-34
+P02292,2026-05-10,Vietnam,Android,Casual,Platinum,Organic,25-34
+P02293,2026-05-08,Vietnam,Android,Veteran,Diamond,Referral,18-24
+P02294,2026-05-23,Vietnam,iOS,Regular,Silver,Organic,Under 18
+P02295,2026-05-22,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P02296,2026-05-25,Taiwan,iOS,Regular,Gold,Referral,18-24
+P02297,2026-05-06,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P02298,2026-05-15,Taiwan,Android,Casual,Silver,Organic,35+
+P02299,2026-05-07,Vietnam,Android,Casual,Bronze,Organic,35+
+P02300,2026-05-27,Vietnam,Android,New,Bronze,Organic,Under 18
+P02301,2026-05-09,Vietnam,iOS,Regular,Platinum,Organic,35+
+P02302,2026-05-05,Other,Android,Regular,Gold,Organic,25-34
+P02303,2026-05-18,Indonesia,Android,Regular,Gold,Social Ads,18-24
+P02304,2026-05-27,Taiwan,Android,Casual,Silver,Organic,35+
+P02305,2026-05-28,Vietnam,iOS,New,Silver,Influencer,25-34
+P02306,2026-05-03,Vietnam,Android,Regular,Silver,Referral,18-24
+P02307,2026-05-10,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P02308,2026-05-05,Taiwan,iOS,Casual,Gold,Referral,18-24
+P02309,2026-05-10,Vietnam,Android,Casual,Silver,Influencer,35+
+P02310,2026-05-17,Vietnam,Android,Casual,Platinum,Referral,18-24
+P02311,2026-05-09,Vietnam,Android,Casual,Gold,Social Ads,Under 18
+P02312,2026-05-03,Vietnam,Android,Casual,Silver,Organic,18-24
+P02313,2026-05-16,Vietnam,iOS,Casual,Bronze,Organic,18-24
+P02314,2026-05-02,Vietnam,Android,Regular,Gold,Referral,18-24
+P02315,2026-05-07,Vietnam,iOS,Casual,Bronze,Social Ads,35+
+P02316,2026-05-01,Vietnam,Android,Casual,Silver,Referral,18-24
+P02317,2026-05-03,Vietnam,Android,New,Silver,Social Ads,35+
+P02318,2026-05-14,Vietnam,Android,Veteran,Master,Organic,18-24
+P02319,2026-05-26,Vietnam,Android,Casual,Silver,Organic,18-24
+P02320,2026-05-24,Vietnam,Android,Casual,Silver,Referral,Under 18
+P02321,2026-05-03,Vietnam,Android,New,Bronze,Organic,18-24
+P02322,2026-05-02,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02323,2026-05-11,Vietnam,iOS,Veteran,Gold,Referral,25-34
+P02324,2026-05-20,Taiwan,Android,New,Silver,Organic,18-24
+P02325,2026-05-23,Vietnam,Android,New,Silver,Organic,35+
+P02326,2026-05-25,Vietnam,Android,New,Bronze,Social Ads,25-34
+P02327,2026-05-11,Vietnam,Android,Regular,Platinum,Influencer,Under 18
+P02328,2026-05-06,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P02329,2026-05-01,Thailand,iOS,Casual,Gold,Organic,25-34
+P02330,2026-05-05,Other,Android,Casual,Silver,Organic,25-34
+P02331,2026-05-02,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02332,2026-05-26,Indonesia,Android,Regular,Platinum,Organic,18-24
+P02333,2026-05-09,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02334,2026-05-25,Vietnam,Android,New,Bronze,Influencer,18-24
+P02335,2026-05-17,Vietnam,Android,Casual,Bronze,Organic,Under 18
+P02336,2026-05-17,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P02337,2026-05-14,Vietnam,Android,Regular,Platinum,Referral,18-24
+P02338,2026-05-25,Vietnam,iOS,Regular,Silver,Social Ads,Under 18
+P02339,2026-05-02,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P02340,2026-05-03,Vietnam,Android,Casual,Gold,Organic,Under 18
+P02341,2026-05-13,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P02342,2026-05-12,Vietnam,Android,New,Bronze,Organic,25-34
+P02343,2026-05-17,Vietnam,Android,Veteran,Diamond,Organic,35+
+P02344,2026-05-23,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P02345,2026-05-18,Vietnam,Android,Casual,Gold,Organic,25-34
+P02346,2026-05-08,Vietnam,Android,New,Bronze,Organic,35+
+P02347,2026-05-10,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02348,2026-05-23,Vietnam,iOS,Regular,Gold,Organic,35+
+P02349,2026-05-07,Vietnam,iOS,Regular,Silver,Organic,18-24
+P02350,2026-05-16,Other,iOS,Casual,Bronze,Organic,Under 18
+P02351,2026-05-17,Vietnam,Android,Veteran,Master,Organic,25-34
+P02352,2026-05-23,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P02353,2026-05-22,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02354,2026-05-14,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02355,2026-05-10,Vietnam,iOS,Veteran,Diamond,Social Ads,Under 18
+P02356,2026-05-12,Vietnam,iOS,Veteran,Diamond,Referral,Under 18
+P02357,2026-05-13,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02358,2026-05-07,Indonesia,iOS,Casual,Bronze,Social Ads,35+
+P02359,2026-05-19,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02360,2026-05-07,Vietnam,Android,Regular,Gold,Influencer,25-34
+P02361,2026-05-20,Thailand,Android,Regular,Gold,Referral,Under 18
+P02362,2026-05-23,Vietnam,Android,New,Silver,Organic,18-24
+P02363,2026-05-29,Taiwan,iOS,New,Bronze,Organic,35+
+P02364,2026-05-04,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P02365,2026-05-23,Vietnam,Android,Veteran,Diamond,Influencer,18-24
+P02366,2026-05-03,Indonesia,iOS,Veteran,Master,Organic,25-34
+P02367,2026-05-11,Vietnam,iOS,Casual,Bronze,Referral,Under 18
+P02368,2026-05-06,Thailand,iOS,Regular,Platinum,Organic,Under 18
+P02369,2026-05-05,Vietnam,iOS,Veteran,Platinum,Social Ads,35+
+P02370,2026-05-06,Thailand,iOS,Casual,Bronze,Organic,18-24
+P02371,2026-05-02,Vietnam,Android,New,Bronze,Organic,25-34
+P02372,2026-05-25,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P02373,2026-05-02,Vietnam,iOS,New,Bronze,Influencer,18-24
+P02374,2026-05-12,Other,Android,Regular,Gold,Social Ads,18-24
+P02375,2026-05-21,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02376,2026-05-30,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P02377,2026-05-26,Taiwan,Android,Casual,Gold,Referral,35+
+P02378,2026-05-05,Vietnam,Android,Regular,Diamond,Influencer,25-34
+P02379,2026-05-30,Vietnam,iOS,Casual,Silver,Influencer,18-24
+P02380,2026-05-20,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P02381,2026-05-06,Vietnam,Android,Casual,Silver,Referral,25-34
+P02382,2026-05-14,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02383,2026-05-28,Vietnam,Android,Regular,Silver,Referral,Under 18
+P02384,2026-05-12,Vietnam,Android,Casual,Silver,Influencer,25-34
+P02385,2026-05-06,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02386,2026-05-27,Vietnam,Android,Regular,Gold,Organic,35+
+P02387,2026-05-29,Vietnam,Android,New,Gold,Influencer,35+
+P02388,2026-05-30,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P02389,2026-05-29,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02390,2026-05-27,Vietnam,Android,Veteran,Diamond,Referral,18-24
+P02391,2026-05-14,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02392,2026-05-06,Vietnam,Android,Casual,Silver,Organic,25-34
+P02393,2026-05-19,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P02394,2026-05-07,Vietnam,iOS,Casual,Gold,Organic,25-34
+P02395,2026-05-15,Taiwan,Android,Casual,Bronze,Social Ads,35+
+P02396,2026-05-20,Vietnam,Android,Casual,Silver,Referral,35+
+P02397,2026-05-29,Thailand,Android,Casual,Silver,Organic,Under 18
+P02398,2026-05-09,Vietnam,Android,Casual,Gold,Influencer,35+
+P02399,2026-05-08,Vietnam,Android,Regular,Diamond,Influencer,Under 18
+P02400,2026-05-23,Other,Android,New,Silver,Organic,18-24
+P02401,2026-05-01,Thailand,Android,Regular,Platinum,Influencer,18-24
+P02402,2026-05-17,Vietnam,Android,Casual,Bronze,Influencer,25-34
+P02403,2026-05-23,Vietnam,iOS,Casual,Silver,Social Ads,Under 18
+P02404,2026-05-17,Vietnam,Android,New,Silver,Organic,18-24
+P02405,2026-05-12,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02406,2026-05-25,Vietnam,iOS,Regular,Platinum,Social Ads,35+
+P02407,2026-05-12,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02408,2026-05-22,Vietnam,Android,New,Silver,Organic,25-34
+P02409,2026-05-14,Vietnam,Android,Casual,Gold,Referral,25-34
+P02410,2026-05-01,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02411,2026-05-16,Vietnam,Android,Casual,Gold,Influencer,Under 18
+P02412,2026-05-02,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P02413,2026-05-28,Thailand,Android,Casual,Silver,Organic,18-24
+P02414,2026-05-19,Vietnam,iOS,Casual,Silver,Organic,35+
+P02415,2026-05-12,Indonesia,Android,Regular,Silver,Social Ads,18-24
+P02416,2026-05-15,Vietnam,Android,Casual,Gold,Organic,25-34
+P02417,2026-05-19,Vietnam,iOS,New,Silver,Organic,25-34
+P02418,2026-05-08,Vietnam,Android,Veteran,Master,Influencer,35+
+P02419,2026-05-09,Thailand,Android,New,Bronze,Organic,18-24
+P02420,2026-05-13,Indonesia,Android,Casual,Bronze,Social Ads,35+
+P02421,2026-05-08,Vietnam,iOS,Casual,Silver,Social Ads,25-34
+P02422,2026-05-23,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02423,2026-05-04,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02424,2026-05-25,Vietnam,iOS,New,Gold,Organic,18-24
+P02425,2026-05-11,Vietnam,Android,Veteran,Platinum,Referral,25-34
+P02426,2026-05-17,Vietnam,Android,Regular,Platinum,Referral,25-34
+P02427,2026-05-05,Thailand,Android,Veteran,Diamond,Social Ads,25-34
+P02428,2026-05-12,Vietnam,Android,Regular,Gold,Organic,25-34
+P02429,2026-05-23,Vietnam,Android,Veteran,Master,Social Ads,25-34
+P02430,2026-05-09,Taiwan,Android,Regular,Platinum,Organic,Under 18
+P02431,2026-05-04,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02432,2026-05-16,Vietnam,Android,Casual,Bronze,Organic,25-34
+P02433,2026-05-05,Vietnam,iOS,Regular,Diamond,Organic,25-34
+P02434,2026-05-10,Taiwan,iOS,Casual,Silver,Organic,35+
+P02435,2026-05-14,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02436,2026-05-17,Vietnam,iOS,New,Silver,Influencer,18-24
+P02437,2026-05-20,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P02438,2026-05-21,Vietnam,Android,Casual,Gold,Organic,25-34
+P02439,2026-05-26,Vietnam,Android,Veteran,Master,Organic,18-24
+P02440,2026-05-02,Taiwan,Android,New,Bronze,Influencer,Under 18
+P02441,2026-05-11,Vietnam,Android,New,Silver,Organic,35+
+P02442,2026-05-01,Vietnam,Android,Regular,Gold,Organic,25-34
+P02443,2026-05-01,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P02444,2026-05-07,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P02445,2026-05-18,Vietnam,Android,Veteran,Master,Influencer,18-24
+P02446,2026-05-27,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02447,2026-05-24,Thailand,Android,Veteran,Diamond,Organic,Under 18
+P02448,2026-05-20,Vietnam,Android,Casual,Gold,Organic,18-24
+P02449,2026-05-24,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P02450,2026-05-06,Vietnam,Android,Casual,Gold,Organic,18-24
+P02451,2026-05-26,Thailand,iOS,New,Silver,Organic,25-34
+P02452,2026-05-27,Other,iOS,Regular,Silver,Organic,18-24
+P02453,2026-05-03,Vietnam,Android,Regular,Gold,Referral,Under 18
+P02454,2026-05-15,Vietnam,Android,New,Gold,Organic,18-24
+P02455,2026-05-25,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P02456,2026-05-15,Vietnam,Android,Regular,Silver,Referral,25-34
+P02457,2026-05-26,Vietnam,Android,New,Gold,Influencer,35+
+P02458,2026-05-29,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P02459,2026-05-15,Taiwan,Android,Casual,Gold,Social Ads,25-34
+P02460,2026-05-02,Vietnam,Android,New,Bronze,Organic,25-34
+P02461,2026-05-11,Vietnam,Android,Regular,Diamond,Influencer,25-34
+P02462,2026-05-07,Vietnam,Android,New,Silver,Organic,18-24
+P02463,2026-05-15,Vietnam,Android,New,Silver,Referral,25-34
+P02464,2026-05-18,Vietnam,Android,Regular,Diamond,Organic,18-24
+P02465,2026-05-14,Taiwan,Android,New,Silver,Social Ads,Under 18
+P02466,2026-05-06,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02467,2026-05-10,Vietnam,Android,Regular,Gold,Organic,25-34
+P02468,2026-05-21,Vietnam,Android,New,Bronze,Organic,18-24
+P02469,2026-05-01,Thailand,Android,Regular,Platinum,Influencer,35+
+P02470,2026-05-07,Vietnam,iOS,New,Bronze,Organic,Under 18
+P02471,2026-05-27,Vietnam,Android,Regular,Gold,Referral,25-34
+P02472,2026-05-03,Vietnam,Android,New,Silver,Organic,35+
+P02473,2026-05-13,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P02474,2026-05-07,Vietnam,Android,Casual,Bronze,Social Ads,35+
+P02475,2026-05-04,Vietnam,Android,Regular,Gold,Organic,25-34
+P02476,2026-05-13,Vietnam,iOS,New,Bronze,Social Ads,25-34
+P02477,2026-05-16,Vietnam,Android,Casual,Gold,Influencer,35+
+P02478,2026-05-06,Taiwan,iOS,Casual,Silver,Social Ads,25-34
+P02479,2026-05-03,Thailand,Android,Regular,Gold,Social Ads,18-24
+P02480,2026-05-05,Taiwan,Android,Veteran,Diamond,Social Ads,25-34
+P02481,2026-05-20,Vietnam,iOS,New,Bronze,Organic,18-24
+P02482,2026-05-26,Vietnam,Android,New,Bronze,Organic,18-24
+P02483,2026-05-06,Vietnam,iOS,Casual,Gold,Organic,Under 18
+P02484,2026-05-10,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02485,2026-05-11,Vietnam,Android,Veteran,Diamond,Referral,25-34
+P02486,2026-05-11,Vietnam,Android,Veteran,Master,Organic,35+
+P02487,2026-05-08,Indonesia,Android,Veteran,Master,Social Ads,35+
+P02488,2026-05-02,Taiwan,iOS,New,Bronze,Organic,18-24
+P02489,2026-05-16,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02490,2026-05-11,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P02491,2026-05-11,Vietnam,Android,Casual,Bronze,Influencer,Under 18
+P02492,2026-05-08,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P02493,2026-05-28,Vietnam,iOS,Casual,Silver,Influencer,18-24
+P02494,2026-05-19,Vietnam,iOS,Casual,Gold,Organic,35+
+P02495,2026-05-13,Vietnam,Android,Veteran,Diamond,Social Ads,18-24
+P02496,2026-05-07,Vietnam,Android,Casual,Silver,Organic,25-34
+P02497,2026-05-25,Vietnam,iOS,Veteran,Platinum,Referral,35+
+P02498,2026-05-27,Other,Android,Casual,Gold,Influencer,25-34
+P02499,2026-05-01,Vietnam,Android,New,Bronze,Organic,18-24
+P02500,2026-05-28,Vietnam,iOS,Casual,Bronze,Organic,18-24
+P02501,2026-05-21,Vietnam,Android,New,Bronze,Organic,35+
+P02502,2026-05-03,Vietnam,iOS,Regular,Platinum,Referral,Under 18
+P02503,2026-05-23,Vietnam,Android,New,Bronze,Organic,Under 18
+P02504,2026-05-04,Vietnam,iOS,Regular,Platinum,Social Ads,35+
+P02505,2026-05-02,Taiwan,Android,Veteran,Diamond,Organic,25-34
+P02506,2026-05-04,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P02507,2026-05-14,Vietnam,iOS,New,Bronze,Social Ads,Under 18
+P02508,2026-05-19,Vietnam,Android,Casual,Bronze,Organic,18-24
+P02509,2026-05-13,Taiwan,Android,Regular,Diamond,Influencer,25-34
+P02510,2026-05-04,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02511,2026-05-06,Vietnam,iOS,New,Bronze,Influencer,18-24
+P02512,2026-05-26,Other,iOS,Regular,Platinum,Organic,Under 18
+P02513,2026-05-29,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P02514,2026-05-23,Vietnam,Android,Casual,Platinum,Organic,18-24
+P02515,2026-05-04,Vietnam,Android,New,Bronze,Social Ads,25-34
+P02516,2026-05-25,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P02517,2026-05-21,Other,Android,New,Silver,Social Ads,Under 18
+P02518,2026-05-16,Vietnam,Android,Casual,Bronze,Organic,35+
+P02519,2026-05-05,Vietnam,Android,New,Bronze,Organic,35+
+P02520,2026-05-30,Vietnam,Android,Regular,Silver,Influencer,25-34
+P02521,2026-05-14,Vietnam,Android,Casual,Silver,Organic,35+
+P02522,2026-05-02,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P02523,2026-05-07,Taiwan,Android,Casual,Platinum,Social Ads,18-24
+P02524,2026-05-13,Vietnam,iOS,Regular,Gold,Organic,18-24
+P02525,2026-05-02,Taiwan,iOS,Casual,Bronze,Influencer,18-24
+P02526,2026-05-10,Thailand,Android,Veteran,Master,Organic,25-34
+P02527,2026-05-15,Vietnam,iOS,Casual,Gold,Referral,25-34
+P02528,2026-05-29,Vietnam,iOS,Casual,Gold,Influencer,Under 18
+P02529,2026-05-03,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P02530,2026-05-18,Vietnam,Android,Regular,Gold,Organic,35+
+P02531,2026-05-28,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02532,2026-05-25,Vietnam,Android,Veteran,Gold,Influencer,18-24
+P02533,2026-05-28,Vietnam,Android,Regular,Gold,Organic,18-24
+P02534,2026-05-06,Vietnam,Android,Casual,Platinum,Organic,18-24
+P02535,2026-05-25,Vietnam,iOS,Veteran,Diamond,Organic,18-24
+P02536,2026-05-30,Vietnam,Android,Regular,Gold,Influencer,18-24
+P02537,2026-05-10,Vietnam,Android,Casual,Bronze,Social Ads,18-24
+P02538,2026-05-15,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02539,2026-05-16,Thailand,iOS,Casual,Bronze,Social Ads,18-24
+P02540,2026-05-15,Thailand,iOS,New,Bronze,Influencer,Under 18
+P02541,2026-05-09,Taiwan,iOS,Veteran,Platinum,Referral,Under 18
+P02542,2026-05-30,Vietnam,iOS,Regular,Silver,Organic,18-24
+P02543,2026-05-29,Vietnam,Android,Regular,Gold,Organic,35+
+P02544,2026-05-12,Taiwan,iOS,Regular,Diamond,Organic,25-34
+P02545,2026-05-25,Vietnam,Android,Regular,Gold,Social Ads,Under 18
+P02546,2026-05-12,Vietnam,Android,Casual,Silver,Organic,18-24
+P02547,2026-05-24,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02548,2026-05-18,Vietnam,Android,Regular,Platinum,Influencer,18-24
+P02549,2026-05-15,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02550,2026-05-04,Vietnam,Android,Casual,Gold,Organic,35+
+P02551,2026-05-20,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02552,2026-05-10,Taiwan,Android,New,Bronze,Organic,18-24
+P02553,2026-05-07,Vietnam,Android,Casual,Gold,Organic,18-24
+P02554,2026-05-06,Vietnam,iOS,New,Silver,Organic,18-24
+P02555,2026-05-30,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P02556,2026-05-04,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P02557,2026-05-24,Vietnam,Android,Casual,Gold,Referral,Under 18
+P02558,2026-05-26,Other,iOS,Casual,Gold,Referral,25-34
+P02559,2026-05-01,Vietnam,Android,Regular,Gold,Organic,25-34
+P02560,2026-05-18,Vietnam,Android,New,Silver,Social Ads,18-24
+P02561,2026-05-18,Taiwan,Android,Veteran,Platinum,Organic,35+
+P02562,2026-05-11,Vietnam,iOS,Casual,Bronze,Influencer,25-34
+P02563,2026-05-21,Vietnam,iOS,New,Silver,Influencer,18-24
+P02564,2026-05-13,Vietnam,iOS,New,Bronze,Social Ads,35+
+P02565,2026-05-14,Vietnam,Android,Veteran,Diamond,Social Ads,25-34
+P02566,2026-05-13,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02567,2026-05-25,Vietnam,Android,Regular,Diamond,Organic,18-24
+P02568,2026-05-19,Vietnam,Android,New,Bronze,Social Ads,18-24
+P02569,2026-05-12,Vietnam,Android,Casual,Gold,Organic,25-34
+P02570,2026-05-28,Vietnam,iOS,Veteran,Diamond,Social Ads,35+
+P02571,2026-05-25,Thailand,iOS,New,Bronze,Organic,18-24
+P02572,2026-05-28,Other,Android,New,Silver,Organic,Under 18
+P02573,2026-05-22,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02574,2026-05-12,Taiwan,Android,Veteran,Diamond,Influencer,25-34
+P02575,2026-05-24,Thailand,Android,Casual,Platinum,Social Ads,18-24
+P02576,2026-05-10,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P02577,2026-05-09,Vietnam,Android,Veteran,Gold,Influencer,18-24
+P02578,2026-05-14,Vietnam,Android,Regular,Gold,Organic,25-34
+P02579,2026-05-30,Vietnam,Android,Veteran,Diamond,Social Ads,Under 18
+P02580,2026-05-18,Vietnam,Android,Regular,Gold,Organic,18-24
+P02581,2026-05-12,Vietnam,iOS,Regular,Platinum,Organic,Under 18
+P02582,2026-05-14,Vietnam,Android,Casual,Silver,Referral,18-24
+P02583,2026-05-09,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02584,2026-05-20,Vietnam,Android,Regular,Silver,Organic,Under 18
+P02585,2026-05-11,Taiwan,iOS,Regular,Diamond,Organic,25-34
+P02586,2026-05-17,Other,Android,Veteran,Platinum,Referral,Under 18
+P02587,2026-05-12,Vietnam,Android,Regular,Gold,Influencer,Under 18
+P02588,2026-05-10,Vietnam,Android,Casual,Silver,Organic,18-24
+P02589,2026-05-30,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P02590,2026-05-11,Vietnam,Android,Regular,Platinum,Organic,Under 18
+P02591,2026-05-03,Vietnam,iOS,Casual,Silver,Social Ads,18-24
+P02592,2026-05-12,Vietnam,iOS,Regular,Silver,Social Ads,18-24
+P02593,2026-05-16,Taiwan,iOS,Regular,Diamond,Organic,18-24
+P02594,2026-05-03,Vietnam,iOS,New,Bronze,Social Ads,35+
+P02595,2026-05-10,Vietnam,Android,Regular,Silver,Referral,18-24
+P02596,2026-05-05,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02597,2026-05-16,Vietnam,Android,Veteran,Diamond,Organic,35+
+P02598,2026-05-22,Vietnam,Android,Casual,Silver,Referral,18-24
+P02599,2026-05-30,Vietnam,Android,Regular,Gold,Organic,25-34
+P02600,2026-05-12,Vietnam,Android,Casual,Silver,Organic,18-24
+P02601,2026-05-26,Taiwan,Android,Regular,Platinum,Social Ads,25-34
+P02602,2026-05-07,Vietnam,iOS,New,Bronze,Organic,35+
+P02603,2026-05-24,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P02604,2026-05-17,Other,iOS,Veteran,Master,Organic,35+
+P02605,2026-05-23,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P02606,2026-05-23,Vietnam,iOS,Regular,Gold,Social Ads,25-34
+P02607,2026-05-16,Vietnam,Android,New,Bronze,Influencer,18-24
+P02608,2026-05-08,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02609,2026-05-16,Vietnam,Android,Casual,Silver,Social Ads,Under 18
+P02610,2026-05-25,Vietnam,iOS,Regular,Gold,Organic,35+
+P02611,2026-05-30,Vietnam,Android,New,Bronze,Organic,25-34
+P02612,2026-05-28,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02613,2026-05-06,Vietnam,Android,Casual,Silver,Organic,18-24
+P02614,2026-05-18,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P02615,2026-05-04,Taiwan,iOS,Regular,Silver,Organic,18-24
+P02616,2026-05-21,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02617,2026-05-30,Vietnam,Android,Casual,Silver,Referral,18-24
+P02618,2026-05-02,Vietnam,Android,Veteran,Diamond,Organic,35+
+P02619,2026-05-20,Vietnam,Android,Regular,Gold,Referral,25-34
+P02620,2026-05-29,Vietnam,Android,New,Silver,Organic,18-24
+P02621,2026-05-26,Thailand,Android,Casual,Platinum,Organic,18-24
+P02622,2026-05-12,Vietnam,Android,Casual,Silver,Organic,25-34
+P02623,2026-05-04,Vietnam,iOS,Regular,Gold,Influencer,25-34
+P02624,2026-05-28,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02625,2026-05-28,Thailand,iOS,New,Bronze,Referral,18-24
+P02626,2026-05-18,Vietnam,Android,Regular,Silver,Social Ads,Under 18
+P02627,2026-05-30,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02628,2026-05-01,Other,Android,Regular,Diamond,Referral,35+
+P02629,2026-05-19,Vietnam,Android,New,Bronze,Referral,25-34
+P02630,2026-05-02,Vietnam,Android,Casual,Gold,Influencer,35+
+P02631,2026-05-29,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02632,2026-05-21,Vietnam,Android,New,Bronze,Influencer,18-24
+P02633,2026-05-28,Vietnam,iOS,Casual,Bronze,Organic,18-24
+P02634,2026-05-17,Vietnam,iOS,New,Bronze,Referral,35+
+P02635,2026-05-03,Vietnam,Android,New,Bronze,Referral,18-24
+P02636,2026-05-01,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02637,2026-05-11,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02638,2026-05-23,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02639,2026-05-05,Indonesia,Android,New,Bronze,Referral,Under 18
+P02640,2026-05-26,Other,iOS,Regular,Silver,Influencer,18-24
+P02641,2026-05-08,Vietnam,Android,Casual,Silver,Influencer,25-34
+P02642,2026-05-15,Vietnam,Android,Regular,Diamond,Referral,35+
+P02643,2026-05-07,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P02644,2026-05-14,Vietnam,Android,Casual,Silver,Referral,18-24
+P02645,2026-05-14,Vietnam,Android,Regular,Gold,Organic,25-34
+P02646,2026-05-01,Vietnam,iOS,Casual,Silver,Organic,Under 18
+P02647,2026-05-18,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02648,2026-05-24,Vietnam,iOS,New,Bronze,Organic,25-34
+P02649,2026-05-29,Vietnam,iOS,Casual,Silver,Organic,18-24
+P02650,2026-05-10,Thailand,Android,Casual,Silver,Influencer,Under 18
+P02651,2026-05-27,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P02652,2026-05-27,Vietnam,Android,Casual,Platinum,Social Ads,18-24
+P02653,2026-05-30,Vietnam,Android,Regular,Diamond,Organic,35+
+P02654,2026-05-12,Vietnam,Android,Casual,Bronze,Influencer,25-34
+P02655,2026-05-26,Vietnam,Android,Casual,Silver,Organic,18-24
+P02656,2026-05-17,Vietnam,Android,Casual,Bronze,Influencer,18-24
+P02657,2026-05-02,Vietnam,iOS,Veteran,Platinum,Social Ads,25-34
+P02658,2026-05-09,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02659,2026-05-21,Vietnam,Android,New,Bronze,Organic,Under 18
+P02660,2026-05-05,Other,Android,Regular,Gold,Organic,25-34
+P02661,2026-05-14,Vietnam,Android,Casual,Silver,Organic,18-24
+P02662,2026-05-24,Vietnam,Android,New,Bronze,Organic,18-24
+P02663,2026-05-05,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02664,2026-05-15,Vietnam,Android,New,Silver,Influencer,18-24
+P02665,2026-05-07,Vietnam,Android,Casual,Bronze,Organic,35+
+P02666,2026-05-17,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02667,2026-05-08,Vietnam,Android,Casual,Silver,Organic,35+
+P02668,2026-05-29,Taiwan,iOS,Veteran,Diamond,Organic,35+
+P02669,2026-05-03,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02670,2026-05-29,Vietnam,Android,Veteran,Master,Social Ads,18-24
+P02671,2026-05-24,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P02672,2026-05-26,Vietnam,Android,Veteran,Platinum,Social Ads,Under 18
+P02673,2026-05-26,Vietnam,Android,Casual,Platinum,Organic,35+
+P02674,2026-05-06,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02675,2026-05-28,Vietnam,iOS,Regular,Gold,Social Ads,18-24
+P02676,2026-05-18,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02677,2026-05-29,Vietnam,Android,New,Silver,Influencer,35+
+P02678,2026-05-27,Indonesia,Android,Regular,Platinum,Social Ads,25-34
+P02679,2026-05-18,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02680,2026-05-12,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02681,2026-05-04,Vietnam,iOS,Veteran,Platinum,Referral,18-24
+P02682,2026-05-04,Vietnam,iOS,Casual,Silver,Organic,25-34
+P02683,2026-05-12,Taiwan,iOS,New,Silver,Organic,18-24
+P02684,2026-05-25,Other,Android,Regular,Diamond,Referral,25-34
+P02685,2026-05-16,Taiwan,Android,Casual,Bronze,Social Ads,Under 18
+P02686,2026-05-15,Taiwan,iOS,New,Bronze,Organic,18-24
+P02687,2026-05-08,Vietnam,Android,New,Silver,Organic,35+
+P02688,2026-05-17,Vietnam,Android,Casual,Silver,Organic,18-24
+P02689,2026-05-20,Vietnam,Android,Regular,Silver,Influencer,25-34
+P02690,2026-05-30,Vietnam,iOS,Veteran,Master,Organic,18-24
+P02691,2026-05-22,Vietnam,iOS,Regular,Platinum,Organic,35+
+P02692,2026-05-19,Vietnam,Android,New,Bronze,Organic,Under 18
+P02693,2026-05-28,Vietnam,Android,Regular,Silver,Referral,18-24
+P02694,2026-05-13,Vietnam,Android,Veteran,Gold,Social Ads,25-34
+P02695,2026-05-29,Vietnam,iOS,Regular,Platinum,Social Ads,25-34
+P02696,2026-05-12,Taiwan,Android,Casual,Silver,Referral,18-24
+P02697,2026-05-04,Vietnam,Android,New,Bronze,Organic,18-24
+P02698,2026-05-13,Vietnam,iOS,Veteran,Platinum,Influencer,18-24
+P02699,2026-05-04,Thailand,Android,Veteran,Platinum,Social Ads,35+
+P02700,2026-05-04,Thailand,Android,New,Bronze,Organic,25-34
+P02701,2026-05-27,Vietnam,iOS,Veteran,Platinum,Influencer,35+
+P02702,2026-05-24,Thailand,Android,New,Bronze,Referral,35+
+P02703,2026-05-07,Vietnam,Android,New,Bronze,Organic,18-24
+P02704,2026-05-26,Vietnam,Android,Regular,Gold,Organic,25-34
+P02705,2026-05-03,Vietnam,Android,Regular,Platinum,Influencer,25-34
+P02706,2026-05-09,Vietnam,Android,Casual,Silver,Organic,25-34
+P02707,2026-05-22,Vietnam,Android,Veteran,Platinum,Social Ads,25-34
+P02708,2026-05-10,Vietnam,Android,Veteran,Gold,Organic,Under 18
+P02709,2026-05-22,Vietnam,Android,New,Bronze,Influencer,35+
+P02710,2026-05-27,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P02711,2026-05-02,Vietnam,Android,Regular,Platinum,Referral,25-34
+P02712,2026-05-01,Vietnam,Android,Regular,Gold,Organic,18-24
+P02713,2026-05-29,Vietnam,iOS,Veteran,Diamond,Referral,18-24
+P02714,2026-05-16,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02715,2026-05-16,Taiwan,Android,New,Bronze,Social Ads,25-34
+P02716,2026-05-14,Taiwan,Android,Casual,Bronze,Social Ads,Under 18
+P02717,2026-05-14,Vietnam,Android,Veteran,Platinum,Social Ads,18-24
+P02718,2026-05-21,Vietnam,Android,Veteran,Gold,Social Ads,25-34
+P02719,2026-05-18,Vietnam,Android,New,Bronze,Organic,35+
+P02720,2026-05-05,Other,Android,New,Bronze,Organic,Under 18
+P02721,2026-05-19,Vietnam,iOS,Regular,Platinum,Social Ads,18-24
+P02722,2026-05-21,Vietnam,Android,New,Bronze,Organic,18-24
+P02723,2026-05-04,Vietnam,Android,New,Silver,Social Ads,18-24
+P02724,2026-05-12,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P02725,2026-05-24,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02726,2026-05-19,Vietnam,Android,Veteran,Master,Social Ads,25-34
+P02727,2026-05-05,Vietnam,Android,Regular,Diamond,Organic,18-24
+P02728,2026-05-02,Vietnam,Android,Casual,Silver,Referral,18-24
+P02729,2026-05-18,Vietnam,iOS,Veteran,Platinum,Referral,35+
+P02730,2026-05-14,Vietnam,Android,Casual,Silver,Organic,18-24
+P02731,2026-05-29,Taiwan,Android,Casual,Bronze,Organic,25-34
+P02732,2026-05-16,Vietnam,Android,Veteran,Diamond,Organic,18-24
+P02733,2026-05-28,Other,Android,Regular,Gold,Influencer,25-34
+P02734,2026-05-07,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02735,2026-05-14,Thailand,Android,New,Silver,Referral,18-24
+P02736,2026-05-05,Taiwan,Android,Veteran,Platinum,Referral,25-34
+P02737,2026-05-18,Thailand,Android,Regular,Platinum,Organic,25-34
+P02738,2026-05-06,Thailand,Android,Regular,Gold,Social Ads,18-24
+P02739,2026-05-15,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02740,2026-05-11,Vietnam,iOS,Casual,Silver,Social Ads,18-24
+P02741,2026-05-06,Vietnam,Android,Regular,Silver,Organic,18-24
+P02742,2026-05-03,Vietnam,Android,Regular,Platinum,Social Ads,35+
+P02743,2026-05-16,Other,iOS,Regular,Gold,Organic,Under 18
+P02744,2026-05-29,Vietnam,Android,Veteran,Diamond,Referral,Under 18
+P02745,2026-05-06,Vietnam,iOS,Regular,Platinum,Organic,Under 18
+P02746,2026-05-13,Taiwan,iOS,New,Bronze,Social Ads,35+
+P02747,2026-05-07,Vietnam,Android,Casual,Gold,Referral,Under 18
+P02748,2026-05-25,Vietnam,Android,Veteran,Master,Influencer,18-24
+P02749,2026-05-13,Vietnam,iOS,Veteran,Diamond,Social Ads,25-34
+P02750,2026-05-30,Vietnam,iOS,Veteran,Diamond,Organic,25-34
+P02751,2026-05-08,Taiwan,Android,New,Silver,Organic,18-24
+P02752,2026-05-03,Vietnam,Android,Casual,Silver,Organic,35+
+P02753,2026-05-18,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P02754,2026-05-20,Vietnam,iOS,Regular,Platinum,Organic,25-34
+P02755,2026-05-30,Vietnam,iOS,New,Bronze,Organic,25-34
+P02756,2026-05-27,Vietnam,iOS,Regular,Gold,Influencer,18-24
+P02757,2026-05-27,Indonesia,Android,New,Bronze,Organic,35+
+P02758,2026-05-20,Vietnam,iOS,Casual,Bronze,Referral,18-24
+P02759,2026-05-11,Vietnam,Android,Casual,Silver,Organic,18-24
+P02760,2026-05-13,Vietnam,Android,New,Bronze,Organic,Under 18
+P02761,2026-05-05,Vietnam,Android,New,Bronze,Social Ads,Under 18
+P02762,2026-05-13,Vietnam,Android,Veteran,Gold,Social Ads,35+
+P02763,2026-05-11,Vietnam,Android,Regular,Gold,Referral,18-24
+P02764,2026-05-02,Vietnam,Android,Veteran,Diamond,Organic,35+
+P02765,2026-05-07,Indonesia,Android,Casual,Silver,Organic,Under 18
+P02766,2026-05-17,Vietnam,iOS,Casual,Silver,Organic,35+
+P02767,2026-05-12,Vietnam,Android,Casual,Gold,Organic,25-34
+P02768,2026-05-30,Vietnam,Android,Regular,Diamond,Social Ads,Under 18
+P02769,2026-05-15,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02770,2026-05-29,Vietnam,Android,Regular,Silver,Social Ads,25-34
+P02771,2026-05-20,Vietnam,Android,Regular,Silver,Referral,Under 18
+P02772,2026-05-02,Vietnam,Android,Veteran,Master,Organic,18-24
+P02773,2026-05-07,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P02774,2026-05-22,Vietnam,Android,Regular,Platinum,Organic,35+
+P02775,2026-05-17,Vietnam,iOS,Casual,Gold,Influencer,25-34
+P02776,2026-05-10,Vietnam,Android,New,Bronze,Organic,35+
+P02777,2026-05-16,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P02778,2026-05-28,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02779,2026-05-12,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02780,2026-05-02,Indonesia,Android,New,Bronze,Organic,25-34
+P02781,2026-05-10,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02782,2026-05-29,Vietnam,Android,Veteran,Platinum,Referral,18-24
+P02783,2026-05-23,Vietnam,Android,Casual,Platinum,Organic,35+
+P02784,2026-05-26,Vietnam,iOS,Veteran,Platinum,Referral,18-24
+P02785,2026-05-28,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P02786,2026-05-04,Vietnam,Android,Regular,Gold,Organic,18-24
+P02787,2026-05-09,Vietnam,iOS,Veteran,Diamond,Organic,18-24
+P02788,2026-05-02,Vietnam,iOS,Regular,Platinum,Organic,18-24
+P02789,2026-05-01,Vietnam,Android,Regular,Gold,Influencer,35+
+P02790,2026-05-26,Vietnam,Android,Casual,Gold,Organic,18-24
+P02791,2026-05-29,Vietnam,Android,Regular,Diamond,Influencer,25-34
+P02792,2026-05-05,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02793,2026-05-22,Vietnam,iOS,New,Bronze,Organic,35+
+P02794,2026-05-17,Vietnam,iOS,New,Silver,Organic,25-34
+P02795,2026-05-03,Vietnam,Android,Regular,Platinum,Social Ads,Under 18
+P02796,2026-05-28,Vietnam,Android,Regular,Platinum,Social Ads,18-24
+P02797,2026-05-27,Vietnam,Android,Regular,Platinum,Referral,25-34
+P02798,2026-05-18,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P02799,2026-05-22,Vietnam,iOS,Regular,Gold,Organic,18-24
+P02800,2026-05-12,Vietnam,Android,Casual,Silver,Influencer,18-24
+P02801,2026-05-24,Vietnam,Android,Casual,Bronze,Social Ads,Under 18
+P02802,2026-05-14,Vietnam,Android,Regular,Gold,Influencer,35+
+P02803,2026-05-30,Vietnam,Android,Regular,Gold,Organic,35+
+P02804,2026-05-02,Vietnam,Android,Regular,Gold,Influencer,25-34
+P02805,2026-05-06,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02806,2026-05-30,Vietnam,Android,Regular,Platinum,Referral,35+
+P02807,2026-05-09,Vietnam,Android,Regular,Silver,Organic,25-34
+P02808,2026-05-10,Vietnam,Android,Veteran,Diamond,Influencer,35+
+P02809,2026-05-24,Vietnam,Android,New,Silver,Organic,Under 18
+P02810,2026-05-06,Taiwan,Android,Regular,Diamond,Influencer,Under 18
+P02811,2026-05-16,Other,iOS,Regular,Platinum,Influencer,25-34
+P02812,2026-05-09,Vietnam,Android,New,Gold,Influencer,35+
+P02813,2026-05-06,Indonesia,iOS,Regular,Platinum,Organic,Under 18
+P02814,2026-05-29,Other,Android,Regular,Diamond,Organic,18-24
+P02815,2026-05-06,Vietnam,Android,Regular,Diamond,Influencer,18-24
+P02816,2026-05-03,Vietnam,Android,Regular,Gold,Social Ads,35+
+P02817,2026-05-21,Vietnam,Android,Casual,Gold,Social Ads,25-34
+P02818,2026-05-27,Vietnam,iOS,Casual,Gold,Organic,35+
+P02819,2026-05-04,Vietnam,Android,Casual,Gold,Organic,25-34
+P02820,2026-05-22,Vietnam,Android,Casual,Gold,Organic,25-34
+P02821,2026-05-17,Thailand,Android,Regular,Gold,Social Ads,18-24
+P02822,2026-05-25,Vietnam,Android,Veteran,Diamond,Organic,Under 18
+P02823,2026-05-04,Thailand,Android,Regular,Platinum,Organic,25-34
+P02824,2026-05-30,Vietnam,iOS,New,Silver,Influencer,25-34
+P02825,2026-05-19,Vietnam,Android,Casual,Gold,Social Ads,18-24
+P02826,2026-05-26,Vietnam,Android,New,Silver,Referral,18-24
+P02827,2026-05-11,Vietnam,iOS,Regular,Platinum,Organic,25-34
+P02828,2026-05-29,Vietnam,Android,Casual,Platinum,Organic,25-34
+P02829,2026-05-19,Vietnam,Android,Regular,Gold,Social Ads,18-24
+P02830,2026-05-04,Vietnam,iOS,Regular,Diamond,Organic,35+
+P02831,2026-05-28,Vietnam,Android,Regular,Silver,Social Ads,18-24
+P02832,2026-05-24,Vietnam,Android,Casual,Silver,Organic,Under 18
+P02833,2026-05-10,Vietnam,iOS,Casual,Bronze,Social Ads,Under 18
+P02834,2026-05-17,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02835,2026-05-12,Vietnam,iOS,Regular,Gold,Social Ads,Under 18
+P02836,2026-05-17,Taiwan,Android,New,Bronze,Influencer,25-34
+P02837,2026-05-29,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02838,2026-05-27,Indonesia,Android,Regular,Platinum,Organic,18-24
+P02839,2026-05-07,Vietnam,Android,Casual,Bronze,Social Ads,35+
+P02840,2026-05-30,Vietnam,Android,Casual,Gold,Social Ads,35+
+P02841,2026-05-14,Indonesia,Android,Casual,Bronze,Organic,18-24
+P02842,2026-05-22,Taiwan,Android,Casual,Bronze,Organic,Under 18
+P02843,2026-05-23,Vietnam,Android,Casual,Bronze,Influencer,18-24
+P02844,2026-05-15,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02845,2026-05-14,Vietnam,Android,Casual,Gold,Influencer,18-24
+P02846,2026-05-14,Vietnam,Android,Veteran,Diamond,Organic,25-34
+P02847,2026-05-26,Vietnam,Android,Veteran,Diamond,Referral,25-34
+P02848,2026-05-12,Vietnam,Android,Casual,Silver,Organic,25-34
+P02849,2026-05-09,Vietnam,Android,New,Silver,Organic,Under 18
+P02850,2026-05-11,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P02851,2026-05-06,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P02852,2026-05-12,Vietnam,Android,Veteran,Platinum,Social Ads,25-34
+P02853,2026-05-04,Vietnam,Android,New,Bronze,Organic,25-34
+P02854,2026-05-03,Taiwan,Android,Casual,Silver,Organic,25-34
+P02855,2026-05-22,Vietnam,iOS,New,Bronze,Influencer,25-34
+P02856,2026-05-03,Vietnam,Android,Veteran,Platinum,Organic,18-24
+P02857,2026-05-18,Vietnam,Android,Regular,Diamond,Social Ads,Under 18
+P02858,2026-05-24,Vietnam,Android,Regular,Diamond,Social Ads,18-24
+P02859,2026-05-22,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02860,2026-05-14,Vietnam,Android,Casual,Bronze,Social Ads,Under 18
+P02861,2026-05-06,Indonesia,Android,Regular,Gold,Influencer,18-24
+P02862,2026-05-28,Other,Android,New,Bronze,Influencer,25-34
+P02863,2026-05-26,Thailand,Android,Regular,Diamond,Organic,Under 18
+P02864,2026-05-19,Thailand,Android,Regular,Platinum,Social Ads,Under 18
+P02865,2026-05-03,Vietnam,Android,Regular,Silver,Referral,Under 18
+P02866,2026-05-02,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02867,2026-05-10,Vietnam,Android,Veteran,Gold,Organic,18-24
+P02868,2026-05-05,Thailand,Android,Regular,Gold,Organic,Under 18
+P02869,2026-05-26,Vietnam,Android,New,Bronze,Social Ads,18-24
+P02870,2026-05-07,Vietnam,Android,Casual,Silver,Influencer,35+
+P02871,2026-05-09,Vietnam,Android,Regular,Platinum,Referral,18-24
+P02872,2026-05-30,Vietnam,iOS,Casual,Gold,Referral,18-24
+P02873,2026-05-25,Vietnam,iOS,New,Bronze,Organic,18-24
+P02874,2026-05-07,Vietnam,Android,New,Silver,Social Ads,18-24
+P02875,2026-05-12,Vietnam,Android,New,Bronze,Organic,18-24
+P02876,2026-05-16,Vietnam,Android,Casual,Silver,Organic,18-24
+P02877,2026-05-20,Thailand,iOS,Regular,Diamond,Organic,35+
+P02878,2026-05-29,Vietnam,Android,New,Silver,Referral,35+
+P02879,2026-05-27,Vietnam,Android,Regular,Gold,Organic,25-34
+P02880,2026-05-30,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02881,2026-05-02,Vietnam,Android,Casual,Gold,Organic,18-24
+P02882,2026-05-08,Thailand,Android,Casual,Platinum,Organic,18-24
+P02883,2026-05-17,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02884,2026-05-02,Indonesia,Android,Veteran,Gold,Organic,Under 18
+P02885,2026-05-11,Vietnam,iOS,Casual,Silver,Organic,25-34
+P02886,2026-05-05,Vietnam,Android,New,Bronze,Organic,18-24
+P02887,2026-05-28,Other,Android,Casual,Bronze,Influencer,18-24
+P02888,2026-05-02,Vietnam,iOS,New,Bronze,Social Ads,18-24
+P02889,2026-05-05,Thailand,iOS,Veteran,Diamond,Influencer,18-24
+P02890,2026-05-06,Vietnam,Android,New,Bronze,Organic,25-34
+P02891,2026-05-05,Vietnam,iOS,Veteran,Diamond,Organic,18-24
+P02892,2026-05-18,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02893,2026-05-11,Vietnam,Android,Regular,Platinum,Referral,Under 18
+P02894,2026-05-28,Thailand,iOS,Veteran,Platinum,Organic,25-34
+P02895,2026-05-08,Vietnam,Android,New,Bronze,Organic,18-24
+P02896,2026-05-17,Vietnam,iOS,Regular,Silver,Referral,25-34
+P02897,2026-05-20,Vietnam,Android,New,Bronze,Referral,18-24
+P02898,2026-05-19,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P02899,2026-05-24,Vietnam,Android,Regular,Gold,Influencer,25-34
+P02900,2026-05-07,Indonesia,Android,New,Bronze,Organic,Under 18
+P02901,2026-05-16,Vietnam,iOS,Veteran,Platinum,Social Ads,18-24
+P02902,2026-05-25,Vietnam,Android,New,Silver,Social Ads,18-24
+P02903,2026-05-26,Vietnam,Android,New,Silver,Referral,Under 18
+P02904,2026-05-19,Vietnam,Android,Regular,Gold,Organic,25-34
+P02905,2026-05-20,Vietnam,Android,Casual,Platinum,Influencer,18-24
+P02906,2026-05-26,Vietnam,Android,Veteran,Platinum,Organic,Under 18
+P02907,2026-05-19,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P02908,2026-05-29,Thailand,Android,Regular,Platinum,Social Ads,25-34
+P02909,2026-05-04,Vietnam,Android,Casual,Silver,Influencer,18-24
+P02910,2026-05-11,Vietnam,Android,New,Bronze,Referral,25-34
+P02911,2026-05-04,Taiwan,Android,Veteran,Platinum,Influencer,Under 18
+P02912,2026-05-03,Taiwan,Android,New,Bronze,Influencer,25-34
+P02913,2026-05-15,Indonesia,Android,Regular,Platinum,Organic,18-24
+P02914,2026-05-07,Vietnam,Android,Casual,Silver,Referral,25-34
+P02915,2026-05-13,Other,Android,Casual,Silver,Organic,18-24
+P02916,2026-05-14,Thailand,Android,Regular,Gold,Organic,18-24
+P02917,2026-05-19,Thailand,iOS,Regular,Platinum,Social Ads,25-34
+P02918,2026-05-29,Vietnam,Android,Regular,Gold,Organic,Under 18
+P02919,2026-05-26,Other,iOS,Veteran,Master,Social Ads,18-24
+P02920,2026-05-12,Vietnam,Android,Casual,Gold,Organic,18-24
+P02921,2026-05-10,Vietnam,Android,Casual,Silver,Organic,18-24
+P02922,2026-05-24,Vietnam,iOS,New,Silver,Referral,Under 18
+P02923,2026-05-04,Vietnam,Android,Regular,Silver,Referral,18-24
+P02924,2026-05-17,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02925,2026-05-13,Vietnam,Android,Regular,Gold,Referral,25-34
+P02926,2026-05-06,Vietnam,Android,New,Bronze,Organic,35+
+P02927,2026-05-19,Vietnam,Android,Regular,Platinum,Organic,18-24
+P02928,2026-05-10,Vietnam,iOS,Regular,Diamond,Referral,18-24
+P02929,2026-05-06,Vietnam,Android,Veteran,Platinum,Social Ads,18-24
+P02930,2026-05-20,Thailand,Android,New,Bronze,Influencer,Under 18
+P02931,2026-05-06,Thailand,Android,Veteran,Diamond,Organic,25-34
+P02932,2026-05-21,Vietnam,Android,Casual,Silver,Organic,35+
+P02933,2026-05-05,Vietnam,iOS,Casual,Bronze,Organic,25-34
+P02934,2026-05-14,Vietnam,Android,Casual,Platinum,Referral,35+
+P02935,2026-05-25,Taiwan,iOS,Casual,Gold,Organic,18-24
+P02936,2026-05-07,Vietnam,Android,Regular,Diamond,Social Ads,25-34
+P02937,2026-05-24,Taiwan,Android,Casual,Bronze,Organic,Under 18
+P02938,2026-05-22,Other,Android,Casual,Bronze,Social Ads,35+
+P02939,2026-05-28,Vietnam,iOS,Regular,Gold,Organic,18-24
+P02940,2026-05-06,Vietnam,Android,Veteran,Master,Influencer,18-24
+P02941,2026-05-22,Vietnam,Android,Regular,Gold,Social Ads,25-34
+P02942,2026-05-29,Vietnam,iOS,Regular,Silver,Organic,18-24
+P02943,2026-05-23,Vietnam,Android,New,Bronze,Organic,35+
+P02944,2026-05-06,Vietnam,Android,Regular,Platinum,Organic,25-34
+P02945,2026-05-25,Vietnam,iOS,New,Silver,Social Ads,25-34
+P02946,2026-05-04,Vietnam,Android,Casual,Gold,Influencer,18-24
+P02947,2026-05-18,Vietnam,Android,New,Bronze,Organic,18-24
+P02948,2026-05-15,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02949,2026-05-16,Vietnam,iOS,Casual,Silver,Organic,Under 18
+P02950,2026-05-16,Vietnam,Android,Regular,Gold,Referral,Under 18
+P02951,2026-05-01,Taiwan,Android,Casual,Silver,Referral,35+
+P02952,2026-05-16,Vietnam,Android,Casual,Silver,Influencer,35+
+P02953,2026-05-29,Vietnam,Android,Casual,Silver,Organic,35+
+P02954,2026-05-14,Other,Android,New,Gold,Organic,Under 18
+P02955,2026-05-09,Taiwan,Android,Casual,Silver,Referral,18-24
+P02956,2026-05-30,Vietnam,Android,Regular,Gold,Organic,35+
+P02957,2026-05-03,Vietnam,Android,Regular,Platinum,Social Ads,Under 18
+P02958,2026-05-15,Vietnam,Android,New,Silver,Referral,18-24
+P02959,2026-05-16,Vietnam,iOS,Regular,Silver,Influencer,18-24
+P02960,2026-05-15,Vietnam,Android,Casual,Silver,Social Ads,25-34
+P02961,2026-05-28,Vietnam,Android,New,Bronze,Social Ads,18-24
+P02962,2026-05-13,Vietnam,Android,New,Bronze,Referral,18-24
+P02963,2026-05-30,Vietnam,Android,Casual,Gold,Organic,18-24
+P02964,2026-05-03,Vietnam,iOS,Casual,Silver,Referral,Under 18
+P02965,2026-05-23,Vietnam,Android,Regular,Gold,Organic,25-34
+P02966,2026-05-18,Vietnam,Android,Casual,Bronze,Influencer,25-34
+P02967,2026-05-08,Vietnam,iOS,Regular,Platinum,Referral,25-34
+P02968,2026-05-07,Vietnam,Android,Casual,Silver,Social Ads,18-24
+P02969,2026-05-22,Vietnam,iOS,Regular,Diamond,Organic,18-24
+P02970,2026-05-20,Vietnam,iOS,Regular,Platinum,Organic,Under 18
+P02971,2026-05-19,Vietnam,Android,Casual,Gold,Influencer,35+
+P02972,2026-05-02,Vietnam,Android,New,Bronze,Social Ads,18-24
+P02973,2026-05-18,Indonesia,Android,Regular,Platinum,Organic,18-24
+P02974,2026-05-30,Vietnam,iOS,Veteran,Gold,Influencer,18-24
+P02975,2026-05-01,Vietnam,Android,Veteran,Platinum,Referral,35+
+P02976,2026-05-15,Vietnam,Android,Casual,Bronze,Referral,25-34
+P02977,2026-05-15,Vietnam,Android,Regular,Silver,Social Ads,Under 18
+P02978,2026-05-27,Vietnam,Android,Casual,Gold,Referral,25-34
+P02979,2026-05-09,Vietnam,iOS,New,Silver,Influencer,18-24
+P02980,2026-05-15,Taiwan,Android,Regular,Platinum,Organic,25-34
+P02981,2026-05-22,Vietnam,Android,Regular,Platinum,Referral,35+
+P02982,2026-05-02,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02983,2026-05-25,Vietnam,iOS,Veteran,Diamond,Referral,25-34
+P02984,2026-05-25,Vietnam,Android,Casual,Gold,Influencer,18-24
+P02985,2026-05-22,Vietnam,iOS,Regular,Platinum,Social Ads,18-24
+P02986,2026-05-20,Vietnam,iOS,Casual,Gold,Organic,25-34
+P02987,2026-05-23,Vietnam,iOS,New,Bronze,Organic,25-34
+P02988,2026-05-24,Vietnam,Android,Casual,Platinum,Organic,18-24
+P02989,2026-05-28,Indonesia,Android,Veteran,Gold,Social Ads,18-24
+P02990,2026-05-13,Vietnam,iOS,Casual,Silver,Influencer,Under 18
+P02991,2026-05-14,Indonesia,iOS,New,Silver,Organic,18-24
+P02992,2026-05-20,Vietnam,Android,Regular,Gold,Organic,35+
+P02993,2026-05-06,Taiwan,Android,Veteran,Platinum,Social Ads,Under 18
+P02994,2026-05-26,Vietnam,Android,Veteran,Platinum,Organic,25-34
+P02995,2026-05-24,Vietnam,iOS,Regular,Gold,Organic,18-24
+P02996,2026-05-19,Thailand,iOS,Casual,Platinum,Organic,25-34
+P02997,2026-05-10,Vietnam,Android,Regular,Diamond,Social Ads,35+
+P02998,2026-05-11,Vietnam,Android,Regular,Platinum,Social Ads,25-34
+P02999,2026-05-14,Thailand,Android,Veteran,Master,Influencer,25-34
+P03000,2026-05-20,Vietnam,iOS,Regular,Platinum,Organic,18-24
