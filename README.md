@@ -2,44 +2,20 @@
 <h1>Project Background</h1>
 Liên Quân Mobile (Arena of Valor) is a free-to-play mobile MOBA published in Vietnam by Garena. Free-to-play titles depend on a simple loop: acquire players efficiently, activate them quickly, retain them through core gameplay, and monetize a fraction of the base. As a product analyst, my objective was to diagnose where that loop leaks for a cohort of new players installed during May 2026.<br>
 
-The analysis focuses on four key business areas:<br>
-Player Overview: Understand player activity, acquisition channel distribution, session behavior, and retention performance.<br>
-Player Feedback: Identify common complaints, sentiment patterns, and issues affecting player satisfaction.<br>
-Player Engagement & Retention: Evaluate engagement metrics, daily active users, session frequency, and retention across player segments.<br>
-Match Experience: Investigate match completion, queue time, AFK behavior, and match termination patterns.<br>
-
+The key metrics tracked in this analysis:
+<ul>
+<li>Retention: D1 and D7 return rates.</li>
+<li>Engagement: sessions per active player, average session length, and DAU.</li>
+<li>Match experience: match completion rate, queue time, latency, and disconnect rate.</li>
+<li>Player sentiment: store rating and the share of negative reviews.</li>
+</ul>
 Insights and recommendations are provided on the following key areas:<br>
-Category 1: Player Overview
-<ul>
-<li>Player activity and session behavior.</li>
-<li>Match completion performance.</li>
-<li>Player distribution by acquisition channel.</li>
-<li>Engagement and retention performance across acquisition channels.</li>
-</ul>
+Category 1: Player Feedback Analysis
+Category 2: Player Engagement & Retention
+Category 3: Match Experience Analysis
 
-Category 2: Player Feedback Analysis
-<ul>
-<li>Overall review sentiment and rating distribution.</li>
-<li>Most frequently mentioned player issues.</li>
-<li>Feedback patterns across game versions.</li>
-<li>Potential areas for improving player satisfaction.</li>
-</ul>
-
-Category 3: Player Engagement & Retention
-<ul>
-<li>D1 and D7 retention performance.</li>
-<li>Retention differences across age groups.</li>
-<li>Engagement by skill tier.</li>
-<li>DAU trends and daily session frequency.</li>
-</ul>
-
-Category 4: Match Experience Analysis
-<ul>
-<li>Match completion across queue time groups.</li>
-<li>AFK behavior across match statuses.</li>
-<li>Match completion by game mode.</li>
-<li>Match termination and app closure patterns.</li>
-</ul>
+The Python code (pandas, statsmodels) used to inspect, clean and analyze the data can be found here [link].<br>
+The interactive Power BI report used to monitor and explore these metrics can be found here [link].<br>
 
 <h2>Data Structure & Initial Checks</h2>
 The project database consists of six tables, including five gameplay analytics tables and one player review table, with approximately 335,067 records in total.<br>
