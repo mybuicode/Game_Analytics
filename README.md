@@ -1,60 +1,37 @@
-# Game_Analytics
-<h1>Project Background</h1>
-Liên Quân Mobile (Arena of Valor) is a free-to-play mobile MOBA published in Vietnam by Garena. Free-to-play titles depend on a simple loop: acquire players efficiently, activate them quickly, retain them through core gameplay, and monetize a fraction of the base. As a product analyst, my objective was to diagnose where that loop leaks for a cohort of new players installed during May 2026.<br>
+## Executive Summary
 
-The key metrics tracked in this analysis:
-<ul>
-<li>Retention: D1 and D7 return rates.</li>
-<li>Engagement: sessions per active player, average session length, and DAU.</li>
-<li>Match experience: match completion rate, queue time, latency, and disconnect rate.</li>
-<li>Player sentiment: store rating and the share of negative reviews.</li>
-</ul>
-Insights and recommendations are provided on the following key areas:<br>
-Category 1: Player Feedback Analysis
-Category 2: Player Engagement & Retention
-Category 3: Match Experience Analysis
+### Overview of Findings
+From the perspective of a **Product & LiveOps Manager**, player sentiment and match stability represent the most urgent threats to long-term retention in *Liên Quân Mobile*. While core engagement remains strong—with **37.31 minutes** per session and steady daily activity—**62% of player reviews are negative** (averaging **2.42/5.00**), driven largely by **toxicity**, **matchmaking friction**, and **performance issues**. Furthermore, high early engagement does not automatically translate into sticky cohorts: **Referral** users play the most yet post the lowest **D7 retention (44.81%)**, while high network latency (**≥ 150ms**) drags match completion down from **~77% to 70.83%**.
 
-The Python code (pandas, statsmodels) used to inspect, clean and analyze the data can be found here [link].<br>
-The interactive Power BI report used to monitor and explore these metrics can be found here [link].<br>
+---
 
-<h2>Data Structure & Initial Checks</h2>
-The project database consists of six tables, including five gameplay analytics tables and one player review table, with approximately 335,067 records in total.<br>
+## Insights Deep Dive
 
-The gameplay dataset is synthetically generated for portfolio analysis, while the player review dataset is based on collected public review data. These two data sources are analyzed separately and are not linked at the individual-player level.<br>
+### Player Feedback & Sentiment Trends
+- **Highly polarized sentiment skewed negative:** Out of **5,000** Google Play reviews, **62%** were rated Negative (1–2 stars), driving the average rating down to **2.42/5.00**. Notably, **1-star reviews accounted for 57.28% (~2.86K)**, while 5-star reviews represented **28.2% (~1.41K)**, leaving very little middle ground.
+- **Top three actionable pain points:** Excluding unmatched records, player complaints concentrated around **Toxicity (842 mentions)**, **Matchmaking (765 mentions)**, and **Performance (643 mentions)**—well ahead of general (**432**), content (**287**), support (**237**), and connectivity (**149**).
+- **Version concentration risk:** Roughly **4.6K of the 5.0K** collected reviews belong to a single build (**`1.62.1.6`**), making it the primary version to audit for regressions, crashes, and matchmaking feedback.
+- **High-impact negative feedback:** The most upvoted reviews (**1,598**, **703**, and **624** likes) all carried **1-star ratings**, specifically calling out game freezes, age/toxicity moderation, and unfair reporting/matchmaking mechanics.
 
-<h1>Executive Summary</h1>
-<h2>Overview of Findings</h2>
-Referral players showed the highest engagement but the lowest Rolling 7-Day Retention (44.8%), suggesting an opportunity to improve long-term retention among this segment. Player feedback revealed significant dissatisfaction, with approximately 62% negative reviews and toxicity, matchmaking, and performance emerging as the most frequently mentioned issues. Match completion remained around 77%, indicating an opportunity to investigate incomplete matches and session termination patterns to improve the overall gameplay experience.<br>
+### Engagement, Cohort & Retention Trends
+- **Stable top-line activity with modest D1–D7 decay:** Across **2,987 active players** and **30,000 sessions**, **D1 Retention Proxy** averaged **49.83%** and **D7 Retention Proxy** held at **46.98%**, reflecting a narrow **2.85 percentage-point drop** between day 1 and day 7.
+- **The Referral engagement–retention paradox:** Players acquired via **Referral (`n = 401`)** recorded the highest engagement across every volume metric (**10.41 sessions**, **405.49 playtime minutes**, and **14.30 matches per player**), yet delivered the **lowest D7 retention (44.81%)**. Conversely, **Social Ads (`n = 755`)** posted the **highest D7 retention (48.44%)** despite lower session volume (**9.93 sessions**).
+- **Sharp session-length gap by skill tier:** Average session duration scaled monotonically with competitive rank, rising from **23 minutes (Bronze)** to **29 (Silver)**, **37 (Gold)**, **44 (Platinum)**, **49 (Diamond)**, and **55 minutes (Master)**—a **2.4x gap** between entry-level and top-tier players.
+- **Age cohort consistency:** The **18–24** segment led both volume (**1,194 players**) and D7 retention (**47.47%**), while **25–34 (`n = 893`)** achieved the highest **D1 retention (50.93%)** and total playtime (**376.95 minutes**).
 
-<h1>Insights Deep Dive</h1>
-<br>
-Category 1: Player Feedback 
-<ul>
-<li>Sentiment is highly polarized. Of 5,000 reviews in May, 62% were negative with an average rating of 2.42 out of 5. One-star reviews account for 57.3% and five-star reviews for 28.2%, leaving very little in the middle.</li>
-<li>Three issue categories dominate the feedback: toxicity (842 reviews, 16.8%), matchmaking (765, 15.3%) and performance (643, 12.9%). Matchmaking is the most damaging, with an average rating of 1.35 and 89.8% negative sentiment, followed by toxicity (1.58, 83.5%) and performance (1.93, 72.2%).</li>
-<li>Common themes in matchmaking and toxicity reviews include unbalanced teams, disruptive teammates, and a reputation score system that players perceive as unfair or ineffective.</li>
-<li>Feedback is concentrated on the current build. Version 1.62.1.6 generated 92.9% of reviews (about 4.6K), and the daily negative share stayed within a stable 58–66% band, so there is no sign of a post-release spike or recovery.</li>
-<li>The single most-liked review (1,598 thumbs-up) reports a freezing issue in one game mode, and it accounts for 60% of all thumbs-up in the performance category. This indicates a concentrated bug rather than broad performance dissatisfaction.</li>
-</ul>
+### Match Experience & Technical Stability Trends
+- **More than 1 in 5 matches end abnormally:** Overall **Match Completion Rate** stood at **77.35%** (~30K completed out of **39,365** total matches). The remaining **22.65%** ended prematurely due to **Abandoned (17.23%, ~7K)** and **Disconnected (5.42%, ~2K)** outcomes.
+- **Friction points inside the match loop:** Average queue time reached **31.43 seconds**, average AFK duration sat at **4.81 seconds**, and the recorded **App closed rate** hit **40.87%**—signaling notable session interruption risk.
+- **Latency threshold directly impacts completion:** Completion rates stayed resilient between **76.83% and 77.78%** for matches under **150ms** ping, but dropped sharply to **70.83%** once latency hit **≥ 150ms** (a **~7 percentage-point decline**).
+- **Queue time anomaly at `5+ min`:** Completion rates remained tightly banded between **75.6% and 77.4%** across queue buckets under 5 minutes, before spiking to **100.0%** at **`5+ min`**, likely driven by a very small sample size (`n`) in that tail bucket.
 
-Category 2: Engagement & Retention
-<ul>
-<li>D1 retention is 49.83% and D7 retention is 46.98%. A drop of under 3 points between D1 and D7 is unusually flat for a mobile game, so the "Returned" definition should be validated before benchmarking.</li>
-<li>Experience segment is the strongest predictor of retention. D7 retention is 66.4% for Veterans, 51.0% for Regular, 46.2% for New and 34.0% for Casual players. In a logistic regression controlling for experience, rank, platform, channel and first-session length, Veterans have 2.39x the odds of returning by D7 versus New players (p < 0.001), while Casual players have 0.59x the odds (p < 0.001).</li>
-<li>Rank has no independent effect on retention (p > 0.3). Raw numbers make Bronze and Silver players look weaker than Master and Diamond players by roughly 20 points, but rank and experience are highly correlated, so rank alone is a confounded view.</li>
-<li>Early activation lifts D1 retention. Players who started 2 or more matches in their first session returned on D1 at 54.7% vs. 47.8% (p = 0.0006). Currently 36% of players start no match in session one. The effect on D7 is not statistically significant after controlling for experience (OR 1.14, p = 0.31), so this is a lever to A/B test rather than a proven causal driver.</li>
-<li>Engagement frequency is stable. Sessions per active player fluctuate between 1.24 and 1.37 per day with no sustained trend, peaking around day 10. Average session length is 37 minutes, and Master-rank players have the longest sessions at about 55 minutes.</li>
-<li>DAU growth is a cohort effect. DAU rises from 38 to 1,526 across May only because all 3,000 players installed progressively between May 1 and May 30. Weekly install cohorts show stable quality, with D1 between 47.6% and 50.9% and D7 between 44.3% and 48.9%.</li>
-<li>Players aged 18–24 are the largest age group and show the highest D7 at 47.47%, but differences between age bands are small, so age is a weak segmentation variable.</li>
-</ul>
+---
 
-Category 3: Match Experience
-<ul>
-<li>Match completion is 77.4%. The rest splits into 17.2% abandoned and 5.4% disconnected. The largest single cause is session end before match completion at 13.27% of all matches, which accounts for about 59% of unfinished matches.</li>
-<li>Matchmaking speed is not a driver. Average queue time is 31 seconds and 93% of matches start within one minute. Completion rate stays around 76–77% across queue-time buckets.</li>
-<li>Latency has a limited effect. Completion is 77.5% for players under 40 ms and 76.6% for those between 100 and 150 ms, while disconnect rate only moves from 5.0% to 6.0%.</li>
-<li>Game mode barely changes completion. AI matches complete at 78.2% (3,155 of 4,037 matches) vs. 77.47% for Ranked, the most-played mode. The gap is under one point.</li>
-<li>New players are the exception, and they quit even against AI. New players complete only 61.8% of matches, and abandon around 38% in every mode (AI 38.0%, Ranked 38.1%, Casual 38.6%). Because bots cannot be toxic, this weakens the hypothesis that teammate behavior drives early abandonment and points to onboarding friction instead, such as match length, controls complexity or app exits mid-match.</li>
-<li>Pre-match drop-off is also concentrated in new players. Overall, 33.8% of sessions contain no match and 8.9% end in a queue abandon. For New players these rise to 50.0% and 13.2%.</li>
-<li>Balance and AFK are not issues. Win rate by hero role stays within 50.0–52.4%, and AFK time is nearly identical across completed, abandoned and disconnected matches (about 4.81 seconds).</li>
-</ul>
+## Caveats and Assumptions
+- **Synthetic gameplay data vs. real review data:** While `AOV_reviews_clean` (**5,000 rows**) contains real Vietnamese reviews scraped from the Google Play Store (`com.garena.game.kgvn`), the five behavioral tables (**330,067 rows**) are **structured synthetic data** created for analytical modeling and do not represent internal publisher telemetry. Consequently, retention metrics are explicitly labeled as **D1/D7 Retention Proxy**.
+- **Missing `game_version` imputation:** Reviews missing a `game_version` tag were imputed using the **same-day mode** (`only_date`). Where no valid version existed for a given date, missing values were preserved under the label **`"Không xác định"`** (Unknown) rather than dropped.
+- **Rule-based sentiment labeling:** Sentiment labels were assigned strictly by star rating (**4–5 = Positive**, **3 = Neutral**, **1–2 = Negative**). This rule does not capture sarcastic or mixed reviews where the text sentiment contradicts the numerical rating.
+- **Regex keyword limitations & small-sample effects:** Because issue tagging relies on predefined Regex keyword dictionaries, **2,548 mentions** fell into `issue_other` (unmatched). Additionally, the **100.0%** completion rate observed in the **`5+ min`** queue time bucket should be interpreted alongside its underlying match count (`n`) before drawing operational conclusions.
+```[cite: 2, 3, 4, 5, 6]
+
+Nếu bạn muốn mình **cập nhật trực tiếp file `README.md`** với phiên bản mới này (tiếng Anh hoặc song ngữ Anh–Việt), cứ nhắn mình nhé.
