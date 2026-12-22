@@ -12,7 +12,7 @@ Insights and recommendations are provided across four key areas:
 - Player Engagement & Retention: Interaction depth, D1/D7 retention proxies, and cohort comparisons across acquisition channels, age bands, and skill tiers.
 - Match Experience: Queue duration, network latency, AFK duration, disconnects, and match end reasons.
 
-Python scripts for data collection and cleaning (google-play-scraper, pandas, regex) can be found <a href="Python/Data processing.ipynb">here</a><br>
+Python scripts for data collection and cleaning can be found <a href="Python/Data processing.ipynb">here</a><br>
 An interactive Power BI dashboard can be downloaded <a href = "PowerBI/AOV dashbroad.pbix">here</a>
 
 ## Data Structure & Initial Checks
@@ -38,7 +38,7 @@ Player sentiment and match stability represent the most urgent threats to long-t
 
 ## Insights Deep Dive
 
-### Player Feedback & Sentiment Trends
+### Player Feedback
 - Highly polarized sentiment skewed negative: Out of 5,000 Google Play reviews, 62% were rated Negative (1–2 stars), driving the average rating down to 2.42/5.00. Notably, 1-star reviews accounted for 57.28% (~2.86K), while 5-star reviews represented 28.2% (~1.41K), leaving very little middle ground.
 - Top three actionable pain points: Excluding unmatched records, player complaints concentrated around Toxicity (842 mentions), Matchmaking (765 mentions), and Performance (643 mentions)—well ahead of general (432), content (287), support (237), and connectivity (149).
 - Version concentration risk: Roughly 4.6K of the 5.0K collected reviews belong to a single build (1.62.1.6), making it the primary version to audit for regressions, crashes, and matchmaking feedback.
@@ -56,7 +56,7 @@ Player sentiment and match stability represent the most urgent threats to long-t
   <img src="images/dashboard/Engagement.png" width="800">
 </p>
 
-### Match Experience & Technical Stability Trends
+### Match Experience
 - More than 1 in 5 matches end abnormally: Overall Match Completion Rate stood at 77.35% (~30K completed out of 39,365 total matches). The remaining 22.65% ended prematurely due to Abandoned (17.23%, ~7K) and Disconnected (5.42%, ~2K) outcomes.
 - Friction points inside the match loop: Average queue time reached 31.43 seconds, average AFK duration sat at 4.81 seconds, and the recorded App closed rate hit 40.87%—signaling notable session interruption risk.
 - Latency threshold directly impacts completion: Completion rates stayed resilient between 76.83% and 77.78% for matches under 150ms ping, but dropped sharply to 70.83% once latency hit >= 150ms (a roughly 7 percentage-point decline).
@@ -72,9 +72,3 @@ Based on the insights and findings above, consider the following actions:
 - Improve network resilience for high-latency players (>= 150ms): Since completion drops from roughly 77% to 70.83% at >= 150ms ping, optimize server routing and faster reconnect flows to reduce Disconnected match outcomes (5.42%).
 - Re-examine early-lifecycle onboarding for Referral cohorts and lower skill tiers: Because Referral users play the most yet show the lowest D7 retention (44.81%) and Bronze players average only 23 minutes per session, review matchmaking fairness (765 mentions) and tailor early progression incentives to convert initial activity into sustained retention.
 - Upgrade automated feedback classification: With 2,548 mentions currently falling into issue_other under regex rules, expand the Vietnamese keyword dictionary or adopt an NLP topic-classification model to capture emerging pain points earlier.
-
-## Caveats and Assumptions
-- Synthetic gameplay data vs. real review data: While AOV_reviews_clean (5,000 rows) contains real Vietnamese reviews scraped from the Google Play Store (com.garena.game.kgvn), the five behavioral tables (330,067 rows) are structured synthetic data created for analytical modeling and do not represent internal publisher telemetry. Consequently, retention metrics are explicitly labeled as D1/D7 Retention Proxy.
-- Missing game_version imputation: Reviews missing a game_version tag were imputed using the same-day mode (only_date). Where no valid version existed for a given date, missing values were preserved under the label "Không xác định" (Unknown) rather than dropped.
-- Rule-based sentiment labeling: Sentiment labels were assigned strictly by star rating (4–5 = Positive, 3 = Neutral, 1–2 = Negative). This rule does not capture sarcastic or mixed reviews where the text sentiment contradicts the numerical rating.
-- Regex keyword limitations & small-sample effects: Because issue tagging relies on predefined regex keyword dictionaries, 2,548 mentions fell into issue_other (unmatched). Additionally, the 100.0% completion rate observed in the 5+ min queue time bucket should be interpreted alongside its underlying match count (n) before drawing operational conclusions.
