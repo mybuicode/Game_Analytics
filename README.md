@@ -44,24 +44,27 @@ Player sentiment and match stability represent the most urgent threats to long-t
 - Top three actionable pain points: Excluding unmatched records, player complaints concentrated around Toxicity (842 mentions), Matchmaking (765 mentions), and Performance (643 mentions)—well ahead of general (432), content (287), support (237), and connectivity (149).
 - Version concentration risk: Roughly 4.6K of the 5.0K collected reviews belong to a single build (1.62.1.6), making it the primary version to audit for regressions, crashes, and matchmaking feedback.
 - High-impact negative feedback: The most upvoted reviews (1,598, 703, and 624 likes) all carried 1-star ratings, specifically calling out game freezes, age/toxicity moderation, and unfair reporting/matchmaking mechanics.
-
-[Visualization: Player Feedback Dashboard snapshot]
+<p align="center">
+  <img src="images/dashboard/Player feedback.png" width="800">
+</p>
 
 ### Engagement, Cohort & Retention Trends
 - Stable top-line activity with modest D1–D7 decay: Across 2,987 active players and 30,000 sessions, D1 Retention Proxy averaged 49.83% and D7 Retention Proxy held at 46.98%, reflecting a narrow 2.85 percentage-point drop between day 1 and day 7.
 - The Referral engagement–retention paradox: Players acquired via Referral (n = 401) recorded the highest engagement across every volume metric (10.41 sessions, 405.49 playtime minutes, and 14.30 matches per player), yet delivered the lowest D7 retention (44.81%). Conversely, Social Ads (n = 755) posted the highest D7 retention (48.44%) despite lower session volume (9.93 sessions).
 - Sharp session-length gap by skill tier: Average session duration scaled monotonically with competitive rank, rising from 23 minutes (Bronze) to 29 (Silver), 37 (Gold), 44 (Platinum), 49 (Diamond), and 55 minutes (Master)—a 2.4x gap between entry-level and top-tier players.
 - Age cohort consistency: The 18–24 segment led both volume (1,194 players) and D7 retention (47.47%), while 25–34 (n = 893) achieved the highest D1 retention (50.93%) and total playtime (376.95 minutes).
-
-[Visualization: Player Engagement & Retention Dashboard snapshot]
+<p align="center">
+  <img src="images/dashboard/Engagement.png" width="800">
+</p>
 
 ### Match Experience & Technical Stability Trends
 - More than 1 in 5 matches end abnormally: Overall Match Completion Rate stood at 77.35% (~30K completed out of 39,365 total matches). The remaining 22.65% ended prematurely due to Abandoned (17.23%, ~7K) and Disconnected (5.42%, ~2K) outcomes.
 - Friction points inside the match loop: Average queue time reached 31.43 seconds, average AFK duration sat at 4.81 seconds, and the recorded App closed rate hit 40.87%—signaling notable session interruption risk.
 - Latency threshold directly impacts completion: Completion rates stayed resilient between 76.83% and 77.78% for matches under 150ms ping, but dropped sharply to 70.83% once latency hit >= 150ms (a roughly 7 percentage-point decline).
 - Queue time anomaly at 5+ min: Completion rates remained tightly banded between 75.6% and 77.4% across queue buckets under 5 minutes, before spiking to 100.0% at 5+ min, likely driven by a very small sample size (n) in that tail bucket.
-
-[Visualization: Match Experience Dashboard snapshot]
+<p align="center">
+  <img src="images/dashboard/Match Experience.png" width="800">
+</p>
 
 ## Recommendations
 Based on the insights and findings above, consider the following actions:
