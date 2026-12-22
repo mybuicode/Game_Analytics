@@ -12,7 +12,7 @@ Insights and recommendations are provided across four key areas:
 - Player Engagement & Retention: Interaction depth, D1/D7 retention proxies, and cohort comparisons across acquisition channels, age bands, and skill tiers.
 - Match Experience: Queue duration, network latency, AFK duration, disconnects, and match end reasons.
 
-Python scripts for data collection and cleaning (google-play-scraper, pandas, regex) can be found <a href="Python/Data processing.ipynb">here</a>
+Python scripts for data collection and cleaning (google-play-scraper, pandas, regex) can be found <a href="Python/Data processing.ipynb">here</a><br>
 An interactive Power BI dashboard can be downloaded <a href = "PowerBI/AOV dashbroad.pbix">here</a>
 
 ## Data Structure & Initial Checks
