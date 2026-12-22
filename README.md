@@ -12,7 +12,7 @@ Insights and recommendations are provided across four key areas:
 - Player Engagement & Retention: Interaction depth, D1/D7 retention proxies, and cohort comparisons across acquisition channels, age bands, and skill tiers.
 - Match Experience: Queue duration, network latency, AFK duration, disconnects, and match end reasons.
 
-Python scripts for data collection and cleaning (google-play-scraper, pandas, regex) can be found <p><a href="Python/Data Processing.ipynb">here</a></p>
+Python scripts for data collection and cleaning (google-play-scraper, pandas, regex) can be found <a href="Python/Data Processing.ipynb">here</a>
 - Targeted queries and DAX measures used for business analysis: [link]
 - Interactive Power BI dashboard (4 analytical pages): [link]
 
