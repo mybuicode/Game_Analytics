@@ -33,8 +33,9 @@ The project database consists of 6 tables with a total row count of 335,067 reco
 
 ### Overview of Findings
 Player sentiment and match stability represent the most urgent threats to long-term retention in Liên Quân Mobile. While core engagement remains strong—with 37.31 minutes per session and steady daily activity—62% of player reviews are negative (averaging 2.42/5.00), driven largely by toxicity, matchmaking friction, and performance issues. Furthermore, high early engagement does not automatically translate into sticky cohorts: Referral users play the most yet post the lowest D7 retention (44.81%), while high network latency (>= 150ms) drags match completion down from roughly 77% to 70.83%.
-
-[Visualization: Overview Dashboard snapshot]
+<p align="center">
+  <img src="images/dashboard/Overview.png" width="800">
+</p>
 
 ## Insights Deep Dive
 
