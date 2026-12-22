@@ -27,7 +27,7 @@ The project database consists of 6 tables with a total row count of 335,067 reco
 - player_events (218,337 rows): Event logs generated during gameplay sessions.
 - AOV_reviews_clean (5,000 rows): Real Vietnamese player reviews collected from the Google Play Store, cleaned (clean_text), labeled by sentiment, measured for text_length, and tagged by issue category using regex.
 <p align="center">
-  <img src="table/Table.png" width="800">
+  <img src="images/table/Table.png" width="800">
 </p>
 
 ## Executive Summary
